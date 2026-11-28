@@ -6,8 +6,8 @@
     <link>https://mmmusic.show</link>
     <podcast:txt purpose="source-feed">https://mmmusic.show/podcast/feed.xml</podcast:txt>
     <language>en</language>
-    <pubDate>Sat, 21 Nov 2026 15:06:34 GMT</pubDate>
-    <lastBuildDate>Sat, 21 Nov 2026 15:06:34 GMT</lastBuildDate>
+    <pubDate>Sat, 28 Nov 2026 15:58:15 GMT</pubDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:58:15 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/MMM-playlist-art.webp</url>
     </image>
@@ -16,6 +16,17 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>92ac9b10-20fd-4c95-a5d2-1be9681b7644</podcast:guid>
+    <podcast:txt purpose="episode">165th Edition</podcast:txt>
+      <podcast:remoteItem feedGuid="59e2a481-d34c-5f47-9038-1b91602d4bb9" itemGuid="8a104686-6045-4fa5-a712-ea7d5a459306"/>
+      <podcast:remoteItem feedGuid="fe96a8e0-0753-4870-a986-9c7d75c876bd" itemGuid="9ac6859b-244d-4f00-8363-f095c3c1d951"/>
+      <podcast:remoteItem feedGuid="680882f9-f371-5eeb-bd90-6767d528854f" itemGuid="4db1b9b9-02d7-4f36-85e3-000e5751395b"/>
+      <podcast:remoteItem feedGuid="39ff6b86-3325-58e3-8e6a-1b6f723430b4" itemGuid="63c3aee8-74a0-4d0d-9ed9-157d3ae7f7ad"/>
+      <podcast:remoteItem feedGuid="7b2228f8-9963-483d-8741-1b6f37f830c4" itemGuid="c676892c-850a-426c-9dbd-8524f39334c1"/>
+      <podcast:remoteItem feedGuid="71fbb301-75cf-5a8f-9af7-c6c377e409c4" itemGuid="4eb11e8f-f11e-458e-9a7c-32843d959fc7"/>
+      <podcast:remoteItem feedGuid="8ac3de63-ba07-532b-ae40-2348a88894c7" itemGuid="d372d962-9b96-4cae-a342-a44820ad27b2"/>
+      <podcast:remoteItem feedGuid="e7d35cd0-11e3-531c-9f9d-7fbdaf658444" itemGuid="23098f7d-dd38-4173-97ca-05f63d80c880"/>
+      <podcast:remoteItem feedGuid="c9d133ef-e29e-506c-818d-7129c20e706b" itemGuid="f2f3aad5-7e19-4579-9fcb-5402dfbb470d"/>
+      <podcast:remoteItem feedGuid="c78adfca-6bae-5a5b-91da-0521c6d23569" itemGuid="54224609-56c3-47f4-a21a-7dbda5a5ad1c"/>
     <podcast:txt purpose="episode">164th Edition - Boo Bury</podcast:txt>
       <podcast:remoteItem feedGuid="7ce9b349-b641-5a5e-8354-9d7ea6fa42e1" itemGuid="21252ede-e41a-4202-8cd1-f5f4a4027921"/>
       <podcast:remoteItem feedGuid="5bb8f186-2460-54dc-911d-54f642e8adf6" itemGuid="213ba1ef-4751-4fc9-a33e-52c49f61c63a"/>
