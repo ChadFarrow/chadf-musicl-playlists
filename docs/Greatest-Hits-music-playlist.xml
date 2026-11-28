@@ -7,8 +7,8 @@
     <link>https://github.com/ChadFarrow/chadf-musicl-playlists</link>
     <podcast:txt purpose="source-feed">https://github.com/ChadFarrow/chadf-musicl-playlists</podcast:txt>
     <language>en</language>
-    <pubDate>Fri, 27 Nov 2026 17:15:02 +0000</pubDate>
-    <lastBuildDate>Fri, 27 Nov 2026 17:15:02 +0000</lastBuildDate>
+    <pubDate>Sat, 28 Nov 2026 15:58:25 +0000</pubDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:58:25 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/Greatest-Hits-music-playlist.png</url>
     </image>
@@ -183,6 +183,7 @@
     <podcast:remoteItem feedGuid="63d0caef-4b57-576e-8b7d-150082b21775" itemGuid="835325bb-ef2d-5a59-890b-dc9c689610a6" />
     <podcast:remoteItem feedGuid="66162162-76b3-54c2-b519-096ccd887a6f" itemGuid="b7eb390a-23ec-476d-b590-e1d16e21e1bd" />
     <podcast:remoteItem feedGuid="6782774c-17e1-5f60-821f-93a9d5296da7" itemGuid="ff5a733d-3d01-4d33-b481-04fe3406c204" />
+    <podcast:remoteItem feedGuid="680882f9-f371-5eeb-bd90-6767d528854f" itemGuid="4db1b9b9-02d7-4f36-85e3-000e5751395b" />
     <podcast:remoteItem feedGuid="6eb0aab5-d5f0-5014-ba84-3de5609d0f21" itemGuid="e1fb4d42-483d-5b48-9a70-2b031a15dd09" />
     <podcast:remoteItem feedGuid="6ef5bcf5-4dfe-5bf3-9e2c-0af6b2a78933" itemGuid="c5394a4b-657e-456d-bb6e-ee0ef42eee48" />
     <podcast:remoteItem feedGuid="764c1d20-4632-527c-8801-0354180d432e" itemGuid="3edcc447-cd01-4002-ac1e-0ac073780aad" />
@@ -250,7 +251,6 @@
     <podcast:remoteItem feedGuid="659f95a4-1291-5e03-ab86-2deac518f652" itemGuid="9ee4bfee-0359-4454-b1dc-b68c6f67e2ec" />
     <podcast:remoteItem feedGuid="67239977-9d57-5fb2-937d-0c3987fb5c5a" itemGuid="7543ee2c-4306-55b1-85b7-264027df49de" />
     <podcast:remoteItem feedGuid="680882f9-f371-5eeb-bd90-6767d528854f" itemGuid="4cb3d096-4171-4b53-98f2-265312490389" />
-    <podcast:remoteItem feedGuid="680882f9-f371-5eeb-bd90-6767d528854f" itemGuid="4db1b9b9-02d7-4f36-85e3-000e5751395b" />
     <podcast:remoteItem feedGuid="69daacd1-1e22-574c-a296-601298837db6" itemGuid="0d7a44ce-aeed-4275-a07c-6bc038d7c344" />
     <podcast:remoteItem feedGuid="6e854d2a-ef83-531c-b3a2-58c408e702e0" itemGuid="d6a60b68-191c-43a7-a6db-8f5492798de3" />
     <podcast:remoteItem feedGuid="6eef0b66-bb86-5d0c-b260-099bcc920b7c" itemGuid="bd305f20-3c55-47b1-9722-6d68aeeaede7" />
@@ -1378,6 +1378,7 @@
     <podcast:remoteItem feedGuid="5847498b-9db5-509f-860f-3f3c3c422698" itemGuid="bbf5214d-2961-41dd-999f-83a4c90e07d1" />
     <podcast:remoteItem feedGuid="5893882c-083e-5b4c-bbac-7991b5d255ac" itemGuid="28764a81-8ba0-468b-951c-43b1d8da50a1" />
     <podcast:remoteItem feedGuid="59345220-f799-57de-b806-4c9b3e9cf74f" itemGuid="b7099fd3-5bc9-485a-8477-475c867a4be3" />
+    <podcast:remoteItem feedGuid="59e2a481-d34c-5f47-9038-1b91602d4bb9" itemGuid="8a104686-6045-4fa5-a712-ea7d5a459306" />
     <podcast:remoteItem feedGuid="5a953ee3-a21c-5de3-a286-04395d721c17" itemGuid="4c2210d6-e939-5128-a754-fb4a5751308a" />
     <podcast:remoteItem feedGuid="5a95f9d8-35e3-51f5-a269-ba1df36b4bd8" itemGuid="7c823adf-1e53-4df1-98c0-979da81ec916" />
     <podcast:remoteItem feedGuid="5b337e07-8f49-54f2-acf9-b8e0407c4a3d" itemGuid="cb2ba3be-d085-4371-b9a7-3eae5aded9bf" />
@@ -1492,6 +1493,7 @@
     <podcast:remoteItem feedGuid="7a70a5a3-0c69-5f87-a25e-4ae64b0e5b01" itemGuid="636db479-7463-4401-93d1-396f39803aca" />
     <podcast:remoteItem feedGuid="7ab43f5f-947c-58d6-af06-dad0d6edd4b3" itemGuid="7c5b9070-8905-46e1-bd48-e3678248d8a8" />
     <podcast:remoteItem feedGuid="7b2228f8-9963-483d-8741-1b6f37f830c4" itemGuid="32b104cd-e453-4bed-98dd-5380beb35dab" />
+    <podcast:remoteItem feedGuid="7b2228f8-9963-483d-8741-1b6f37f830c4" itemGuid="c676892c-850a-426c-9dbd-8524f39334c1" />
     <podcast:remoteItem feedGuid="7b6bc244-743a-5639-81c4-7ebafea342d8" itemGuid="d9d036ca-2b4f-47f1-8192-5c02e0819c99" />
     <podcast:remoteItem feedGuid="7b7949ca-5019-5814-aa53-d4b14bd15a6d" itemGuid="8b800ee1-69b5-4efb-be74-9583204de2ac" />
     <podcast:remoteItem feedGuid="7ce9b349-b641-5a5e-8354-9d7ea6fa42e1" itemGuid="98adb409-46e2-4a60-ab5a-194dbada4edf" />
