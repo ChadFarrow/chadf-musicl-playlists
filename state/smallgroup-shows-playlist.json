@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:58:32.632Z",
+  "updatedAt": "2026-11-29T16:00:47.776Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,13 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "accidentally-interesting",
+      "feedGuid": "89bf141a-f4cf-575c-b09a-75dbce16332c",
+      "feedUrl": "https://accidentallyinteresting.com/feed.xml",
+      "itemGuid": "accidentally-interesting-020",
+      "pubDate": "2026-11-28T12:00:00.000Z"
+    },
     {
       "slug": "mutton-mead-music",
       "feedGuid": "8d3aa9e5-1e42-5108-a7e0-463883d35e14",
@@ -780,13 +787,6 @@
       "itemGuid": "4f676c2b-358f-496d-9d5f-637c339cea92",
       "pubDate": "2026-09-21T17:42:00.000Z",
       "medium": "podcast"
-    },
-    {
-      "slug": "accidentally-interesting",
-      "feedGuid": "89bf141a-f4cf-575c-b09a-75dbce16332c",
-      "feedUrl": "https://accidentallyinteresting.com/feed.xml",
-      "itemGuid": "accidentally-interesting-010",
-      "pubDate": "2026-09-19T12:00:00.000Z"
     },
     {
       "slug": "chad-and-reeds-podcast",
