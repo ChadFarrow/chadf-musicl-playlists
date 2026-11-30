@@ -6,8 +6,8 @@
     <link>https://serve.podhome.fm/two-for-tunestr</link>
     <podcast:txt purpose="source-feed">https://serve.podhome.fm/rss/fafd2bfc-98ac-5010-9fcb-7403abfd420a</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 23 Nov 2026 19:09:36 GMT</pubDate>
-    <lastBuildDate>Mon, 23 Nov 2026 19:09:36 GMT</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 19:58:19 GMT</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:58:19 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/TFT-playlist-art.png</url>
     </image>
@@ -16,6 +16,24 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>5c979397-5336-48a4-8e9e-782bed5139a3</podcast:guid>
+    <podcast:txt purpose="episode">Music Is The Medium</podcast:txt>
+      <podcast:remoteItem feedGuid="606dd394-6294-53cd-ba85-9ea5ca59407b" itemGuid="indiesats:npub13jml82yy69370amnfl0tfsreyg5hjqwxsmnttxv7g27usl8w5h5qnvtmat:9edd64a87da5c24ef5a0960c1fb16c8eae181697db110f6786ebb3d6b27284d8"/>
+      <podcast:remoteItem feedGuid="606dd394-6294-53cd-ba85-9ea5ca59407b" itemGuid="indiesats:npub13jml82yy69370amnfl0tfsreyg5hjqwxsmnttxv7g27usl8w5h5qnvtmat:54594dfd3ad9620fcc05d89caf2dd2a78bfe67790c76d85457130a4bcb804006"/>
+      <podcast:remoteItem feedGuid="bf12d685-6290-428e-ad6a-69f74f48b95d" itemGuid="bf4e70bd-db19-4a22-9b2e-9463a9190bec"/>
+      <podcast:remoteItem feedGuid="bf12d685-6290-428e-ad6a-69f74f48b95d" itemGuid="5bb89ea4-4dcc-4a54-87af-ee9ef1c1630a"/>
+      <podcast:remoteItem feedGuid="c8ee8930-289b-5e6f-b5a2-d9305897b620" itemGuid="9ddcd6dc-0352-5a9d-8f06-76294d67344e"/>
+      <podcast:remoteItem feedGuid="d62482fa-a0b9-590d-8102-9a286bac3b7b" itemGuid="38c3cb3d-abbd-54f8-b347-2af7a60cd680"/>
+      <podcast:remoteItem feedGuid="20e84e84-db1b-5187-a315-f683a1d519c1" itemGuid="b8bf4066-e03b-493a-99b2-cee87148d872"/>
+      <podcast:remoteItem feedGuid="01f2e29a-7b54-5d42-94e0-9bec0bd851d3" itemGuid="dfe4f888-4fd8-425b-b386-06c191414fd0"/>
+      <podcast:remoteItem feedGuid="5c87b91a-2141-590b-ab19-93e8a6f2d885" itemGuid="b3d24bfb-e1a5-4673-b0c8-04e1f6dd2abf"/>
+      <podcast:remoteItem feedGuid="5c87b91a-2141-590b-ab19-93e8a6f2d885" itemGuid="8ff78a62-f0bc-4e31-b50c-35d1dd0a7ebe"/>
+      <podcast:remoteItem feedGuid="20e98a05-7d72-5623-9882-6cf5a5aa0b19" itemGuid="984f3589-83df-50d9-9c78-eae95857bf55"/>
+      <podcast:remoteItem feedGuid="73fc42a4-ae24-56f3-a803-7eb2c8fbad18" itemGuid="fe9b8204-9980-56cc-83d1-63431bb40915"/>
+      <podcast:remoteItem feedGuid="befcdf32-8d45-5c35-a895-b28ddd475296" itemGuid="e9bd8cae-40b0-41bd-9528-12e607300bf7"/>
+      <podcast:remoteItem feedGuid="93cdb28e-06e1-5b4f-b252-6d52081b9222" itemGuid="c93280e0-2ba4-47f3-b8f9-95b590cb34e6"/>
+      <podcast:remoteItem feedGuid="4f46f775-5ed9-44ce-b203-163c13138436" itemGuid="3fe928c0-3204-4c6f-8906-d0ae72eee70a"/>
+      <podcast:remoteItem feedGuid="d6ec50bd-3f09-40e5-aacc-f0cff9db9e1a" itemGuid="ea5d4da3-6fb9-491d-a20c-56b395ad8f71"/>
+      <podcast:remoteItem feedGuid="17ce37bf-7315-55da-b97e-ceb89ce29e45" itemGuid="3c67939c-d91e-4a67-950c-3c47428ccdc9"/>
     <podcast:txt purpose="episode">Feast Your Ears</podcast:txt>
       <podcast:remoteItem feedGuid="c690112f-e347-463b-a9a8-9d61b3a5ddc7" itemGuid="02d7867a-7420-40bc-814c-eeb90c6b899d"/>
       <podcast:remoteItem feedGuid="b8d2719b-2c1a-4d48-bde8-c6ad33363545" itemGuid="f2566e72-1fca-43d0-a9eb-eb876e152573"/>
