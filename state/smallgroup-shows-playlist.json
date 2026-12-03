@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:00:25.334Z",
+  "updatedAt": "2026-12-03T08:42:49.641Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,20 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "nick-the-rat-radio",
+      "feedGuid": "23cd2e78-6042-5834-9ca8-34feca4d02b9",
+      "feedUrl": "https://nicktherat.com/radio/feed.xml",
+      "itemGuid": "https://nicktherat.com/radio/Nick%20the%20Rat%20S1E568.mp3",
+      "pubDate": "2026-12-02T09:20:00.000Z"
+    },
+    {
+      "slug": "bowl-after-bowl",
+      "feedGuid": "2d418249-453a-5714-8abc-5b657570b641",
+      "feedUrl": "https://feed.bowlafterbowl.com/feed.xml",
+      "itemGuid": "https://bowlafterbowl.com/episodes/episode-470/",
+      "pubDate": "2026-12-02T05:33:00.000Z"
+    },
     {
       "slug": "millennial-media-offensive",
       "feedGuid": "31740861-81e8-5dda-8801-a2abb2634271",
@@ -765,20 +779,6 @@
       "itemGuid": "07147b6a-4e62-4e10-ab40-8c329e0b749f",
       "pubDate": "2026-09-23T19:18:12.000Z",
       "medium": "podcast"
-    },
-    {
-      "slug": "nick-the-rat-radio",
-      "feedGuid": "23cd2e78-6042-5834-9ca8-34feca4d02b9",
-      "feedUrl": "https://nicktherat.com/radio/feed.xml",
-      "itemGuid": "https://nicktherat.com/radio/Nick%20the%20Rat%20S1E558.mp3",
-      "pubDate": "2026-09-23T09:20:00.000Z"
-    },
-    {
-      "slug": "bowl-after-bowl",
-      "feedGuid": "2d418249-453a-5714-8abc-5b657570b641",
-      "feedUrl": "https://feed.bowlafterbowl.com/feed.xml",
-      "itemGuid": "https://bowlafterbowl.com/episodes/episode-460/",
-      "pubDate": "2026-09-23T04:33:00.000Z"
     },
     {
       "slug": "rollz-radio",
