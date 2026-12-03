@@ -5,8 +5,8 @@
     <description>A podcastL playlist aggregating podcast episodes the Local Bitcoiners community has boosted, sourced from localbitcoiners.com/feeds.</description>
     <link>https://localbitcoiners.com/feeds</link>
     <language>en</language>
-    <pubDate>Wed, 02 Dec 2026 04:00:15 GMT</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 04:00:15 GMT</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 08:42:39 GMT</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:42:39 GMT</lastBuildDate>
     <podcast:medium>podcastL</podcast:medium>
     <podcast:guid>d3f1a5e0-9c4b-4e7a-8f2d-6b1c0a9e5d3f</podcast:guid>
     <podcast:remoteItem feedGuid="d8d2b7e9-3fa3-5414-a6ef-09b082a0acc4" itemGuid="Buzzsprout-18484353"/>
@@ -1920,5 +1920,9 @@
     <podcast:remoteItem feedGuid="43a4f801-04a3-5897-bc32-9f905e163a36" itemGuid="f4bea793-3685-4020-9319-5b6e20368f6c"/>
     <podcast:remoteItem feedGuid="7b344f41-6e02-5ce9-9573-429f5fe7feb8" itemGuid="93f499c9-dd44-40f0-a43f-9fd46133f34f"/>
     <podcast:remoteItem feedGuid="c0be02f5-0e88-59a3-84cb-b76041a83264" itemGuid="a7878ba0-a79b-4e33-91d4-d65d4d79da36"/>
+    <podcast:remoteItem feedGuid="2d418249-453a-5714-8abc-5b657570b641" itemGuid="https://bowlafterbowl.com/episodes/episode-470/"/>
+    <podcast:remoteItem feedGuid="43a4f801-04a3-5897-bc32-9f905e163a36" itemGuid="4352f9f8-eda1-4c33-a02a-ec0ef317aaf9"/>
+    <podcast:remoteItem feedGuid="7c6f7875-2b73-491e-b32c-e2c8d6e91d53" itemGuid="fa6bff58-a21d-46d2-b8a2-1e949901eab0"/>
+    <podcast:remoteItem feedGuid="991c5078-9383-5e2f-9845-05cbce8ac4dd" itemGuid="04382534-d546-4457-8acd-7b5f4a5217d8"/>
   </channel>
 </rss>
