@@ -51,7 +51,7 @@ Playlists of full podcast episodes (`<podcast:medium>podcastL</podcast:medium>`)
 
 ## Publisher Feed
 
-- **chadf-musicl-publisher.xml** - `docs/chadf-musicl-publisher.xml` (Publisher feed. It lists every musicL playlist in this repo, the Homegrown Hits specials included, except the two OnlyBoosts Top Songs chart playlists, and each listed playlist links back to it with `<podcast:publisher>`. It also lists ChadF's Boost Me Buddy playlists, one way: they link back to their Boost Me Buddy publisher feed.)
+- **chadf-musicl-publisher.xml** - `docs/chadf-musicl-publisher.xml` (Publisher feed. It lists every musicL playlist in this repo, the Homegrown Hits specials included, except the two OnlyBoosts Top Songs chart playlists, and each listed playlist links back to it with `<podcast:publisher>`. It can also list ChadF's Boost Me Buddy playlists, one way: they link back to their Boost Me Buddy publisher feed. None is listed since 2026-12-04, when Chad deleted the two that were.)
   - Feed URL: https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/chadf-musicl-publisher.xml
 
 ## OPML
