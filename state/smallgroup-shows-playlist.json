@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:42:49.641Z",
+  "updatedAt": "2026-12-04T15:41:36.133Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,22 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "chad-and-reeds-podcast",
+      "feedGuid": "7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
+      "feedUrl": "https://serve.podhome.fm/rss/7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
+      "itemGuid": "fa6bff58-a21d-46d2-b8a2-1e949901eab0",
+      "pubDate": "2026-12-04T11:00:00.000Z",
+      "medium": "podcast"
+    },
+    {
+      "slug": "homegrown-hits",
+      "feedGuid": "ac746d09-7c3b-5bcd-b28a-f12d6456ca8f",
+      "feedUrl": "https://feed.homegrownhits.xyz/feed.xml",
+      "itemGuid": "8b17deeb-b0a4-4f0a-bbfd-300df5cc732b",
+      "pubDate": "2026-12-03T21:20:00.000Z",
+      "medium": "podcast"
+    },
     {
       "slug": "nick-the-rat-radio",
       "feedGuid": "23cd2e78-6042-5834-9ca8-34feca4d02b9",
@@ -797,14 +813,6 @@
       "medium": "podcast"
     },
     {
-      "slug": "homegrown-hits",
-      "feedGuid": "ac746d09-7c3b-5bcd-b28a-f12d6456ca8f",
-      "feedUrl": "https://feed.homegrownhits.xyz/feed.xml",
-      "itemGuid": "b4189a3c-ace3-48d9-a22d-49f584f9de3a",
-      "pubDate": "2026-09-17T21:20:00.000Z",
-      "medium": "podcast"
-    },
-    {
       "slug": "behind-the-sch3m3s",
       "feedGuid": "e0ac9365-689c-5043-8804-15b9dfcc545a",
       "feedUrl": "https://feed.behindthesch3m3s.com/feed.xml",
@@ -826,14 +834,6 @@
       "feedUrl": "https://feed.behindthesch3m3s.com/feed.xml",
       "itemGuid": "b96a1f64-1ca9-4c64-aba7-e4f6af5d51f4",
       "pubDate": "2026-09-13T03:56:46.000Z",
-      "medium": "podcast"
-    },
-    {
-      "slug": "chad-and-reeds-podcast",
-      "feedGuid": "7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
-      "feedUrl": "https://serve.podhome.fm/rss/7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
-      "itemGuid": "4a8c16bf-2662-4263-9cb7-14d910f2e3e2",
-      "pubDate": "2026-09-11T10:00:00.000Z",
       "medium": "podcast"
     },
     {
