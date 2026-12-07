@@ -5,8 +5,8 @@
     <description>A podcastL playlist aggregating podcast episodes the Local Bitcoiners community has boosted, sourced from localbitcoiners.com/feeds.</description>
     <link>https://localbitcoiners.com/feeds</link>
     <language>en</language>
-    <pubDate>Sun, 06 Dec 2026 16:09:19 GMT</pubDate>
-    <lastBuildDate>Sun, 06 Dec 2026 16:09:19 GMT</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 20:31:35 GMT</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:31:35 GMT</lastBuildDate>
     <podcast:medium>podcastL</podcast:medium>
     <podcast:guid>d3f1a5e0-9c4b-4e7a-8f2d-6b1c0a9e5d3f</podcast:guid>
     <podcast:remoteItem feedGuid="d8d2b7e9-3fa3-5414-a6ef-09b082a0acc4" itemGuid="Buzzsprout-18484353"/>
@@ -1950,5 +1950,15 @@
     <podcast:remoteItem feedGuid="e75bb1e8-46f8-5153-8d62-6f129bab7421" itemGuid="7eec9fcc-1ed7-48b6-b077-6f8b690f5324"/>
     <podcast:remoteItem feedGuid="23cc891c-c425-50e8-ac99-c17e6f2582c8" itemGuid="9c1bea99-523b-4eff-809e-635553385a86"/>
     <podcast:remoteItem feedGuid="31740861-81e8-5dda-8801-a2abb2634271" itemGuid="68ccd9a8-a011-5088-9790-33d9ed13aa10"/>
+    <podcast:remoteItem feedGuid="89bf141a-f4cf-575c-b09a-75dbce16332c" itemGuid="accidentally-interesting-021"/>
+    <podcast:remoteItem feedGuid="de962cc3-105e-50fb-89cc-7ac68b34c9d7" itemGuid="7ceb32f9-b5ae-4776-9b5a-af56dbfdaf14"/>
+    <podcast:remoteItem feedGuid="de962cc3-105e-50fb-89cc-7ac68b34c9d7" itemGuid="a8977cd5-4a45-40d8-9f57-b56b3fcacaee"/>
+    <podcast:remoteItem feedGuid="de962cc3-105e-50fb-89cc-7ac68b34c9d7" itemGuid="e9502913-8d04-48af-a878-1ec06d1f5fe6"/>
+    <podcast:remoteItem feedGuid="de962cc3-105e-50fb-89cc-7ac68b34c9d7" itemGuid="4e541670-1c1b-40e7-aeb2-025437c450c7"/>
+    <podcast:remoteItem feedGuid="de962cc3-105e-50fb-89cc-7ac68b34c9d7" itemGuid="4095c6c2-9054-42a0-b616-747895fe1b31"/>
+    <podcast:remoteItem feedGuid="13b9fa33-bbb9-5753-86fe-336d569277ac" itemGuid="68c28ecf-2103-4a25-9b8b-14aba3cafa9c"/>
+    <podcast:remoteItem feedGuid="de0bcde8-964b-4d71-9280-85d0ca2682c8" itemGuid="42ef86a1-cc21-4e71-9cc9-ed4a6bb77c23"/>
+    <podcast:remoteItem feedGuid="290e12c3-91a7-5c30-be14-1837a1a976e2" itemGuid="bd1072de-f295-4983-b3e3-1bc70af5462a"/>
+    <podcast:remoteItem feedGuid="ac746d09-7c3b-5bcd-b28a-f12d6456ca8f" itemGuid="8b17deeb-b0a4-4f0a-bbfd-300df5cc732b"/>
   </channel>
 </rss>
