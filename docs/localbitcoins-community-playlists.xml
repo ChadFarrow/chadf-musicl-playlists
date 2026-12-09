@@ -5,8 +5,8 @@
     <description>A podcastL playlist aggregating podcast episodes the Local Bitcoiners community has boosted, sourced from localbitcoiners.com/feeds.</description>
     <link>https://localbitcoiners.com/feeds</link>
     <language>en</language>
-    <pubDate>Tue, 08 Dec 2026 19:20:05 GMT</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 19:20:05 GMT</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 22:05:56 GMT</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:05:56 GMT</lastBuildDate>
     <podcast:medium>podcastL</podcast:medium>
     <podcast:guid>d3f1a5e0-9c4b-4e7a-8f2d-6b1c0a9e5d3f</podcast:guid>
     <podcast:remoteItem feedGuid="d8d2b7e9-3fa3-5414-a6ef-09b082a0acc4" itemGuid="Buzzsprout-18484353"/>
@@ -1969,5 +1969,13 @@
     <podcast:remoteItem feedGuid="13b9fa33-bbb9-5753-86fe-336d569277ac" itemGuid="https://permalink.castos.com/podcast/59707/episode/2491403"/>
     <podcast:remoteItem feedGuid="13b9fa33-bbb9-5753-86fe-336d569277ac" itemGuid="8c395283-8318-4847-bf01-752e4d945e35"/>
     <podcast:remoteItem feedGuid="fafd2bfc-98ac-5010-9fcb-7403abfd420a" itemGuid="3a814a66-ad56-4a07-97ce-b105702a76e7"/>
+    <podcast:remoteItem feedGuid="e22a2294-d951-51dd-9498-cd04b4467ce1" itemGuid="68def8c1-da99-4a81-a2b1-55578f096a14"/>
+    <podcast:remoteItem feedGuid="7b344f41-6e02-5ce9-9573-429f5fe7feb8" itemGuid="806a5f7d-f3d1-414e-96cd-b7ae6a7960a8"/>
+    <podcast:remoteItem feedGuid="e22a2294-d951-51dd-9498-cd04b4467ce1" itemGuid="6b7cd158-3ddf-4d8a-aa7f-3bd000c2f01f"/>
+    <podcast:remoteItem feedGuid="0de5a30d-b417-5f87-8a2e-4389cb88c54f" itemGuid="f533569d-9cc8-4023-a7af-3d03f5b2c783"/>
+    <podcast:remoteItem feedGuid="43a4f801-04a3-5897-bc32-9f905e163a36" itemGuid="2ef1b39f-3b19-40c2-9da6-743080b4d714"/>
+    <podcast:remoteItem feedGuid="2d418249-453a-5714-8abc-5b657570b641" itemGuid="https://bowlafterbowl.com/episodes/episode-471/"/>
+    <podcast:remoteItem feedGuid="31e6e997-df26-59d5-9301-1f5928809566" itemGuid="f9f3cd59-cc90-49d5-b847-c75d81199726"/>
+    <podcast:remoteItem feedGuid="641d41cf-5c91-58f9-91e0-245195579374" itemGuid="20189201-162b-4110-bf74-98474809fdac"/>
   </channel>
 </rss>
