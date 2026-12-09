@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:31:48.392Z",
+  "updatedAt": "2026-12-09T22:06:06.633Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,28 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "v4v-music-spotlight",
+      "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
+      "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
+      "itemGuid": "f9f3cd59-cc90-49d5-b847-c75d81199726",
+      "pubDate": "2026-12-09T09:41:10.000Z",
+      "medium": "podcast"
+    },
+    {
+      "slug": "bowl-after-bowl",
+      "feedGuid": "2d418249-453a-5714-8abc-5b657570b641",
+      "feedUrl": "https://feed.bowlafterbowl.com/feed.xml",
+      "itemGuid": "https://bowlafterbowl.com/episodes/episode-471/",
+      "pubDate": "2026-12-09T05:33:00.000Z"
+    },
+    {
+      "slug": "millennial-media-offensive",
+      "feedGuid": "31740861-81e8-5dda-8801-a2abb2634271",
+      "feedUrl": "https://mmo.show/wp-content/feed.xml",
+      "itemGuid": "https://mmo.show/?post_type=podcast&p=5371",
+      "pubDate": "2026-12-09T03:40:44.000Z"
+    },
     {
       "slug": "accidentally-interesting",
       "feedGuid": "89bf141a-f4cf-575c-b09a-75dbce16332c",
@@ -741,20 +763,6 @@
       "feedUrl": "https://nicktherat.com/radio/feed.xml",
       "itemGuid": "https://nicktherat.com/radio/Nick%20the%20Rat%20S1E559.mp3",
       "pubDate": "2026-09-30T09:20:00.000Z"
-    },
-    {
-      "slug": "bowl-after-bowl",
-      "feedGuid": "2d418249-453a-5714-8abc-5b657570b641",
-      "feedUrl": "https://feed.bowlafterbowl.com/feed.xml",
-      "itemGuid": "https://bowlafterbowl.com/episodes/episode-461/",
-      "pubDate": "2026-09-30T04:33:00.000Z"
-    },
-    {
-      "slug": "millennial-media-offensive",
-      "feedGuid": "31740861-81e8-5dda-8801-a2abb2634271",
-      "feedUrl": "https://mmo.show/wp-content/feed.xml",
-      "itemGuid": "https://mmo.show/?post_type=podcast&p=5196",
-      "pubDate": "2026-09-30T01:44:07.000Z"
     },
     {
       "slug": "rollz-radio",
