@@ -259,33 +259,73 @@ def write_if_changed(new_xml):
     print(f"Generated: {OUTPUT_FILE}")
 
 
-def make_art(sections, size=1400, columns=6):
-    """A grid of the album covers, artists A to Z, with the title on a band in the middle."""
+def difference_hash(image):
+    """A 64-bit perceptual hash: near-identical covers differ in only a few bits."""
+    small = image.convert("L").resize((9, 8))
+    pixels = list(small.getdata())
+    return sum(1 << n for n in range(64) if pixels[(n // 8) * 9 + n % 8] > pixels[(n // 8) * 9 + n % 8 + 1])
+
+
+# Covers whose hashes differ in fewer bits count as one cover. On 2026-12-10 the same art (The Kid,
+# The Dad... and its "Whole Story") differed in 1 bit, and two Monkey Robot War covers with one
+# frame layout but other pictures (Drive Thru, Paris) in 8.
+SAME_COVER_BITS = 4
+
+
+def make_art(sections, size=1400):
+    """The album covers in centred rows, artists A to Z, the title above and below them.
+
+    Each cover appears once (Chad, 2026-12-10: "could we remove some of the dupes in the art?"):
+    a cover that is the same as, or near-identical to, an earlier one is left out, for example
+    the art of a single that its album reuses. No cell repeats a cover: the rows differ in length
+    by one cover at most, the longer ones in the middle, and each row is centred.
+    """
     import io
+    import math
     from PIL import Image, ImageDraw, ImageFont
 
-    covers = [a[2] for _, albums in sections for a in albums if a[2]]
-    cell = size // columns
-    rows = -(-len(covers) // columns)
-    canvas = Image.new("RGB", (size, size), (17, 17, 17))
-    tiles = []
-    for url in covers:
+    tiles, hashes = [], []
+    for url in dict.fromkeys(a[2] for _, albums in sections for a in albums if a[2]):
         time.sleep(0.5)
         try:
-            tiles.append(Image.open(io.BytesIO(fetch(url))).convert("RGB").resize((cell, cell)))
+            image = Image.open(io.BytesIO(fetch(url))).convert("RGB")
         except OSError:
             continue
-    # Fill every cell: repeat the covers when there are fewer than the grid holds.
-    for n in range(columns * max(rows, columns)):
-        canvas.paste(tiles[n % len(tiles)], ((n % columns) * cell, (n // columns) * cell))
-    draw = ImageDraw.Draw(canvas, "RGBA")
-    band_top, band_bottom = int(size * 0.38), int(size * 0.62)
-    draw.rectangle([0, band_top, size, band_bottom], fill=(0, 0, 0, 215))
+        h = difference_hash(image)
+        if any(bin(h ^ other).count("1") < SAME_COVER_BITS for other in hashes):
+            print(f"  Art: left out a repeated cover, {url}")
+            continue
+        tiles.append(image)
+        hashes.append(h)
+    margin = 150  # room for the title above the covers and the subtitle below them
+    best = None
+    for rows in range(1, len(tiles) + 1):
+        columns = math.ceil(len(tiles) / rows)
+        cell = min(size // columns, (size - 2 * margin) // rows)
+        if best is None or cell > best[2]:
+            best = (rows, columns, cell)
+    rows, columns, cell = best
+    base, extra = divmod(len(tiles), rows)
+    # The longer rows go in the middle.
+    order = sorted(range(rows), key=lambda r: abs(r - (rows - 1) / 2))
+    lengths = [base + (1 if r in order[:extra] else 0) for r in range(rows)]
+    top = (size - rows * cell) // 2
+    canvas = Image.new("RGB", (size, size), (17, 17, 17))
+    n = 0
+    for row, length in enumerate(lengths):
+        left = (size - length * cell) // 2
+        for col in range(length):
+            canvas.paste(tiles[n].resize((cell, cell)), (left + col * cell, top + row * cell))
+            n += 1
+    print(f"  Art: {len(tiles)} covers in rows of {lengths}")
+    draw = ImageDraw.Draw(canvas)
     font_path = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
-    big, small = ImageFont.truetype(font_path, 132), ImageFont.truetype(font_path, 50)
-    for text, font, y in (("NATE JOHNIVAN", big, band_top + 40), ("& BANDS · musicL", small, band_bottom - 105)):
-        width = draw.textlength(text, font=font)
-        draw.text(((size - width) / 2, y), text, font=font, fill=(255, 255, 255))
+    for text, points, box_top, box_bottom in (("NATE JOHNIVAN", 124, 0, top), ("& BANDS · musicL", 64, top + rows * cell, size)):
+        font = ImageFont.truetype(font_path, points)
+        left, upper, right, lower = draw.textbbox((0, 0), text, font=font)
+        x = (size - (right - left)) / 2 - left
+        y = box_top + (box_bottom - box_top - (lower - upper)) / 2 - upper
+        draw.text((x, y), text, font=font, fill=(255, 255, 255))
     canvas.save(ART_FILE, quality=88, optimize=True)
     print(f"Generated: {ART_FILE}")
 
