@@ -28,6 +28,14 @@ Supplemental musicL playlists of Homegrown Hits: one for each Hitsgiving episode
 3. **HGH-hitsgiving-2026-playlist.xml** - `docs/HGH-hitsgiving-2026-playlist.xml` (Homegrown Hits - Hitsgiving 2026, Episode 160)
    - Feed URL: https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/HGH-hitsgiving-2026-playlist.xml
 
+## Artist Playlist Feeds
+
+musicL playlists of one artist's whole catalog, built by hand with a script. The updater's RSS loop does not take them.
+
+1. **nate-johnivan-playlist.xml** - `docs/nate-johnivan-playlist.xml` (Nate Johnivan & Bands: every track of Nate Johnivan, Death by Lions, Drawing Monsters, Monkey Robot War and Red Arrow Highway, by artist A to Z)
+   - Feed URL: https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/nate-johnivan-playlist.xml
+   - To rebuild after a new release: `python3 generate_nate_johnivan.py`.
+
 ## Chart Playlist Feeds
 
 musicL playlists built from a public chart, not from a source RSS feed. The updater's RSS loop does not take them.
@@ -51,7 +59,7 @@ Playlists of full podcast episodes (`<podcast:medium>podcastL</podcast:medium>`)
 
 ## Publisher Feed
 
-- **chadf-musicl-publisher.xml** - `docs/chadf-musicl-publisher.xml` (Publisher feed. It lists every musicL playlist in this repo, the Homegrown Hits specials included, except the two OnlyBoosts Top Songs chart playlists, and each listed playlist links back to it with `<podcast:publisher>`. It can also list ChadF's Boost Me Buddy playlists, one way: they link back to their Boost Me Buddy publisher feed. None is listed since 2026-12-04, when Chad deleted the two that were.)
+- **chadf-musicl-publisher.xml** - `docs/chadf-musicl-publisher.xml` (Publisher feed. It lists every musicL playlist in this repo, the Homegrown Hits specials and the Nate Johnivan playlist included, except the two OnlyBoosts Top Songs chart playlists, and each listed playlist links back to it with `<podcast:publisher>`. It can also list ChadF's Boost Me Buddy playlists, one way: they link back to their Boost Me Buddy publisher feed. None is listed since 2026-12-04, when Chad deleted the two that were.)
   - Feed URL: https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/chadf-musicl-publisher.xml
 
 ## OPML
