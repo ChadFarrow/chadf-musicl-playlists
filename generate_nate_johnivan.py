@@ -38,13 +38,18 @@ THIS SCRIPT DOES NOT SUBMIT THE PLAYLIST TO PODCAST INDEX. Nothing runs it on a 
 by hand when Nate releases something, then commit the file. Wavlake has a rate limit, so the script
 waits REQUEST_GAP seconds between feed requests (about 1.5 minutes in all).
 
-The art (docs/nate-johnivan-playlist-art.jpg) is a grid of the album covers, made with Pillow and the macOS Arial Bold font;
-see make_art() and --art.
+The art (docs/nate-johnivan-playlist-art-<hash>.jpg) is a grid of the album covers, made with Pillow and the macOS Arial Bold font;
+see make_art() and --art. <hash> is the start of the image's sha256, so new art gets a new URL by itself: apps and image
+proxies cache an image by its URL, and after PR #20 replaced the art under the same name they kept the old one.
+--art also updates the art's name in docs/chadf-musicl-publisher.xml (feedImg) and docs/index.html.
 
 Usage: python3 generate_nate_johnivan.py [--art]
 """
 
+import glob
+import hashlib
 import json
+import os
 import re
 import sys
 import time
@@ -60,10 +65,12 @@ from user_agent import USER_AGENT
 
 NAME = "nate-johnivan-playlist"
 OUTPUT_FILE = f"docs/{NAME}.xml"
-ART_FILE = f"docs/{NAME}-art.jpg"
+ART_PREFIX = f"docs/{NAME}-art"
 RAW_DOCS = "https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs"
 FEED_URL = f"{RAW_DOCS}/{NAME}.xml"
-IMAGE_URL = f"{RAW_DOCS}/{NAME}-art.jpg"
+# Files that name the art by hand. make_art() writes the new name into them.
+ART_REFERENCES = ["docs/chadf-musicl-publisher.xml", "docs/index.html"]
+ART_NAME_PATTERN = re.compile(re.escape(NAME) + r"-art(?:-[0-9a-f]+)?\.jpg")
 TITLE = "Nate Johnivan & Bands"
 LINK = "https://wavlake.com/nate-johnivan"
 
@@ -199,7 +206,7 @@ def comment_text(text):
     return re.sub(r"-{2,}", "-", text).strip("- ")
 
 
-def build_xml(sections, count, stamp):
+def build_xml(sections, count, stamp, art_name):
     # A permanent identity: the spec's UUIDv5 of the feed URL without its scheme.
     guid = uuid.uuid5(PODCAST_GUID_NAMESPACE, FEED_URL.split("://", 1)[1])
     artists = [a for a, _ in sections]
@@ -220,7 +227,7 @@ def build_xml(sections, count, stamp):
         f"    <pubDate>{stamp}</pubDate>",
         f"    <lastBuildDate>{stamp}</lastBuildDate>",
         "    <image>",
-        f"      <url>{escape(IMAGE_URL)}</url>",
+        f"      <url>{escape(f'{RAW_DOCS}/{art_name}')}</url>",
         "    </image>",
         "    <podcast:publisher>",
         f'      <podcast:remoteItem medium="publisher" rel="{PUBLISHER_REL}" '
@@ -326,8 +333,34 @@ def make_art(sections, size=1400):
         x = (size - (right - left)) / 2 - left
         y = box_top + (box_bottom - box_top - (lower - upper)) / 2 - upper
         draw.text((x, y), text, font=font, fill=(255, 255, 255))
-    canvas.save(ART_FILE, quality=88, optimize=True)
-    print(f"Generated: {ART_FILE}")
+    buffer = io.BytesIO()
+    canvas.save(buffer, "JPEG", quality=88, optimize=True)
+    data = buffer.getvalue()
+    art_file = f"{ART_PREFIX}-{hashlib.sha256(data).hexdigest()[:8]}.jpg"
+    with open(art_file, "wb") as f:
+        f.write(data)
+    for old in glob.glob(f"{ART_PREFIX}*.jpg"):
+        if old != art_file:
+            os.remove(old)
+            print(f"Removed: {old}")
+    art_name = os.path.basename(art_file)
+    for path in ART_REFERENCES:
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+        new_text = ART_NAME_PATTERN.sub(art_name, text)
+        if new_text != text:
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(new_text)
+            print(f"Updated art name in: {path}")
+    print(f"Generated: {art_file}")
+
+
+def current_art_name():
+    """The one art file in docs/. Its name is in the feed's <image><url>."""
+    found = glob.glob(f"{ART_PREFIX}-*.jpg")
+    if len(found) != 1:
+        sys.exit(f"Expected one {ART_PREFIX}-<hash>.jpg, found {len(found)}. Run with --art. Nothing written.")
+    return os.path.basename(found[0])
 
 
 def main():
@@ -359,7 +392,7 @@ def main():
     if "--art" in sys.argv:
         make_art(kept)
     stamp = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S GMT")
-    write_if_changed(build_xml(kept, count, stamp))
+    write_if_changed(build_xml(kept, count, stamp, current_art_name()))
     print(f"  {count} tracks, all in Podcast Index")
     if missing:
         print("  Left out, not in Podcast Index:")
