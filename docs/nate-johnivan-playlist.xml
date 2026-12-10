@@ -2,13 +2,13 @@
   <channel>
     <author>ChadF</author>
     <title>Nate Johnivan &amp; Bands</title>
-    <description>Every track of Nate Johnivan and of the bands he fronts: Death by Lions, Drawing Monsters, Monkey Robot War, Nate Johnivan and Red Arrow Highway (157 tracks). By artist in alphabetical order, each album oldest first, in track order. Nate is a singer and songwriter from Grand Rapids, Michigan. Demos, alternate versions and his Fountain Artist Takeover are all here.</description>
+    <description>Every track of Nate Johnivan and of the bands he fronts: Death by Lions, Drawing Monsters, Monkey Robot War, Nate Johnivan, R.A.T.A.H. and Red Arrow Highway (160 tracks). By artist in alphabetical order, each album oldest first, in track order. Nate is a singer and songwriter from Grand Rapids, Michigan. Demos, alternate versions and his Fountain Artist Takeover are all here.</description>
     <link>https://wavlake.com/nate-johnivan</link>
     <language>en</language>
-    <pubDate>Thu, 10 Dec 2026 18:40:17 GMT</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 18:40:17 GMT</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 18:53:21 GMT</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:53:21 GMT</lastBuildDate>
     <image>
-      <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/nate-johnivan-playlist-art-43d082ba.jpg</url>
+      <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/nate-johnivan-playlist-art-76116a53.jpg</url>
     </image>
     <podcast:publisher>
       <podcast:remoteItem medium="publisher" rel="curator" feedGuid="a778e463-ecc3-5219-8f05-f33b3983e173" feedUrl="https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/chadf-musicl-publisher.xml"/>
@@ -337,29 +337,36 @@
       <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="f35b36a3-5233-418f-8abf-dd88bdb67823"/>
       <!-- 146. Start Again -->
       <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="c6e927df-6ee3-441a-a5e2-207897ca43f4"/>
+    <podcast:txt purpose="episode">R.A.T.A.H. - A Relationship in 3 Parts</podcast:txt>
+      <!-- 147. Chapter 1: The Beginning -->
+      <podcast:remoteItem feedGuid="9759d866-c19b-5f87-9f00-c6b6785986ce" itemGuid="27f6b0c7-167f-4edd-aa46-a336d8d2cdc5"/>
+      <!-- 148. Shapter 2: The Middle -->
+      <podcast:remoteItem feedGuid="9759d866-c19b-5f87-9f00-c6b6785986ce" itemGuid="2ad051d9-6685-4a2c-955a-328ab76686a2"/>
+      <!-- 149. Chapter 3: Happily Ever After -->
+      <podcast:remoteItem feedGuid="9759d866-c19b-5f87-9f00-c6b6785986ce" itemGuid="ab525146-726f-4cb5-a6ec-0812f6977bf3"/>
     <podcast:txt purpose="episode">Red Arrow Highway - Brothers Never Die</podcast:txt>
-      <!-- 147. Q -->
+      <!-- 150. Q -->
       <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="8aff2937-3835-4f71-aecc-fb5a78de4189"/>
-      <!-- 148. Leaving Chicago -->
+      <!-- 151. Leaving Chicago -->
       <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="6f76f1cd-3501-4b6b-ae38-b6a35078f1fe"/>
-      <!-- 149. Nobody Dies Tonight -->
+      <!-- 152. Nobody Dies Tonight -->
       <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="d5232d61-bd8d-49b5-bffa-4ab5d421e2fe"/>
-      <!-- 150. Freeze Frame -->
+      <!-- 153. Freeze Frame -->
       <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="6fa4bb12-f305-4401-be16-d24b55a5e401"/>
-      <!-- 151. Real World -->
+      <!-- 154. Real World -->
       <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="fa9d8d4a-6234-42de-abec-a6e4fa292331"/>
-      <!-- 152. Wool Jacket Wolves -->
+      <!-- 155. Wool Jacket Wolves -->
       <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="d4de01fb-e5f2-4367-852f-90afce6082cb"/>
-      <!-- 153. Never Die -->
+      <!-- 156. Never Die -->
       <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="739f9295-5aee-46a9-b4d4-a52c7f650e49"/>
-      <!-- 154. Cheers -->
+      <!-- 157. Cheers -->
       <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="e415c78f-32c5-4a25-9908-1c1edbd6c85b"/>
-      <!-- 155. Jouska -->
+      <!-- 158. Jouska -->
       <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="6686dbf9-28c3-4b51-8f4d-9fa9b8d55ce9"/>
-      <!-- 156. Brothers -->
+      <!-- 159. Brothers -->
       <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="10c0864d-03be-4fef-902c-c06ef385d725"/>
     <podcast:txt purpose="episode">Red Arrow Highway - Be Someone Better</podcast:txt>
-      <!-- 157. Better Things -->
+      <!-- 160. Better Things -->
       <podcast:remoteItem feedGuid="df624195-5953-53e4-9c54-c26859dcc56a" itemGuid="32486e4b-c2ad-404a-a94d-a30a1ec3ad7d"/>
   </channel>
 </rss>

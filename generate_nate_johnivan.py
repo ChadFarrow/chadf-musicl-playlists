@@ -7,6 +7,8 @@ Nate Johnivan, Red arrow highway, Drawing monsters, Monkey robot war, Death by l
 Doerfel-Verse Episode 60 (2025-09-17, Nate as guest) links his five Wavlake artist pages, and the
 Phantom Power Artist Hour Episode 12 calls him "the main voice behind Drawing Monsters, Monkey Robot
 War, Death by Lions, and Red Arrow Highway - in addition to his own solo music".
+Later that day Chad added R.A.T.A.H. ("nates playlist needs R.A.T.A.H."), a sixth artist: its one
+album, "A Relationship in 3 Parts", credits "Vox and Guitar: Nate Johnivan".
 
 The tracks come from the Wavlake artist publisher feeds in ARTISTS (https://wavlake.com/feed/artist/
 <id>). Each one lists every album of that artist, so a new album joins the playlist on the next run.
@@ -80,6 +82,9 @@ ARTISTS = {
     "Drawing Monsters": "https://wavlake.com/feed/artist/cbcb895d-9a01-465f-af7b-9a09ffbc29f5",
     "Monkey Robot War": "https://wavlake.com/feed/artist/821764e5-d135-4c01-95b0-e7af25e3fff0",
     "Nate Johnivan": "https://wavlake.com/feed/artist/aa909244-7555-4b52-ad88-7233860c6fb4",
+    # Added 2026-12-10 (Chad: "nates playlist needs R.A.T.A.H."). Wavlake writes it "R.a.t.a.h."; the
+    # album "A Relationship in 3 Parts" credits "Vox and Guitar: Nate Johnivan".
+    "R.A.T.A.H.": "https://wavlake.com/feed/artist/309497fd-3d6d-4dba-9122-c7f7807520e3",
     "Red Arrow Highway": "https://wavlake.com/feed/artist/09465303-930a-4ee6-a18d-063cdc7fe3c9",
 }
 # Album feeds on other hosts, added to the artist named.
@@ -92,7 +97,7 @@ EXTRA_FEEDS = {
 RESOLVER_API = "https://www.boostmebitch.com/api/episode-by-guid/batch"
 RESOLVER_BATCH = 50
 REQUEST_GAP = 2  # seconds between feed requests
-MIN_TRACKS = 100  # 151 tracks on 2026-12-10
+MIN_TRACKS = 100  # 160 tracks on 2026-12-10, with R.A.T.A.H.
 
 PUBLISHER_FEED_GUID = "a778e463-ecc3-5219-8f05-f33b3983e173"
 PUBLISHER_FEED_URL = f"{RAW_DOCS}/chadf-musicl-publisher.xml"
