@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:06:06.633Z",
+  "updatedAt": "2026-12-10T23:46:03.095Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -124,6 +124,13 @@
       "itemGuid": "f9f3cd59-cc90-49d5-b847-c75d81199726",
       "pubDate": "2026-12-09T09:41:10.000Z",
       "medium": "podcast"
+    },
+    {
+      "slug": "nick-the-rat-radio",
+      "feedGuid": "23cd2e78-6042-5834-9ca8-34feca4d02b9",
+      "feedUrl": "https://nicktherat.com/radio/feed.xml",
+      "itemGuid": "https://nicktherat.com/radio/Nick%20the%20Rat%20S1E569.mp3",
+      "pubDate": "2026-12-09T09:20:00.000Z"
     },
     {
       "slug": "bowl-after-bowl",
@@ -756,13 +763,6 @@
       "itemGuid": "c5b3532a-1b5b-4779-9c98-2f54eeaeff94",
       "pubDate": "2026-09-30T18:10:10.000Z",
       "medium": "podcast"
-    },
-    {
-      "slug": "nick-the-rat-radio",
-      "feedGuid": "23cd2e78-6042-5834-9ca8-34feca4d02b9",
-      "feedUrl": "https://nicktherat.com/radio/feed.xml",
-      "itemGuid": "https://nicktherat.com/radio/Nick%20the%20Rat%20S1E559.mp3",
-      "pubDate": "2026-09-30T09:20:00.000Z"
     },
     {
       "slug": "rollz-radio",
