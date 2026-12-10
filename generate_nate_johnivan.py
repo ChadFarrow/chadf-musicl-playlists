@@ -1,0 +1,331 @@
+#!/usr/bin/env python3
+"""
+Generate the Nate Johnivan musicL playlist: every track of Nate Johnivan and of his bands.
+
+Chad asked for it on 2026-12-10: "I want to make a Nate Johnivan musicl playlist. His bands are
+Nate Johnivan, Red arrow highway, Drawing monsters, Monkey robot war, Death by lions". Into The
+Doerfel-Verse Episode 60 (2025-09-17, Nate as guest) links his five Wavlake artist pages, and the
+Phantom Power Artist Hour Episode 12 calls him "the main voice behind Drawing Monsters, Monkey Robot
+War, Death by Lions, and Red Arrow Highway - in addition to his own solo music".
+
+The tracks come from the Wavlake artist publisher feeds in ARTISTS (https://wavlake.com/feed/artist/
+<id>). Each one lists every album of that artist, so a new album joins the playlist on the next run.
+EXTRA_FEEDS adds feeds on other hosts: the Death by Lions music video on Behind the Sch3m3s, whose
+value block pays 97 % to natejohnivan@fountain.fm.
+
+Order (Chad, 2026-12-10: "build this playlists by band or artist name in alphabetical order"):
+artists A to Z, then each artist's albums by the date of their first track, oldest first, then
+the tracks by <podcast:episode>, the track number. Wavlake feeds list tracks out of order. Each
+album starts with a <podcast:txt purpose="episode"> marker "<artist> - <album>".
+
+Every track stays, also the duplicates (Chad, 2026-12-10: "keep any duplicate tracks"): the demos
+and their later versions, "The Whole Story" (the 4-track album stitched into one), and "Fountain
+Artist Takeover", Nate's spoken timeline with songs from every band.
+
+Every track must resolve in Podcast Index, because that is how apps find a remoteItem. The script
+asks through the public boostmebitch route, as generate_hgh_hitsgiving.py does, so it needs no key.
+A track that does not resolve is left out and named in the output; it returns by itself when the
+index holds it. A failed request, or a playlist with fewer than MIN_TRACKS tracks, stops the run,
+and nothing is written.
+
+The file is deliberately NOT named *-music-playlist.xml, and it has no
+<podcast:txt purpose="source-feed">. With either one, the daily run of musicL-playlist-updater
+would take it for a show playlist and rebuild it, and the name would start the Greatest Hits
+workflow. The playlist has no value block, as no other playlist in docs/ has one: an app pays each
+track's own value block.
+
+THIS SCRIPT DOES NOT SUBMIT THE PLAYLIST TO PODCAST INDEX. Nothing runs it on a schedule. Run it
+by hand when Nate releases something, then commit the file. Wavlake has a rate limit, so the script
+waits REQUEST_GAP seconds between feed requests (about 1.5 minutes in all).
+
+The art (docs/nate-johnivan-playlist-art.jpg) is a grid of the album covers, made with Pillow and the macOS Arial Bold font;
+see make_art() and --art.
+
+Usage: python3 generate_nate_johnivan.py [--art]
+"""
+
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+import uuid
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from xml.sax.saxutils import escape, quoteattr
+
+from user_agent import USER_AGENT
+
+NAME = "nate-johnivan-playlist"
+OUTPUT_FILE = f"docs/{NAME}.xml"
+ART_FILE = f"docs/{NAME}-art.jpg"
+RAW_DOCS = "https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs"
+FEED_URL = f"{RAW_DOCS}/{NAME}.xml"
+IMAGE_URL = f"{RAW_DOCS}/{NAME}-art.jpg"
+TITLE = "Nate Johnivan & Bands"
+LINK = "https://wavlake.com/nate-johnivan"
+
+# Each artist's Wavlake publisher feed. The order here does not matter: the playlist sorts by name.
+ARTISTS = {
+    "Death by Lions": "https://wavlake.com/feed/artist/1e7f8807-31a7-454c-b612-f2563ba4cf67",
+    "Drawing Monsters": "https://wavlake.com/feed/artist/cbcb895d-9a01-465f-af7b-9a09ffbc29f5",
+    "Monkey Robot War": "https://wavlake.com/feed/artist/821764e5-d135-4c01-95b0-e7af25e3fff0",
+    "Nate Johnivan": "https://wavlake.com/feed/artist/aa909244-7555-4b52-ad88-7233860c6fb4",
+    "Red Arrow Highway": "https://wavlake.com/feed/artist/09465303-930a-4ee6-a18d-063cdc7fe3c9",
+}
+# Album feeds on other hosts, added to the artist named.
+EXTRA_FEEDS = {
+    "Death by Lions": [
+        "https://music.behindthesch3m3s.com/wp-content/uploads/Death_by_Lions/i_guess_this_will_have_to_do.xml",
+    ],
+}
+
+RESOLVER_API = "https://www.boostmebitch.com/api/episode-by-guid/batch"
+RESOLVER_BATCH = 50
+REQUEST_GAP = 2  # seconds between feed requests
+MIN_TRACKS = 100  # 151 tracks on 2026-12-10
+
+PUBLISHER_FEED_GUID = "a778e463-ecc3-5219-8f05-f33b3983e173"
+PUBLISHER_FEED_URL = f"{RAW_DOCS}/chadf-musicl-publisher.xml"
+PUBLISHER_REL = "curator"
+
+# The namespace the Podcast Namespace spec names for deriving a podcast:guid.
+PODCAST_GUID_NAMESPACE = uuid.UUID("ead4c236-bf58-58c6-a2c6-a6b28d128cb6")
+PODCAST_NAMESPACES = (
+    "https://podcastindex.org/namespace/1.0",
+    "https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md",
+)
+ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
+
+
+def fetch(url, data=None, headers=None):
+    req = urllib.request.Request(url, data=data, method="POST" if data else "GET",
+                                 headers={"User-Agent": USER_AGENT, **(headers or {})})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            return resp.read()
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        sys.exit(f"{url} failed ({e}). Nothing written.")
+
+
+def fetch_channel(url):
+    time.sleep(REQUEST_GAP)
+    try:
+        channel = ET.fromstring(fetch(url)).find("channel")
+    except ET.ParseError as e:
+        sys.exit(f"{url} does not parse ({e}). Nothing written.")
+    if channel is None:
+        sys.exit(f"{url} has no channel. Nothing written.")
+    return channel
+
+
+def podcast_child(element, local):
+    for ns in PODCAST_NAMESPACES:
+        found = element.find(f"{{{ns}}}{local}")
+        if found is not None:
+            return found
+    return None
+
+
+def podcast_children(element, local):
+    return [c for ns in PODCAST_NAMESPACES for c in element.findall(f"{{{ns}}}{local}")]
+
+
+def track_number(item, fallback):
+    text = (podcast_child(item, "episode").text if podcast_child(item, "episode") is not None else "") or ""
+    try:
+        return float(text.strip())
+    except ValueError:
+        return 10_000 + fallback
+
+
+def item_date(item):
+    try:
+        return parsedate_to_datetime(item.findtext("pubDate") or "").timestamp()
+    except (TypeError, ValueError):
+        return float("inf")
+
+
+def read_album(url):
+    """(album title, feedGuid, cover URL, first date, [(itemGuid, title), ...] in track order)."""
+    channel = fetch_channel(url)
+    guid_el = podcast_child(channel, "guid")
+    feed_guid = (guid_el.text or "").strip() if guid_el is not None else ""
+    if not feed_guid:
+        sys.exit(f"{url} has no podcast:guid. Nothing written.")
+    items = [i for i in channel.findall("item") if (i.findtext("guid") or "").strip()]
+    if not items:
+        sys.exit(f"{url} has no items. Nothing written.")
+    ordered = sorted(enumerate(items), key=lambda p: track_number(p[1], p[0]))
+    image = channel.find(f"{ITUNES}image")
+    cover = image.get("href") if image is not None else channel.findtext("image/url")
+    tracks = [((i.findtext("guid") or "").strip(), (i.findtext("title") or "").strip()) for _, i in ordered]
+    return ((channel.findtext("title") or "").strip(), feed_guid, cover, min(item_date(i) for i in items), tracks)
+
+
+def read_artist(artist, publisher_url):
+    channel = fetch_channel(publisher_url)
+    urls = [r.get("feedUrl") for r in podcast_children(channel, "remoteItem") if r.get("feedUrl")]
+    urls += EXTRA_FEEDS.get(artist, [])
+    if not urls:
+        sys.exit(f"{artist}: {publisher_url} lists no albums. Nothing written.")
+    albums = []
+    for url in urls:
+        album = read_album(url)
+        print(f"  {artist} - {album[0]}: {len(album[4])} tracks")
+        albums.append(album)
+    albums.sort(key=lambda a: (a[3], a[0].lower()))
+    return albums
+
+
+def podcast_index_answers(pairs):
+    """{"feedGuid:itemGuid": record or None}. None means the index does not hold the item."""
+    refs = [{"feedGuid": f, "itemGuid": i} for f, i in dict.fromkeys(pairs)]
+    answers = {}
+    for start in range(0, len(refs), RESOLVER_BATCH):
+        body = json.dumps({"refs": refs[start:start + RESOLVER_BATCH]}).encode("utf-8")
+        try:
+            answers.update(json.loads(fetch(RESOLVER_API, data=body, headers={"Content-Type": "application/json"}))["episodes"])
+        except (ValueError, KeyError, TypeError) as e:
+            sys.exit(f"Podcast Index lookup failed ({e}). Nothing written.")
+    return answers
+
+
+def comment_text(text):
+    """Text that is safe inside an XML comment, which cannot hold '--'."""
+    text = re.sub(r"[^\x09\x0a\x0d\x20-퟿-�\U00010000-\U0010ffff]", "", str(text))
+    return re.sub(r"-{2,}", "-", text).strip("- ")
+
+
+def build_xml(sections, count, stamp):
+    # A permanent identity: the spec's UUIDv5 of the feed URL without its scheme.
+    guid = uuid.uuid5(PODCAST_GUID_NAMESPACE, FEED_URL.split("://", 1)[1])
+    artists = [a for a, _ in sections]
+    description = (
+        f"Every track of Nate Johnivan and of the bands he fronts: {', '.join(artists[:-1])} and {artists[-1]} "
+        f"({count} tracks). By artist in alphabetical order, each album oldest first, in track order. "
+        "Nate is a singer and songwriter from Grand Rapids, Michigan. "
+        "Demos, alternate versions and his Fountain Artist Takeover are all here."
+    )
+    lines = [
+        '<rss version="2.0" xmlns:podcast="https://podcastindex.org/namespace/1.0">',
+        "  <channel>",
+        "    <author>ChadF</author>",
+        f"    <title>{escape(TITLE)}</title>",
+        f"    <description>{escape(description)}</description>",
+        f"    <link>{escape(LINK)}</link>",
+        "    <language>en</language>",
+        f"    <pubDate>{stamp}</pubDate>",
+        f"    <lastBuildDate>{stamp}</lastBuildDate>",
+        "    <image>",
+        f"      <url>{escape(IMAGE_URL)}</url>",
+        "    </image>",
+        "    <podcast:publisher>",
+        f'      <podcast:remoteItem medium="publisher" rel="{PUBLISHER_REL}" '
+        f'feedGuid="{PUBLISHER_FEED_GUID}" feedUrl={quoteattr(PUBLISHER_FEED_URL)}/>',
+        "    </podcast:publisher>",
+        "    <podcast:medium>musicL</podcast:medium>",
+        f"    <podcast:guid>{guid}</podcast:guid>",
+    ]
+    number = 0
+    for artist, albums in sections:
+        for album_title, feed_guid, _, _, tracks in albums:
+            lines.append(f'    <podcast:txt purpose="episode">{escape(f"{artist} - {album_title}")}</podcast:txt>')
+            for item_guid, track_title in tracks:
+                number += 1
+                lines.append(f"      <!-- {comment_text(f'{number}. {track_title}')} -->")
+                lines.append(f"      <podcast:remoteItem feedGuid={quoteattr(feed_guid)} itemGuid={quoteattr(item_guid)}/>")
+    lines += ["  </channel>", "</rss>", ""]
+    return "\n".join(lines)
+
+
+def without_dates(xml_text):
+    return re.sub(r"<(pubDate|lastBuildDate)>[^<]*</\1>", r"<\1></\1>", xml_text)
+
+
+def write_if_changed(new_xml):
+    """A rebuild is not a change: the dates move only when the list moved."""
+    try:
+        with open(OUTPUT_FILE, encoding="utf-8") as f:
+            if without_dates(f.read()) == without_dates(new_xml):
+                print(f"Unchanged: {OUTPUT_FILE}")
+                return
+    except OSError:
+        pass
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+        f.write(new_xml)
+    print(f"Generated: {OUTPUT_FILE}")
+
+
+def make_art(sections, size=1400, columns=6):
+    """A grid of the album covers, artists A to Z, with the title on a band in the middle."""
+    import io
+    from PIL import Image, ImageDraw, ImageFont
+
+    covers = [a[2] for _, albums in sections for a in albums if a[2]]
+    cell = size // columns
+    rows = -(-len(covers) // columns)
+    canvas = Image.new("RGB", (size, size), (17, 17, 17))
+    tiles = []
+    for url in covers:
+        time.sleep(0.5)
+        try:
+            tiles.append(Image.open(io.BytesIO(fetch(url))).convert("RGB").resize((cell, cell)))
+        except OSError:
+            continue
+    # Fill every cell: repeat the covers when there are fewer than the grid holds.
+    for n in range(columns * max(rows, columns)):
+        canvas.paste(tiles[n % len(tiles)], ((n % columns) * cell, (n // columns) * cell))
+    draw = ImageDraw.Draw(canvas, "RGBA")
+    band_top, band_bottom = int(size * 0.38), int(size * 0.62)
+    draw.rectangle([0, band_top, size, band_bottom], fill=(0, 0, 0, 215))
+    font_path = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
+    big, small = ImageFont.truetype(font_path, 132), ImageFont.truetype(font_path, 50)
+    for text, font, y in (("NATE JOHNIVAN", big, band_top + 40), ("& BANDS · musicL", small, band_bottom - 105)):
+        width = draw.textlength(text, font=font)
+        draw.text(((size - width) / 2, y), text, font=font, fill=(255, 255, 255))
+    canvas.save(ART_FILE, quality=88, optimize=True)
+    print(f"Generated: {ART_FILE}")
+
+
+def main():
+    sections = []
+    for artist in sorted(ARTISTS, key=str.lower):
+        print(f"Reading {artist}")
+        sections.append((artist, read_artist(artist, ARTISTS[artist])))
+
+    pairs = [(a[1], g) for _, albums in sections for a in albums for g, _ in a[4]]
+    answers = podcast_index_answers(pairs)
+    missing = []
+    for f, i in dict.fromkeys(pairs):
+        if f"{f}:{i}" not in answers:
+            sys.exit(f"Could not ask Podcast Index about {f} {i}. Nothing written.")
+        if answers[f"{f}:{i}"] is None:
+            missing.append((f, i))
+    kept = []
+    for artist, albums in sections:
+        new_albums = []
+        for title, feed_guid, cover, first, tracks in albums:
+            held = [(g, t) for g, t in tracks if (feed_guid, g) not in missing]
+            if held:
+                new_albums.append((title, feed_guid, cover, first, held))
+        kept.append((artist, new_albums))
+    count = sum(len(a[4]) for _, albums in kept for a in albums)
+    if count < MIN_TRACKS:
+        sys.exit(f"Only {count} tracks resolve (minimum {MIN_TRACKS}). Nothing written.")
+
+    if "--art" in sys.argv:
+        make_art(kept)
+    stamp = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S GMT")
+    write_if_changed(build_xml(kept, count, stamp))
+    print(f"  {count} tracks, all in Podcast Index")
+    if missing:
+        print("  Left out, not in Podcast Index:")
+        for f, i in missing:
+            print(f"    {f} {i}")
+
+
+if __name__ == "__main__":
+    main()

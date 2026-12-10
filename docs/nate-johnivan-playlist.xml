@@ -1,0 +1,365 @@
+<rss version="2.0" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <author>ChadF</author>
+    <title>Nate Johnivan &amp; Bands</title>
+    <description>Every track of Nate Johnivan and of the bands he fronts: Death by Lions, Drawing Monsters, Monkey Robot War, Nate Johnivan and Red Arrow Highway (157 tracks). By artist in alphabetical order, each album oldest first, in track order. Nate is a singer and songwriter from Grand Rapids, Michigan. Demos, alternate versions and his Fountain Artist Takeover are all here.</description>
+    <link>https://wavlake.com/nate-johnivan</link>
+    <language>en</language>
+    <pubDate>Thu, 10 Dec 2026 18:17:18 GMT</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:17:18 GMT</lastBuildDate>
+    <image>
+      <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/nate-johnivan-playlist-art.jpg</url>
+    </image>
+    <podcast:publisher>
+      <podcast:remoteItem medium="publisher" rel="curator" feedGuid="a778e463-ecc3-5219-8f05-f33b3983e173" feedUrl="https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/chadf-musicl-publisher.xml"/>
+    </podcast:publisher>
+    <podcast:medium>musicL</podcast:medium>
+    <podcast:guid>cf2a142f-8252-5e23-822f-4a97d7085b9f</podcast:guid>
+    <podcast:txt purpose="episode">Death by Lions - The Sheer Magnitude Of it All</podcast:txt>
+      <!-- 1. OMG -->
+      <podcast:remoteItem feedGuid="beeeef0b-51e9-52ac-b8d7-9ed54d5be3b0" itemGuid="3317db34-c350-45f9-b521-6519fe70022b"/>
+      <!-- 2. A Chemical to Balance -->
+      <podcast:remoteItem feedGuid="beeeef0b-51e9-52ac-b8d7-9ed54d5be3b0" itemGuid="8ed4bcfe-a4f9-42a7-9529-d30c3d634656"/>
+      <!-- 3. I Guess This Will Have to Do -->
+      <podcast:remoteItem feedGuid="beeeef0b-51e9-52ac-b8d7-9ed54d5be3b0" itemGuid="26b9b1a9-af8f-46d5-8e29-668b42772199"/>
+      <!-- 4. Hold the Line -->
+      <podcast:remoteItem feedGuid="beeeef0b-51e9-52ac-b8d7-9ed54d5be3b0" itemGuid="fa854a10-5ce5-4488-beb5-b63b501986cb"/>
+      <!-- 5. A Coward -->
+      <podcast:remoteItem feedGuid="beeeef0b-51e9-52ac-b8d7-9ed54d5be3b0" itemGuid="d4da346a-3589-46e7-9b92-6490092e687a"/>
+      <!-- 6. The Protaganist -->
+      <podcast:remoteItem feedGuid="beeeef0b-51e9-52ac-b8d7-9ed54d5be3b0" itemGuid="edc7c3fa-4b4b-45aa-bbea-a93f0e2162d9"/>
+    <podcast:txt purpose="episode">Death by Lions - I Guess This Will Have To Do</podcast:txt>
+      <!-- 7. I Guess This Will Have to Do -->
+      <podcast:remoteItem feedGuid="076bfcc3-14e7-5114-881c-6696afeccecc" itemGuid="60862f26-ae95-424f-8ec1-a660c4344b67"/>
+    <podcast:txt purpose="episode">Death by Lions - Thanks For Being Great</podcast:txt>
+      <!-- 8. Thanks For Being Great -->
+      <podcast:remoteItem feedGuid="69daacd1-1e22-574c-a296-601298837db6" itemGuid="6cc25ad8-89f9-4646-9af9-9d6261c96c69"/>
+      <!-- 9. Should You Need Us -->
+      <podcast:remoteItem feedGuid="69daacd1-1e22-574c-a296-601298837db6" itemGuid="0d7a44ce-aeed-4275-a07c-6bc038d7c344"/>
+      <!-- 10. The Desperate -->
+      <podcast:remoteItem feedGuid="69daacd1-1e22-574c-a296-601298837db6" itemGuid="dbce1517-313a-48af-b624-28a84ed1cadb"/>
+      <!-- 11. 400 Horses -->
+      <podcast:remoteItem feedGuid="69daacd1-1e22-574c-a296-601298837db6" itemGuid="aef1cc19-e082-4b40-aa1a-975cc98e3b9d"/>
+      <!-- 12. Sip and Fall -->
+      <podcast:remoteItem feedGuid="69daacd1-1e22-574c-a296-601298837db6" itemGuid="587430fb-cb65-4472-bc69-41dda534d774"/>
+      <!-- 13. Tyrant Kings -->
+      <podcast:remoteItem feedGuid="69daacd1-1e22-574c-a296-601298837db6" itemGuid="77003113-012e-404e-99cf-03104b265c91"/>
+    <podcast:txt purpose="episode">Drawing Monsters - Nate and Cole Find a Radio</podcast:txt>
+      <!-- 14. Chapter 1: The Setup -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="148467bd-7bd8-4fb0-8de1-acb6df4eb45e"/>
+      <!-- 15. Car Crash -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="7219015f-92a6-4d14-b913-59296afa23c2"/>
+      <!-- 16. Say When -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="5901b1d1-df80-4213-930d-e8cb499ea310"/>
+      <!-- 17. Son of Beast -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="1611c20e-4ab5-4e92-a719-e25a933ed15a"/>
+      <!-- 18. Tiny Ships -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="bf9188a7-f3a3-4ee5-9f21-555ef948bff5"/>
+      <!-- 19. Trail of Dead -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="2c15dd21-ae70-4a99-8d9b-9f1bd420794e"/>
+      <!-- 20. Chapter 2: The Adventure -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="3239f9b1-a700-4350-8fc1-e0a3b4952b3b"/>
+      <!-- 21. Between Stops -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="30c518e7-db7b-4d8f-869d-fa54db9a319e"/>
+      <!-- 22. Deep End of the Room -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="9a28e2fa-b3af-4715-8f76-46e89301b70c"/>
+      <!-- 23. Moving Day -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="a947fe1c-0bdb-4122-b347-486e21d83611"/>
+      <!-- 24. The Professor -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="fbe2d7c2-5cb4-433f-8bed-ed2323958c79"/>
+      <!-- 25. Downtown in Team -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="ea5edef8-bda7-4979-a15a-2828f88aa2ed"/>
+      <!-- 26. Chapter 3: The Big Reveal -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="cfc830fb-3ad7-414a-b6d4-28dc9f8076b7"/>
+      <!-- 27. Wealthy Street -->
+      <podcast:remoteItem feedGuid="3aea8c54-1f96-5917-9f49-d72b2941547c" itemGuid="a9976926-c1f7-43a4-9437-a1c59e8b0b7f"/>
+    <podcast:txt purpose="episode">Drawing Monsters - Old Wolf, Wrong Scene</podcast:txt>
+      <!-- 28. Old Wolf, Wrong Scene -->
+      <podcast:remoteItem feedGuid="31ff7285-d7dc-5fbd-b024-05353173f150" itemGuid="04eb18ce-e809-4006-92d2-92aa4b824dce"/>
+    <podcast:txt purpose="episode">Monkey Robot War - Relying on the Kindness of Monsters</podcast:txt>
+      <!-- 29. The Great Escape -->
+      <podcast:remoteItem feedGuid="a3d8424d-6a35-5dc1-9101-b1d82a6fbd8e" itemGuid="c1c7938a-07fa-4286-8e7d-228d1762b2ac"/>
+      <!-- 30. The Bravery -->
+      <podcast:remoteItem feedGuid="a3d8424d-6a35-5dc1-9101-b1d82a6fbd8e" itemGuid="700484b0-3513-4715-b065-8fc6bd09e4f2"/>
+      <!-- 31. Mean -->
+      <podcast:remoteItem feedGuid="a3d8424d-6a35-5dc1-9101-b1d82a6fbd8e" itemGuid="bced86c7-e833-408b-bdd0-69002de9ebbc"/>
+      <!-- 32. Physics Club -->
+      <podcast:remoteItem feedGuid="a3d8424d-6a35-5dc1-9101-b1d82a6fbd8e" itemGuid="4cfea548-0aa0-45c1-b6db-c76129260fb2"/>
+      <!-- 33. Dear John, We Should Really Talk Soon -->
+      <podcast:remoteItem feedGuid="a3d8424d-6a35-5dc1-9101-b1d82a6fbd8e" itemGuid="b057c867-9229-40e7-ae66-599668ae9a5a"/>
+      <!-- 34. Cells -->
+      <podcast:remoteItem feedGuid="a3d8424d-6a35-5dc1-9101-b1d82a6fbd8e" itemGuid="26d21f39-b6f4-4c81-81db-7cc5c371b400"/>
+      <!-- 35. Baltimore -->
+      <podcast:remoteItem feedGuid="a3d8424d-6a35-5dc1-9101-b1d82a6fbd8e" itemGuid="c9bac982-c93f-4a07-8960-2b83c932a0d1"/>
+    <podcast:txt purpose="episode">Monkey Robot War - Drive Thru</podcast:txt>
+      <!-- 36. Drive Thru -->
+      <podcast:remoteItem feedGuid="af5c2856-2d0b-5df7-a110-8b411943c151" itemGuid="5ec94dcc-ed50-4046-b4b9-cf4cb8be40e1"/>
+    <podcast:txt purpose="episode">Monkey Robot War - Paris</podcast:txt>
+      <!-- 37. Paris -->
+      <podcast:remoteItem feedGuid="00e3d398-2554-54cb-a1af-1285cd56a994" itemGuid="59651df7-e780-40c3-a5fb-ebb67d6ba331"/>
+      <!-- 38. Paris (Rebuttal) -->
+      <podcast:remoteItem feedGuid="00e3d398-2554-54cb-a1af-1285cd56a994" itemGuid="5a8c9a2d-b36a-4b33-ad15-d848d65c4c3a"/>
+    <podcast:txt purpose="episode">Monkey Robot War - Drunken Architects</podcast:txt>
+      <!-- 39. Intro -->
+      <podcast:remoteItem feedGuid="8d21fba9-40d0-5f94-8f17-bdc3817ad1c5" itemGuid="03c66054-50a0-4f56-9106-24d900c20cd5"/>
+      <!-- 40. Old -->
+      <podcast:remoteItem feedGuid="8d21fba9-40d0-5f94-8f17-bdc3817ad1c5" itemGuid="4ec2794c-a564-4c03-b485-d8136c357a8b"/>
+      <!-- 41. Circle of Wife -->
+      <podcast:remoteItem feedGuid="8d21fba9-40d0-5f94-8f17-bdc3817ad1c5" itemGuid="d82db7a4-8e38-495a-b677-a618fd6a9004"/>
+      <!-- 42. The News -->
+      <podcast:remoteItem feedGuid="8d21fba9-40d0-5f94-8f17-bdc3817ad1c5" itemGuid="48fe7d11-dedc-4312-a175-46f8621ee760"/>
+      <!-- 43. The Devil Unknown -->
+      <podcast:remoteItem feedGuid="8d21fba9-40d0-5f94-8f17-bdc3817ad1c5" itemGuid="6261c511-240a-4904-8b0a-289f3163302b"/>
+      <!-- 44. Girl Brains -->
+      <podcast:remoteItem feedGuid="8d21fba9-40d0-5f94-8f17-bdc3817ad1c5" itemGuid="f4d7d196-e436-4c0f-944c-41ea7136ce0a"/>
+      <!-- 45. Trickle Down -->
+      <podcast:remoteItem feedGuid="8d21fba9-40d0-5f94-8f17-bdc3817ad1c5" itemGuid="312f143e-d951-45e9-8b1f-033718df233b"/>
+      <!-- 46. Son of Beast -->
+      <podcast:remoteItem feedGuid="8d21fba9-40d0-5f94-8f17-bdc3817ad1c5" itemGuid="caadb326-f833-463d-8985-74a958454796"/>
+      <!-- 47. Big Dumb Mirror -->
+      <podcast:remoteItem feedGuid="8d21fba9-40d0-5f94-8f17-bdc3817ad1c5" itemGuid="592bb0f6-b9e2-4914-a07b-c61afc001cdc"/>
+      <!-- 48. The Athiest -->
+      <podcast:remoteItem feedGuid="8d21fba9-40d0-5f94-8f17-bdc3817ad1c5" itemGuid="e4191dbc-71ce-4830-aeab-80c136e5e0cd"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Tinderbox</podcast:txt>
+      <!-- 49. Time -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="d301eb50-0695-4a25-b877-6e1fd4f07c36"/>
+      <!-- 50. Bad People -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="33932ccc-c707-411b-b914-4e9a94ec7e89"/>
+      <!-- 51. We Promise We'll Buy It -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="3dedac40-8a50-4579-bea8-c7e488adba85"/>
+      <!-- 52. Mom -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="74bb6c2a-0071-4d18-a12a-ca345477d574"/>
+      <!-- 53. Surrounded -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="ee10ef21-e7d1-4ba5-858f-9663439a457f"/>
+      <!-- 54. Late -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="7ad63686-68ca-49fb-b5f3-a5426f1e87c9"/>
+      <!-- 55. Sar Chasm -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="5e2774af-1e11-4386-86cd-be27338584dd"/>
+      <!-- 56. Analysis Paralysis -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="df0e4035-dd96-42d4-9748-ad2f7444aa4a"/>
+      <!-- 57. Stranger Things -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="2155dfff-142f-4138-9607-65e8321bda85"/>
+      <!-- 58. Back Road -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="1ea099a5-bb58-493a-ba4f-fa3e47502f60"/>
+      <!-- 59. Mouth to Mouth -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="e465a2ab-3ab2-4901-b64f-eb0b8961a861"/>
+      <!-- 60. Density -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="1432bdff-80eb-4d3f-b9ae-f483b61bfb49"/>
+      <!-- 61. Creatives -->
+      <podcast:remoteItem feedGuid="537df90e-0cc4-535b-84d0-dcb3ca87f1f8" itemGuid="d1fb9eb1-d530-499b-927b-3c360ceadeee"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Singles</podcast:txt>
+      <!-- 62. The Change in Me (Feat. Cole Hansen) -->
+      <podcast:remoteItem feedGuid="3313081c-0406-59fa-ab95-01c30d03bbe0" itemGuid="80dd2ea5-7c7b-4a5a-a7ef-9d325e4d9589"/>
+      <!-- 63. White Lies -->
+      <podcast:remoteItem feedGuid="3313081c-0406-59fa-ab95-01c30d03bbe0" itemGuid="d029b907-2704-40c5-aae5-9a26bb8447cd"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Help Wanted</podcast:txt>
+      <!-- 64. Poor Eleanor -->
+      <podcast:remoteItem feedGuid="eb0636b0-8190-5c2d-b3c0-715fe386f6cf" itemGuid="6a4352a1-eea4-4ba1-ac5c-1c45651bf4cd"/>
+      <!-- 65. Losing a Friend -->
+      <podcast:remoteItem feedGuid="eb0636b0-8190-5c2d-b3c0-715fe386f6cf" itemGuid="b36c3486-d625-4b72-8beb-badc024520c9"/>
+      <!-- 66. Protection -->
+      <podcast:remoteItem feedGuid="eb0636b0-8190-5c2d-b3c0-715fe386f6cf" itemGuid="4e23fc1e-e3fc-41a6-80a8-eca5d5ec8476"/>
+      <!-- 67. Get Lost -->
+      <podcast:remoteItem feedGuid="eb0636b0-8190-5c2d-b3c0-715fe386f6cf" itemGuid="f92de16c-ac48-4c61-86e1-e69ec4ba2744"/>
+      <!-- 68. The Gallery -->
+      <podcast:remoteItem feedGuid="eb0636b0-8190-5c2d-b3c0-715fe386f6cf" itemGuid="15e393fb-bb7e-43fc-a567-bbbdd83bf3d2"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Goodbye Uncle Walt</podcast:txt>
+      <!-- 69. Goodbye Uncle Walt -->
+      <podcast:remoteItem feedGuid="4f952d69-1577-5cb2-8506-4707cd8facf0" itemGuid="1b488808-6037-4332-a0b1-25742f6356f3"/>
+    <podcast:txt purpose="episode">Nate Johnivan - it can be erased</podcast:txt>
+      <!-- 70. it can be erased -->
+      <podcast:remoteItem feedGuid="0ab5bc9d-c9fb-52f4-8b8c-64be5edf322f" itemGuid="7bc23b30-5d37-4e03-8256-543b7bf17ba8"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Fight!</podcast:txt>
+      <!-- 71. Child vs. Divorce -->
+      <podcast:remoteItem feedGuid="18843839-f79f-5b22-a842-241d0f6b12ea" itemGuid="f6a7e20e-004a-4ce8-8d2f-a50c6e65da60"/>
+      <!-- 72. Hiding vs. Bad News -->
+      <podcast:remoteItem feedGuid="18843839-f79f-5b22-a842-241d0f6b12ea" itemGuid="7bf430ff-6f92-4b44-bd3e-c4d0366e7508"/>
+      <!-- 73. Red vs. Blue -->
+      <podcast:remoteItem feedGuid="18843839-f79f-5b22-a842-241d0f6b12ea" itemGuid="a403af39-5940-4960-9e8f-a96e6e5d1331"/>
+      <!-- 74. Truth vs. Fiction -->
+      <podcast:remoteItem feedGuid="18843839-f79f-5b22-a842-241d0f6b12ea" itemGuid="cf873e57-5fc5-497a-a3f0-1c3e8c7e4625"/>
+      <!-- 75. United States of America vs. Everyone -->
+      <podcast:remoteItem feedGuid="18843839-f79f-5b22-a842-241d0f6b12ea" itemGuid="6081c4cc-e666-429c-9f94-92aa94e3324a"/>
+      <!-- 76. You vs. Grief -->
+      <podcast:remoteItem feedGuid="18843839-f79f-5b22-a842-241d0f6b12ea" itemGuid="f6b4f8ba-e517-46b7-bf47-7be759c34052"/>
+    <podcast:txt purpose="episode">Nate Johnivan - You Should Waste It</podcast:txt>
+      <!-- 77. You Should Waste It -->
+      <podcast:remoteItem feedGuid="9ae53019-ee13-527e-890c-733629467b94" itemGuid="8ed6794a-3a2b-4803-b702-eaf8fcb29fc5"/>
+    <podcast:txt purpose="episode">Nate Johnivan - The Kid, The Dad, The Mom &amp; the Tiny Window</podcast:txt>
+      <!-- 78. The Kid -->
+      <podcast:remoteItem feedGuid="b0158b79-dd81-56fc-8696-0593786e274e" itemGuid="24ce9018-4b99-4f29-83b4-11a39a028c16"/>
+      <!-- 79. The Dad -->
+      <podcast:remoteItem feedGuid="b0158b79-dd81-56fc-8696-0593786e274e" itemGuid="776a0d06-50d1-4b7e-a296-632c2f39218a"/>
+      <!-- 80. The Mom -->
+      <podcast:remoteItem feedGuid="b0158b79-dd81-56fc-8696-0593786e274e" itemGuid="8613b9a4-4a82-4ee6-b33f-393e8ee67d5e"/>
+      <!-- 81. The Tiny Window -->
+      <podcast:remoteItem feedGuid="b0158b79-dd81-56fc-8696-0593786e274e" itemGuid="326a3aaf-6afe-42cb-b0be-6e7442fe3705"/>
+    <podcast:txt purpose="episode">Nate Johnivan - The Kid, The Dad, The Mom And The Tiny Window (The Whole Story)</podcast:txt>
+      <!-- 82. The Kid, The Dad, The Mom And The Tiny Window (The Whole Story) -->
+      <podcast:remoteItem feedGuid="466bd7b6-4a58-54e3-bf4e-e60c0783a62c" itemGuid="c9c72c6c-0cdd-4f93-a1b5-acb0d437bf84"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Kids</podcast:txt>
+      <!-- 83. Kids -->
+      <podcast:remoteItem feedGuid="5f818153-57a4-59bd-8730-76a0a0b4dfbb" itemGuid="cab5d501-fd0f-42a1-886d-3725c5c58a8b"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Bowl of Oranges a Bright Eyes Cover</podcast:txt>
+      <!-- 84. Bowl of Oranges -->
+      <podcast:remoteItem feedGuid="3d3c233f-4c5a-5ef2-a136-5e71a084c4b4" itemGuid="3dcea16e-957d-47a7-9070-7b7a1fa2dabe"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Don't Worry, You Still Have Time To Ruin It - Demo</podcast:txt>
+      <!-- 85. Don't Worry, You Still Have Time To Ruin It - Demo -->
+      <podcast:remoteItem feedGuid="2474622f-b28e-5cad-82d8-ab785da84486" itemGuid="f049d460-6c57-47f9-8ddf-32a32f0011d9"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Rose</podcast:txt>
+      <!-- 86. Rose -->
+      <podcast:remoteItem feedGuid="e9010099-8851-5dbc-a721-230bb3dc2d0b" itemGuid="7e761b99-2c52-4d6f-ae99-9f0dc7544832"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Fake Love - Demo</podcast:txt>
+      <!-- 87. Fake Love - Demo -->
+      <podcast:remoteItem feedGuid="86625942-90be-56c7-b9b0-bf48b0e45d29" itemGuid="b8443651-b018-4dbe-8c1b-61e153c66ede"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Orange Pill, Pink Pill, White Pill - Demo</podcast:txt>
+      <!-- 88. Orange Pill, Pink Pill, White Pill - Demo -->
+      <podcast:remoteItem feedGuid="4cc08ce6-2e30-51f9-b1e6-69bb8188f993" itemGuid="461c8a5d-e8f4-4432-a79c-2628f52dbf61"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Fountain Artist Takeover - Nate Johnivan</podcast:txt>
+      <!-- 89. Intro - Smashing Pumpkins -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="a936358f-7080-40e2-b298-f017834a148b"/>
+      <!-- 90. My Dad -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="ec67d842-e650-44cb-a072-1e82aded421c"/>
+      <!-- 91. Pants, Pants, Underpants -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="4c279b1c-df0d-4759-8acf-0e2b2cb2d2ae"/>
+      <!-- 92. Drench -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="1cb23e9b-3ad9-4326-a15d-d2a10710f98b"/>
+      <!-- 93. Dustin -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="a1cd7fb4-a5e2-4056-b3ff-fef79c1f579d"/>
+      <!-- 94. Grocery Vultures -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="ae732eab-b915-43e0-a92a-b686fc9651b9"/>
+      <!-- 95. Drawing Monsters -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="c2611e42-6ebc-4134-a73a-31370d8318e9"/>
+      <!-- 96. Car Crash -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="e9678aa7-27f7-4acf-b36a-c79aaefede07"/>
+      <!-- 97. Monkey Robot War -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="32269690-7358-499b-8759-2e31f521b30c"/>
+      <!-- 98. Physics Club -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="d717f6e2-e5a7-4341-994c-f4dc4777fdba"/>
+      <!-- 99. R.A.T.A.H. -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="19c2a179-0bc7-4da9-9725-c2a15165fd0d"/>
+      <!-- 100. The Beginning -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="660f3752-b020-4ff5-a365-42e4f078a930"/>
+      <!-- 101. Lesly -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="8e2e31fa-ca0e-410b-8c16-5827a977f509"/>
+      <!-- 102. This Isn't A Metaphor -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="c5ef4399-3968-4306-8aa4-056cb013c23a"/>
+      <!-- 103. Having Talented Friends Is The Best -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="007af8f5-987b-4d81-b900-0a30a93b6cde"/>
+      <!-- 104. Protection With Friends -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="aada4fc5-8d34-4c13-93fd-cdaec5ae95b9"/>
+      <!-- 105. Red Arrow Highway -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="60a2fd86-1cd5-4d09-b51d-641dddd94fcb"/>
+      <!-- 106. Leaving Chicago -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="61c83031-92fc-4ede-8fa2-ecb62057709b"/>
+      <!-- 107. DDNJ -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="99380345-bcb2-4d32-a039-ed1f4781485e"/>
+      <!-- 108. Human Shield -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="15e9f703-ee3d-4825-8940-c4623a5c688c"/>
+      <!-- 109. Cenaro -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="5aeca5ed-e4e3-46a4-89aa-52759b41da56"/>
+      <!-- 110. With The Bulls -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="ebff5197-6459-493a-817e-fe0176c79195"/>
+      <!-- 111. Fear Of Death -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="f4717c42-33be-4385-a6b0-3c3e128a6945"/>
+      <!-- 112. Time Trial -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="e665eb21-dbeb-4c11-806e-86f9d8ef36a6"/>
+      <!-- 113. Death By Lions -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="73e853fa-b7ca-4137-ac31-f09d4ce77c5b"/>
+      <!-- 114. I Guess This Will Have To Do -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="70f7d5ab-31ab-4d02-9e26-c3628490a2f7"/>
+      <!-- 115. Sazerac's -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="7dded6e7-ebee-491b-832f-e1fa4cb54e8d"/>
+      <!-- 116. The Poet Barfly - Fountain Artist Takeover -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="faff5e3a-8059-4a58-8f16-920dec37365a"/>
+      <!-- 117. Outro - Thanks for Listening -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="1a1b064b-aa6d-4d8a-b0ed-f877c07e0e35"/>
+      <!-- 118. Lovable Disaster - Tentative Title -->
+      <podcast:remoteItem feedGuid="32fc15ba-4bf2-5790-bb57-4279c9514a6e" itemGuid="47c8289a-d339-4368-9cc3-98ba3f8d4097"/>
+    <podcast:txt purpose="episode">Nate Johnivan - The Poet Barfly - Demo</podcast:txt>
+      <!-- 119. The Poet Barfly - Demo -->
+      <podcast:remoteItem feedGuid="70456036-6a9c-5165-8fa7-84352259d602" itemGuid="ba10024a-d040-4b31-b61d-ea1fca19387d"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Roommates - Demo</podcast:txt>
+      <!-- 120. Roommates -->
+      <podcast:remoteItem feedGuid="bca283bd-4859-5954-8bc4-20763b06f432" itemGuid="40b9637d-faaa-4a03-b388-298a4e09256d"/>
+    <podcast:txt purpose="episode">Nate Johnivan - Tyson vs Paul</podcast:txt>
+      <!-- 121. Tyson vs Paul -->
+      <podcast:remoteItem feedGuid="04823402-c588-5338-9ea1-89b388b686f9" itemGuid="48c4db68-b7c0-4d1e-a8ab-7a5d37a10239"/>
+    <podcast:txt purpose="episode">Nate Johnivan - More</podcast:txt>
+      <!-- 122. Fake Love -->
+      <podcast:remoteItem feedGuid="97e6367c-eb3f-508d-a765-d2483ca07e21" itemGuid="3b3c6e14-c191-4f0b-a714-5f294532e471"/>
+      <!-- 123. Miracles -->
+      <podcast:remoteItem feedGuid="97e6367c-eb3f-508d-a765-d2483ca07e21" itemGuid="e956f753-6c7c-457a-a726-8f0a6514b16f"/>
+      <!-- 124. The Poet Barfly -->
+      <podcast:remoteItem feedGuid="97e6367c-eb3f-508d-a765-d2483ca07e21" itemGuid="3e74c1ff-cb30-4ab6-bb0a-acaecfed0c08"/>
+      <!-- 125. Lovable Disaster -->
+      <podcast:remoteItem feedGuid="97e6367c-eb3f-508d-a765-d2483ca07e21" itemGuid="e0fea7b2-f490-481c-ab22-d94bd7796d96"/>
+      <!-- 126. You Guys Are Soft -->
+      <podcast:remoteItem feedGuid="97e6367c-eb3f-508d-a765-d2483ca07e21" itemGuid="4753f7ec-7c16-43d1-8cf2-a71c4500ac56"/>
+      <!-- 127. Orange Pill, Pink Pill, White Pill -->
+      <podcast:remoteItem feedGuid="97e6367c-eb3f-508d-a765-d2483ca07e21" itemGuid="12bd9aca-b979-4117-aae8-8739660af8b3"/>
+      <!-- 128. The Break Up -->
+      <podcast:remoteItem feedGuid="97e6367c-eb3f-508d-a765-d2483ca07e21" itemGuid="06350946-bdf7-48e9-813e-2a94f6e18d5c"/>
+      <!-- 129. I Do It Too -->
+      <podcast:remoteItem feedGuid="97e6367c-eb3f-508d-a765-d2483ca07e21" itemGuid="6041f9c5-d5e6-422e-9ecd-57cd7f242ab5"/>
+      <!-- 130. Don't Worry, You Still Have Time To Ruin It -->
+      <podcast:remoteItem feedGuid="97e6367c-eb3f-508d-a765-d2483ca07e21" itemGuid="37d7048e-c6bb-475b-9c57-759e3d7c27aa"/>
+      <!-- 131. Room Mates -->
+      <podcast:remoteItem feedGuid="97e6367c-eb3f-508d-a765-d2483ca07e21" itemGuid="6acbe20c-ce8a-4b47-8f10-ca207abfea5b"/>
+      <!-- 132. More -->
+      <podcast:remoteItem feedGuid="97e6367c-eb3f-508d-a765-d2483ca07e21" itemGuid="dcb8744c-98cd-48dd-831b-cad0c8ef50ac"/>
+    <podcast:txt purpose="episode">Nate Johnivan - The Wedding</podcast:txt>
+      <!-- 133. Yeah, But What Do You Really Want To Say To Me -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="f57d785c-2752-42d5-b635-b0351674fbd6"/>
+      <!-- 134. Well, You Care About It -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="cbeccbc9-7360-4766-aad1-3aaa9f2cc081"/>
+      <!-- 135. The Wedding -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="e958c2d2-92b0-467f-85fc-83bd229c9947"/>
+      <!-- 136. A Clean One -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="f13f17dd-2d87-4325-939a-470ec48539ac"/>
+      <!-- 137. Household Names -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="c5df1bd8-30ad-4873-9582-b01e6f1c44f0"/>
+      <!-- 138. Last Call -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="d8f13eeb-7e73-48c4-b84a-cd3e6fa190b2"/>
+      <!-- 139. Passive Fists -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="6fdce8e3-cfb6-43d9-858c-e5011c22972b"/>
+      <!-- 140. Steal From You -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="5d8a2906-bfb4-4c1a-b5f3-f9455067cc2d"/>
+      <!-- 141. The One That Gia Wrote -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="05a6ad3b-4e94-42e6-9cf7-a7b24fff54ef"/>
+      <!-- 142. LJJ -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="ef12f50a-fcc4-495e-b98f-70b6f981dff0"/>
+      <!-- 143. Click -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="e2704e96-c0f1-4f21-970a-2e4e367b4c92"/>
+      <!-- 144. Truth Social -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="04d0c268-522b-4466-95a0-6ceedcf80eb6"/>
+      <!-- 145. Dormant Demons -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="f35b36a3-5233-418f-8abf-dd88bdb67823"/>
+      <!-- 146. Start Again -->
+      <podcast:remoteItem feedGuid="a0947b44-5fe6-5103-aa43-5d8ceb684775" itemGuid="c6e927df-6ee3-441a-a5e2-207897ca43f4"/>
+    <podcast:txt purpose="episode">Red Arrow Highway - Brothers Never Die</podcast:txt>
+      <!-- 147. Q -->
+      <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="8aff2937-3835-4f71-aecc-fb5a78de4189"/>
+      <!-- 148. Leaving Chicago -->
+      <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="6f76f1cd-3501-4b6b-ae38-b6a35078f1fe"/>
+      <!-- 149. Nobody Dies Tonight -->
+      <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="d5232d61-bd8d-49b5-bffa-4ab5d421e2fe"/>
+      <!-- 150. Freeze Frame -->
+      <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="6fa4bb12-f305-4401-be16-d24b55a5e401"/>
+      <!-- 151. Real World -->
+      <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="fa9d8d4a-6234-42de-abec-a6e4fa292331"/>
+      <!-- 152. Wool Jacket Wolves -->
+      <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="d4de01fb-e5f2-4367-852f-90afce6082cb"/>
+      <!-- 153. Never Die -->
+      <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="739f9295-5aee-46a9-b4d4-a52c7f650e49"/>
+      <!-- 154. Cheers -->
+      <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="e415c78f-32c5-4a25-9908-1c1edbd6c85b"/>
+      <!-- 155. Jouska -->
+      <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="6686dbf9-28c3-4b51-8f4d-9fa9b8d55ce9"/>
+      <!-- 156. Brothers -->
+      <podcast:remoteItem feedGuid="600ce632-d7be-55c8-9155-6de5af71d79d" itemGuid="10c0864d-03be-4fef-902c-c06ef385d725"/>
+    <podcast:txt purpose="episode">Red Arrow Highway - Be Someone Better</podcast:txt>
+      <!-- 157. Better Things -->
+      <podcast:remoteItem feedGuid="df624195-5953-53e4-9c54-c26859dcc56a" itemGuid="32486e4b-c2ad-404a-a94d-a30a1ec3ad7d"/>
+  </channel>
+</rss>
