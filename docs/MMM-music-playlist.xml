@@ -6,8 +6,8 @@
     <link>https://mmmusic.show</link>
     <podcast:txt purpose="source-feed">https://mmmusic.show/podcast/feed.xml</podcast:txt>
     <language>en</language>
-    <pubDate>Sat, 28 Nov 2026 15:58:15 GMT</pubDate>
-    <lastBuildDate>Sat, 28 Nov 2026 15:58:15 GMT</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 00:11:35 GMT</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:11:35 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/MMM-playlist-art.webp</url>
     </image>
@@ -16,6 +16,18 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>92ac9b10-20fd-4c95-a5d2-1be9681b7644</podcast:guid>
+    <podcast:txt purpose="episode">166th Edition</podcast:txt>
+      <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="0b132b78-8b79-464d-bebd-4a15f4ce523a"/>
+      <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="259477c7-fabd-4402-a24d-7ef2d0a045dd"/>
+      <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="8f259f82-0992-486d-86c1-442d45c19a6e"/>
+      <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="51045788-55ec-4bc2-ac50-619b01cd9fa8"/>
+      <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="358b7416-97aa-4d5c-b5aa-9e2bb70beb89"/>
+      <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="24b7d1e0-b8ca-4b61-a07e-6b5c6b65b033"/>
+      <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="8c476302-d1b6-49f9-80f5-40433e3dc301"/>
+      <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="91a0c2bf-b03d-42ed-8818-650980c7b324"/>
+      <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="7092d866-7a88-4b0a-85cd-7481030d5cc6"/>
+      <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="c094a55e-cdb0-4679-a38e-dbce2876b411"/>
+      <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="88848eca-89a7-4b8e-bfab-9f768ec8ba31"/>
     <podcast:txt purpose="episode">165th Edition</podcast:txt>
       <podcast:remoteItem feedGuid="59e2a481-d34c-5f47-9038-1b91602d4bb9" itemGuid="8a104686-6045-4fa5-a712-ea7d5a459306"/>
       <podcast:remoteItem feedGuid="fe96a8e0-0753-4870-a986-9c7d75c876bd" itemGuid="9ac6859b-244d-4f00-8363-f095c3c1d951"/>
