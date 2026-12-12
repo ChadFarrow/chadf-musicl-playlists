@@ -6,8 +6,8 @@
     <link>https://homegrownhits.xyz</link>
     <podcast:txt purpose="source-feed">https://feed.homegrownhits.xyz/feed.xml</podcast:txt>
     <language>en</language>
-    <pubDate>Fri, 04 Dec 2026 15:41:10 GMT</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 15:41:10 GMT</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 00:11:28 GMT</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:11:28 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/HGH-playlist-art.webp</url>
     </image>
@@ -16,6 +16,20 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>8aad8bd9-0eac-4bfe-b290-6c73f7148155</podcast:guid>
+    <podcast:txt purpose="episode">Homegrown Hits - Episode 162</podcast:txt>
+      <podcast:remoteItem feedGuid="ef5db97e-a5f3-5375-96a5-ea4749b3e8c3" itemGuid="57b4e7b2-4455-44a0-b69b-d8752343f916"/>
+      <podcast:remoteItem feedGuid="79b38f23-e459-45d9-a10b-4ce52432de58" itemGuid="6f546f83-9469-4521-9b03-daebbe1238c8"/>
+      <podcast:remoteItem feedGuid="bf12d685-6290-428e-ad6a-69f74f48b95d" itemGuid="7f0ab74b-7060-4189-841d-4220462cbd72"/>
+      <podcast:remoteItem feedGuid="dfc51831-1d1b-4f06-80e3-2f7051dc4052" itemGuid="4e3f8b0a-c992-428f-8f5d-0f2dba94fdb1"/>
+      <podcast:remoteItem feedGuid="b81d6fab-85e8-55a6-a3e0-b97870e3f77a" itemGuid="9131381a-9d7d-5976-a577-48d4a1fbd493"/>
+      <podcast:remoteItem feedGuid="b182f0e4-64a7-448c-8957-9132d44af740" itemGuid="track-1796635963016"/>
+      <podcast:remoteItem feedGuid="77c1b8a1-6f13-459c-a351-9e8ce8d82336" itemGuid="3cf96992-ec1f-43ca-9df8-a40fa2c37ca2"/>
+      <podcast:remoteItem feedGuid="3535de12-1253-4208-b2d2-b111d3b4894d" itemGuid="34fef982-290f-4114-b88b-f073c0ef1ba1"/>
+      <podcast:remoteItem feedGuid="4d7cc123-9a54-5991-b95d-4cf74b35016e" itemGuid="ccc516e5-1ae2-5201-8bee-9b3d565ec203"/>
+      <podcast:remoteItem feedGuid="2c49f6b7-65bc-5f03-b69d-bbef10f46d2f" itemGuid="9bf67f9a-dfa3-452b-9101-324d0df14197"/>
+      <podcast:remoteItem feedGuid="fc815bcf-3639-5395-ba7d-fa217ec93d32" itemGuid="3fd5491f-3e4d-4c1b-a951-bbb59f5d88b1"/>
+      <podcast:remoteItem feedGuid="f511794d-437f-5cbd-8fcd-c541652a7931" itemGuid="6eca8237-c9c5-4fde-ae50-0823d267a205"/>
+      <podcast:remoteItem feedGuid="79b38f23-e459-45d9-a10b-4ce52432de58" itemGuid="244fa292-9a46-4170-a9f2-f0f468708b87"/>
     <podcast:txt purpose="episode">Homegrown Hits - Episode 161</podcast:txt>
       <podcast:remoteItem feedGuid="3360d367-30ad-4a61-bed2-029fafffb385" itemGuid="35c49072-e385-4c98-b5e2-da6a206ee355"/>
       <podcast:remoteItem feedGuid="f182c767-6ba2-45a8-8f80-bfbe4fe65aa7" itemGuid="315a0e24-1188-4653-aab0-0f9868b596d4"/>
