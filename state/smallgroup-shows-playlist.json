@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:11:51.792Z",
+  "updatedAt": "2026-12-12T23:22:17.218Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,14 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "v4vmusic",
+      "feedGuid": "c1959795-28f1-502d-ad3e-70abf5a034a9",
+      "feedUrl": "https://cdn.kolomona.com/podcasts/v4vmusic/v4vmusic-rss.xml",
+      "itemGuid": "da49acad-582e-460f-a18b-7bb6e69db6fc",
+      "pubDate": "2026-12-12T19:40:02.000Z",
+      "medium": "podcast"
+    },
     {
       "slug": "mutton-mead-music",
       "feedGuid": "8d3aa9e5-1e42-5108-a7e0-463883d35e14",
