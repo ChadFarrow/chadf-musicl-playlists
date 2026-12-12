@@ -5,8 +5,8 @@
     <description>A podcastL playlist aggregating podcast episodes the Local Bitcoiners community has boosted, sourced from localbitcoiners.com/feeds.</description>
     <link>https://localbitcoiners.com/feeds</link>
     <language>en</language>
-    <pubDate>Sat, 12 Dec 2026 00:11:41 GMT</pubDate>
-    <lastBuildDate>Sat, 12 Dec 2026 00:11:41 GMT</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 23:09:16 GMT</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:09:16 GMT</lastBuildDate>
     <podcast:medium>podcastL</podcast:medium>
     <podcast:guid>d3f1a5e0-9c4b-4e7a-8f2d-6b1c0a9e5d3f</podcast:guid>
     <podcast:remoteItem feedGuid="d8d2b7e9-3fa3-5414-a6ef-09b082a0acc4" itemGuid="Buzzsprout-18484353"/>
@@ -1997,5 +1997,9 @@
     <podcast:remoteItem feedGuid="7f8f8ed1-704c-5448-a6b5-4c11c844ed2d" itemGuid="c4c8e5d4-a6b3-46d5-b010-caaf29a082c9"/>
     <podcast:remoteItem feedGuid="43a4f801-04a3-5897-bc32-9f905e163a36" itemGuid="0cfc78a9-7892-4bab-bb7b-e3456b03fc4f"/>
     <podcast:remoteItem feedGuid="f4f65949-6693-5a8f-b39c-be4da4d13462" itemGuid="f69a78de-ee67-11f1-82fa-af50f5e0eebf"/>
+    <podcast:remoteItem feedGuid="c7c90822-2b6b-58a5-bef0-8cd3722731cb" itemGuid="c3a63c53-25b3-413b-a61c-ac980b161551"/>
+    <podcast:remoteItem feedGuid="ac746d09-7c3b-5bcd-b28a-f12d6456ca8f" itemGuid="ae53c42e-1cbe-4bbd-9e8f-78783c574169"/>
+    <podcast:remoteItem feedGuid="cb8c973f-ed99-4658-b0d8-51524529a31d" itemGuid="21c4ea61-1473-465d-abec-94d4b58f270f"/>
+    <podcast:remoteItem feedGuid="8ab72df1-134f-5c04-a181-8927ace98cb8" itemGuid="864a46dc-60a5-4380-84cc-22b9da95ca70"/>
   </channel>
 </rss>
