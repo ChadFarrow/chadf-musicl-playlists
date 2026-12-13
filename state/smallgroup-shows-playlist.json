@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:22:17.218Z",
+  "updatedAt": "2026-12-13T22:37:50.912Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -124,6 +124,13 @@
       "itemGuid": "da49acad-582e-460f-a18b-7bb6e69db6fc",
       "pubDate": "2026-12-12T19:40:02.000Z",
       "medium": "podcast"
+    },
+    {
+      "slug": "accidentally-interesting",
+      "feedGuid": "89bf141a-f4cf-575c-b09a-75dbce16332c",
+      "feedUrl": "https://accidentallyinteresting.com/feed.xml",
+      "itemGuid": "accidentally-interesting-022",
+      "pubDate": "2026-12-12T12:00:00.000Z"
     },
     {
       "slug": "mutton-mead-music",
@@ -740,13 +747,6 @@
       "feedUrl": "https://mmo.show/wp-content/feed.xml",
       "itemGuid": "https://mmo.show/?post_type=podcast&p=5213",
       "pubDate": "2026-10-07T02:14:54.000Z"
-    },
-    {
-      "slug": "accidentally-interesting",
-      "feedGuid": "89bf141a-f4cf-575c-b09a-75dbce16332c",
-      "feedUrl": "https://accidentallyinteresting.com/feed.xml",
-      "itemGuid": "accidentally-interesting-012",
-      "pubDate": "2026-10-03T12:00:00.000Z"
     },
     {
       "slug": "mutton-mead-music",
