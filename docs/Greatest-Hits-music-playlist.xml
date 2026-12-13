@@ -7,8 +7,8 @@
     <link>https://github.com/ChadFarrow/chadf-musicl-playlists</link>
     <podcast:txt purpose="source-feed">https://github.com/ChadFarrow/chadf-musicl-playlists</podcast:txt>
     <language>en</language>
-    <pubDate>Sat, 12 Dec 2026 00:11:44 +0000</pubDate>
-    <lastBuildDate>Sat, 12 Dec 2026 00:11:44 +0000</lastBuildDate>
+    <pubDate>Sun, 13 Dec 2026 16:50:12 +0000</pubDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:50:12 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/Greatest-Hits-music-playlist.png</url>
     </image>
@@ -1844,6 +1844,7 @@
     <podcast:remoteItem feedGuid="f068ed0d-7ffa-489e-8194-224ad91d6aa8" itemGuid="dd280af6-fc60-49c2-91f8-d5931076566b" />
     <podcast:remoteItem feedGuid="f068ed0d-7ffa-489e-8194-224ad91d6aa8" itemGuid="eb1adaa0-f40d-47e0-899d-be271b7a8fa3" />
     <podcast:remoteItem feedGuid="f077a7f3-a85d-572f-ba41-147f8bdc3b77" itemGuid="cf3fa523-6e86-4210-9849-620c381bc01c" />
+    <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" itemGuid="259477c7-fabd-4402-a24d-7ef2d0a045dd" />
     <podcast:remoteItem feedGuid="f1e810fd-41d9-528c-a9d0-13af637d30b4" itemGuid="b516eab7-d8e6-43cf-860a-b14ffce28b7b" />
     <podcast:remoteItem feedGuid="f1e810fd-41d9-528c-a9d0-13af637d30b4" itemGuid="c88f4d9e-4552-4bdd-81c6-8a73d29e4404" />
     <podcast:remoteItem feedGuid="f1f83efc-8532-4ebd-b9d6-233095886109" itemGuid="7ee02b29-f0b4-4482-bef5-1c59812701a8" />
