@@ -5,13 +5,14 @@
     <description>The latest episodes from every show on smallgroupscoop.com/shows, newest first.</description>
     <link>https://smallgroupscoop.com/shows/</link>
     <language>en</language>
-    <pubDate>Sun, 13 Dec 2026 22:37:49 GMT</pubDate>
-    <lastBuildDate>Sun, 13 Dec 2026 22:37:49 GMT</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 20:31:25 GMT</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:31:25 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/smallgroup-shows-playlist-art.png</url>
     </image>
     <podcast:medium>podcastL</podcast:medium>
     <podcast:guid>5da03898-d837-435d-9474-4be9a6c95e13</podcast:guid>
+    <podcast:remoteItem feedGuid="e0ac9365-689c-5043-8804-15b9dfcc545a" feedUrl="https://feed.behindthesch3m3s.com/feed.xml" itemGuid="5c519a58-d3e9-4a84-ad25-4641bb86102e"/>
     <podcast:remoteItem feedGuid="c1959795-28f1-502d-ad3e-70abf5a034a9" feedUrl="https://cdn.kolomona.com/podcasts/v4vmusic/v4vmusic-rss.xml" itemGuid="da49acad-582e-460f-a18b-7bb6e69db6fc"/>
     <podcast:remoteItem feedGuid="89bf141a-f4cf-575c-b09a-75dbce16332c" feedUrl="https://accidentallyinteresting.com/feed.xml" itemGuid="accidentally-interesting-022"/>
     <podcast:remoteItem feedGuid="8d3aa9e5-1e42-5108-a7e0-463883d35e14" feedUrl="https://mmmusic.show/podcast/feed.xml" itemGuid="9a359f02-265d-4867-a3f4-2f41e79236c9"/>
@@ -147,7 +148,6 @@
     <podcast:remoteItem feedGuid="c5e5322c-0144-498b-b8d9-a4eb958cf98a" feedUrl="https://serve.podhome.fm/rss/c5e5322c-0144-498b-b8d9-a4eb958cf98a" itemGuid="81b21be9-9360-43a1-a907-cd27927b7484"/>
     <podcast:remoteItem feedGuid="e0ac9365-689c-5043-8804-15b9dfcc545a" feedUrl="https://feed.behindthesch3m3s.com/feed.xml" itemGuid="e733052a-b553-4a2a-8a7f-1f0e7c754b87"/>
     <podcast:remoteItem feedGuid="054525df-0123-5647-8421-dd9083e56636" feedUrl="https://www.absna6pack.com/?format=rss" itemGuid="5e8e4af89f932a4f8dc55486:5e8f306098ae344efaa56591:69a4c20777079f35dbaee6ec"/>
-    <podcast:remoteItem feedGuid="e0ac9365-689c-5043-8804-15b9dfcc545a" feedUrl="https://feed.behindthesch3m3s.com/feed.xml" itemGuid="f5120cf6-db1b-4114-a6ae-d51ccb8e0ca5"/>
     <podcast:remoteItem feedGuid="c5e5322c-0144-498b-b8d9-a4eb958cf98a" feedUrl="https://serve.podhome.fm/rss/c5e5322c-0144-498b-b8d9-a4eb958cf98a" itemGuid="5eda42d5-452d-4d34-a2d0-2ce622b9cb81"/>
     <podcast:remoteItem feedGuid="c5e5322c-0144-498b-b8d9-a4eb958cf98a" feedUrl="https://serve.podhome.fm/rss/c5e5322c-0144-498b-b8d9-a4eb958cf98a" itemGuid="15d74449-c86f-45a4-ac8d-4d3aae832b90"/>
     <podcast:remoteItem feedGuid="054525df-0123-5647-8421-dd9083e56636" feedUrl="https://www.absna6pack.com/?format=rss" itemGuid="5e8e4af89f932a4f8dc55486:5e8f306098ae344efaa56591:696b0484ae8c9773021d3eba"/>
