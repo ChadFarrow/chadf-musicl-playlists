@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:37:50.912Z",
+  "updatedAt": "2026-12-14T20:31:27.715Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,14 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "behind-the-sch3m3s",
+      "feedGuid": "e0ac9365-689c-5043-8804-15b9dfcc545a",
+      "feedUrl": "https://feed.behindthesch3m3s.com/feed.xml",
+      "itemGuid": "5c519a58-d3e9-4a84-ad25-4641bb86102e",
+      "pubDate": "2026-12-14T06:03:43.000Z",
+      "medium": "podcast"
+    },
     {
       "slug": "v4vmusic",
       "feedGuid": "c1959795-28f1-502d-ad3e-70abf5a034a9",
@@ -1149,14 +1157,6 @@
       "feedUrl": "https://www.absna6pack.com/?format=rss",
       "itemGuid": "5e8e4af89f932a4f8dc55486:5e8f306098ae344efaa56591:69a4c20777079f35dbaee6ec",
       "pubDate": "2026-03-02T02:56:37.000Z"
-    },
-    {
-      "slug": "behind-the-sch3m3s",
-      "feedGuid": "e0ac9365-689c-5043-8804-15b9dfcc545a",
-      "feedUrl": "https://feed.behindthesch3m3s.com/feed.xml",
-      "itemGuid": "f5120cf6-db1b-4114-a6ae-d51ccb8e0ca5",
-      "pubDate": "2026-02-17T22:38:59.000Z",
-      "medium": "podcast"
     },
     {
       "slug": "between-the-sch3m3s",
