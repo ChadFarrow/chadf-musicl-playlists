@@ -4,6 +4,13 @@ Generate Greatest Hits MusicL Playlist
 
 Analyzes all individual musicL playlists and creates a data-driven "Greatest Hits"
 playlist featuring songs that appear 2+ times across playlists, organized by play count.
+
+Each song's remoteItem carries the optional feedUrl when one is known, so an app need not
+look the feed up. The URL comes from the show playlists first (the first one in
+PLAYLIST_FILES order that has it), then from the URL this file already holds, and only
+the rest is looked up in Podcast Index (feed_urls.lookup). So a URL is only added, never
+lost to an outage, and a steady run makes almost no lookups. A song with no URL stays
+in, with its feedGuid only.
 """
 
 import xml.etree.ElementTree as ET
@@ -13,6 +20,8 @@ import uuid
 import os
 import re
 import io
+
+import feed_urls
 
 # Namespace for Podcasting 2.0
 PODCAST_NS = "{https://podcastindex.org/namespace/1.0}"
@@ -110,11 +119,14 @@ def collect_all_songs(playlist_files):
     Parse all playlist files and count song frequencies.
 
     Returns:
-        Counter object with (feedGuid, itemGuid) tuples as keys
+        Counter object with (feedGuid, itemGuid) tuples as keys, and
+        {feedGuid: feedUrl} from the playlists' own remoteItems (first file wins)
     """
     print(f"Processing {len(playlist_files)} musicL playlists...\n")
 
     all_songs = []
+    # Apart from the Counter, so a URL can never split one song's count in two.
+    known_urls = {}
 
     for filename in playlist_files:
         filepath = os.path.join("docs", filename)
@@ -125,9 +137,27 @@ def collect_all_songs(playlist_files):
 
         songs = parse_playlist(filepath)
         all_songs.extend(songs)
+        for guid, url in feed_urls.urls_in_file(filepath).items():
+            known_urls.setdefault(guid, url)
         print(f"  ✓ {filename}: {len(songs)} songs")
 
-    return Counter(all_songs)
+    return Counter(all_songs), known_urls
+
+
+def resolve_feed_urls(frequency_groups, known_urls, output_file):
+    """
+    {feedGuid: feedUrl or None} for every feed in the playlist.
+
+    Show playlists first, then the URL the published file already holds, then a
+    lookup for the rest. A failed lookup gives None, and the song stays without one.
+    """
+    needed = sorted({feed_guid for songs in frequency_groups.values() for feed_guid, _ in songs})
+    previous = feed_urls.urls_in_file(output_file)
+    urls = {g: known_urls.get(g) or previous.get(g) for g in needed}
+    missing = [g for g in needed if not urls[g]]
+    print(f"\nFeed URLs: {len(needed) - len(missing)} of {len(needed)} feeds known, looking up {len(missing)}")
+    urls.update(feed_urls.lookup(missing))
+    return urls
 
 
 def filter_and_group_by_frequency(song_counts, min_frequency=2):
@@ -193,7 +223,7 @@ def existing_guid(output_file):
     return m.group(1) if m else None
 
 
-def generate_xml(frequency_groups, output_file):
+def generate_xml(frequency_groups, output_file, urls=None):
     """
     Generate the Greatest Hits XML feed.
     """
@@ -275,6 +305,10 @@ def generate_xml(frequency_groups, output_file):
         for feed_guid, item_guid in frequency_groups[frequency]:
             remote_item = ET.SubElement(channel, f"{PODCAST_NS}remoteItem")
             remote_item.set("feedGuid", feed_guid)
+            # Optional (the spec's fallback); ElementTree escapes it.
+            feed_url = (urls or {}).get(feed_guid)
+            if feed_url:
+                remote_item.set("feedUrl", feed_url)
             remote_item.set("itemGuid", item_guid)
 
     # Serialize, then decide whether the timestamps are allowed to move.
@@ -358,7 +392,7 @@ def main():
     Main execution function.
     """
     # Collect and count all songs
-    song_counts = collect_all_songs(PLAYLIST_FILES)
+    song_counts, known_urls = collect_all_songs(PLAYLIST_FILES)
 
     if not song_counts:
         print("\n✗ No songs found. Check that playlist files exist in docs/ directory.")
@@ -370,8 +404,12 @@ def main():
     # Print statistics
     print_statistics(song_counts, frequency_groups)
 
+    urls = resolve_feed_urls(frequency_groups, known_urls, OUTPUT_FILE)
+    print(f"Songs with a feed URL: {sum(1 for songs in frequency_groups.values() for g, _ in songs if urls.get(g)):,}"
+          f" of {sum(len(songs) for songs in frequency_groups.values()):,}")
+
     # Generate XML output
-    generate_xml(frequency_groups, OUTPUT_FILE)
+    generate_xml(frequency_groups, OUTPUT_FILE, urls)
 
     print("\n✓ Greatest Hits playlist generation complete!")
 

@@ -54,6 +54,14 @@ MusicL playlists reference tracks from external podcast feeds using the `<podcas
 
 - **feedGuid**: Unique identifier for the source podcast feed
 - **itemGuid**: Unique identifier for the specific track/episode within that feed
+- **feedUrl** (optional): the song feed's URL, the spec's fallback, so an app need not look the feed up (Chad, 2026-12-14). The scripts here write it as `feedGuid feedUrl itemGuid` when they know it, and a song with no URL stays in with its feedGuid only. The daily show playlists get it from `musicL-playlist-updater`.
+
+`feed_urls.py` is the shared helper. `lookup()` asks Podcast Index through `POST https://www.boostmebitch.com/api/by-guid/batch` (no key; 100 guids a call, 30 calls a minute) and never raises: a failed call gives no URL and never stops a script or drops a song. `clean_url()` strips the URL (PI keeps pasted whitespace) and encodes it. Where each script takes the URL:
+
+- `generate_onlyboosts_top_songs.py`: the chart row's `show.feed` (it had this before `feed_urls.py`).
+- `generate_nate_johnivan.py`: the album feed URL it read the tracks from. No lookup.
+- `generate_hgh_hitsgiving.py`: a fresh lookup; for a feed the lookup does not answer, the URL its published file holds.
+- `generate_greatest_hits.py`: the show playlists first, then the URL its published file holds, then a lookup of the rest only. So CI makes almost no lookups, and an outage never removes a URL. 47 of 1,192 feeds had no PI record on 2026-12-14.
 
 ### Feed Headers
 
@@ -158,6 +166,6 @@ Since this is a static repository, there are no build or test commands. Common o
 
 ## Notes
 
-- **One User-Agent for every script request**: `USER_AGENT` in `user_agent.py`, `chadf-musicl-playlists/<APP_VERSION> (+https://chadfarrow.github.io/chadf-musicl-playlists/)`. `generate_onlyboosts_top_songs.py` and `generate_hgh_hitsgiving.py` import it, so run them from this folder as `python3 <script>` (not `python3 -I`, which drops the folder from the import path). The repo has no package file, so `APP_VERSION` there is its version. No email, no browser name: until 2026-11-27 both scripts sent `Mozilla/5.0 (compatible; chadf-musicl-playlists; +<GitHub URL>)`, and every probed host gave the same answer for the new name. A change to `user_agent.py` runs the OnlyBoosts build in CI, as a change to its script does.
+- **One User-Agent for every script request**: `USER_AGENT` in `user_agent.py`, `chadf-musicl-playlists/<APP_VERSION> (+https://chadfarrow.github.io/chadf-musicl-playlists/)`. `generate_onlyboosts_top_songs.py`, `generate_hgh_hitsgiving.py` and `feed_urls.py` (which the other three generators import) import it, so run them from this folder as `python3 <script>` (not `python3 -I`, which drops the folder from the import path). The repo has no package file, so `APP_VERSION` there is its version. No email, no browser name: until 2026-11-27 both scripts sent `Mozilla/5.0 (compatible; chadf-musicl-playlists; +<GitHub URL>)`, and every probed host gave the same answer for the new name. A change to `user_agent.py` runs the OnlyBoosts build in CI, as a change to its script does.
 - The `.cursorrules` file references an unrelated tech stack (React, Vite, Firebase, etc.) - these are **NOT** used in this repository and can be ignored
 - `PORT_HANDLING.md` contains documentation for an unrelated volo-app project - this is legacy and not relevant to the musicL playlists
