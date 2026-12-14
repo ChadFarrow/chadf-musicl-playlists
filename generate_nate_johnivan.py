@@ -27,7 +27,8 @@ Artist Takeover", Nate's spoken timeline with songs from every band.
 Every track must resolve in Podcast Index, because that is how apps find a remoteItem. The script
 asks through the public boostmebitch route, as generate_hgh_hitsgiving.py does, so it needs no key.
 A track that does not resolve is left out and named in the output; it returns by itself when the
-index holds it. A failed request, or a playlist with fewer than MIN_TRACKS tracks, stops the run,
+index holds it. Each remoteItem carries the optional feedUrl: the album feed URL that the script
+read the tracks from (the artist feed's remoteItem, or EXTRA_FEEDS), so no lookup is needed. A failed request, or a playlist with fewer than MIN_TRACKS tracks, stops the run,
 and nothing is written.
 
 The file is deliberately NOT named *-music-playlist.xml, and it has no
@@ -63,6 +64,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from xml.sax.saxutils import escape, quoteattr
 
+import feed_urls
 from user_agent import USER_AGENT
 
 NAME = "nate-johnivan-playlist"
@@ -161,7 +163,7 @@ def item_date(item):
 
 
 def read_album(url):
-    """(album title, feedGuid, cover URL, first date, [(itemGuid, title), ...] in track order)."""
+    """(album title, feedGuid, cover URL, first date, [(itemGuid, title), ...] in track order, feed URL)."""
     channel = fetch_channel(url)
     guid_el = podcast_child(channel, "guid")
     feed_guid = (guid_el.text or "").strip() if guid_el is not None else ""
@@ -174,7 +176,8 @@ def read_album(url):
     image = channel.find(f"{ITUNES}image")
     cover = image.get("href") if image is not None else channel.findtext("image/url")
     tracks = [((i.findtext("guid") or "").strip(), (i.findtext("title") or "").strip()) for _, i in ordered]
-    return ((channel.findtext("title") or "").strip(), feed_guid, cover, min(item_date(i) for i in items), tracks)
+    return ((channel.findtext("title") or "").strip(), feed_guid, cover, min(item_date(i) for i in items), tracks,
+            feed_urls.clean_url(url))
 
 
 def read_artist(artist, publisher_url):
@@ -243,12 +246,13 @@ def build_xml(sections, count, stamp, art_name):
     ]
     number = 0
     for artist, albums in sections:
-        for album_title, feed_guid, _, _, tracks in albums:
+        for album_title, feed_guid, _, _, tracks, feed_url in albums:
             lines.append(f'    <podcast:txt purpose="episode">{escape(f"{artist} - {album_title}")}</podcast:txt>')
             for item_guid, track_title in tracks:
                 number += 1
                 lines.append(f"      <!-- {comment_text(f'{number}. {track_title}')} -->")
-                lines.append(f"      <podcast:remoteItem feedGuid={quoteattr(feed_guid)} itemGuid={quoteattr(item_guid)}/>")
+                lines.append(f"      <podcast:remoteItem feedGuid={quoteattr(feed_guid)}"
+                             f"{feed_urls.attribute(feed_url)} itemGuid={quoteattr(item_guid)}/>")
     lines += ["  </channel>", "</rss>", ""]
     return "\n".join(lines)
 
@@ -385,10 +389,10 @@ def main():
     kept = []
     for artist, albums in sections:
         new_albums = []
-        for title, feed_guid, cover, first, tracks in albums:
+        for title, feed_guid, cover, first, tracks, feed_url in albums:
             held = [(g, t) for g, t in tracks if (feed_guid, g) not in missing]
             if held:
-                new_albums.append((title, feed_guid, cover, first, held))
+                new_albums.append((title, feed_guid, cover, first, held, feed_url))
         kept.append((artist, new_albums))
     count = sum(len(a[4]) for _, albums in kept for a in albums)
     if count < MIN_TRACKS:
@@ -398,7 +402,8 @@ def main():
         make_art(kept)
     stamp = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S GMT")
     write_if_changed(build_xml(kept, count, stamp, current_art_name()))
-    print(f"  {count} tracks, all in Podcast Index")
+    with_url = sum(len(a[4]) for _, albums in kept for a in albums if a[5])
+    print(f"  {count} tracks, all in Podcast Index, {with_url} with a feed URL")
     if missing:
         print("  Left out, not in Podcast Index:")
         for f, i in missing:

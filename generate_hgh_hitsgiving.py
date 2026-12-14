@@ -20,6 +20,10 @@ A song whose audio is gone stays in the playlist, as the episode played it (Chad
 2026-11-26: "put the dead songs in"). On the first run, 5 songs hosted on RSS Blue answered
 HTTP 410, and so did their feeds. The script does not check the audio.
 
+Each song's remoteItem carries the optional feedUrl when Podcast Index holds the feed
+(feed_urls.lookup; the HGH splits carry no URL). A failed lookup keeps the URL the published
+file already holds, and else writes the song with its feedGuid only. It never stops the run.
+
 The files are deliberately NOT named *-music-playlist.xml, and they have no
 <podcast:txt purpose="source-feed">. With either one, the daily run of musicL-playlist-updater
 would take the file for a show playlist (its FEEDS.md parse takes names with -music-playlist,
@@ -57,6 +61,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from xml.sax.saxutils import escape, quoteattr
 
+import feed_urls
 from user_agent import USER_AGENT
 
 HGH_FEED = "https://feed.homegrownhits.xyz/feed.xml"
@@ -180,7 +185,7 @@ def comment_text(text):
     return re.sub(r"-{2,}", "-", text).strip("- ")
 
 
-def build_xml(episode, episode_title, notes, link, tracks, answers, stamp):
+def build_xml(episode, episode_title, notes, link, tracks, answers, urls, stamp):
     # A permanent identity: the spec's UUIDv5 of the feed URL without its scheme.
     guid = uuid.uuid5(PODCAST_GUID_NAMESPACE, episode.feed_url.split("://", 1)[1])
     description = (
@@ -215,7 +220,8 @@ def build_xml(episode, episode_title, notes, link, tracks, answers, stamp):
         record = answers[f"{feed_guid}:{item_guid}"]
         label = "{}. {} ({})".format(number, record.get("title"), record.get("feedTitle"))
         lines.append(f"      <!-- {comment_text(label)} -->")
-        lines.append(f"      <podcast:remoteItem feedGuid={quoteattr(feed_guid)} itemGuid={quoteattr(item_guid)}/>")
+        lines.append(f"      <podcast:remoteItem feedGuid={quoteattr(feed_guid)}"
+                     f"{feed_urls.attribute(urls.get(feed_guid))} itemGuid={quoteattr(item_guid)}/>")
     lines += ["  </channel>", "</rss>", ""]
     return "\n".join(lines)
 
@@ -254,17 +260,27 @@ def main():
     if failed:
         sys.exit("Podcast Index does not hold:\n  " + "\n  ".join(failed) + "\nNothing written.")
 
+    # A fresh lookup, so a feed that moved gets its new URL. The published files fill
+    # in a feed that the lookup could not answer for.
+    previous = {}
+    for episode in EPISODES:
+        for guid, url in feed_urls.urls_in_file(episode.output_file).items():
+            previous.setdefault(guid, url)
+    song_feeds = [f for _, _, tracks in found.values() for f, _ in tracks]
+    urls = {**previous, **feed_urls.lookup(song_feeds)}
+
     stamp = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S GMT")
     built = []
     for episode in EPISODES:
         episode_title, notes, tracks = found[episode.item_guid]
         record = answers[f"{HGH_FEED_GUID}:{episode.item_guid}"]
         link = f"https://podcastindex.org/podcast/{record['feedId']}?episode={record['id']}"
-        xml_text = build_xml(episode, episode_title, notes, link, tracks, answers, stamp)
-        built.append((episode, len(tracks), xml_text))
-    for episode, count, xml_text in built:
+        xml_text = build_xml(episode, episode_title, notes, link, tracks, answers, urls, stamp)
+        with_url = sum(1 for f, _ in tracks if urls.get(f))
+        built.append((episode, len(tracks), with_url, xml_text))
+    for episode, count, with_url, xml_text in built:
         write_if_changed(episode.output_file, xml_text)
-        print(f"  {episode.title}: {count} tracks, all in Podcast Index")
+        print(f"  {episode.title}: {count} tracks, all in Podcast Index, {with_url} with a feed URL")
 
 
 if __name__ == "__main__":
