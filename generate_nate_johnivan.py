@@ -104,6 +104,11 @@ MIN_TRACKS = 100  # 160 tracks on 2026-12-10, with R.A.T.A.H.
 PUBLISHER_FEED_GUID = "a778e463-ecc3-5219-8f05-f33b3983e173"
 PUBLISHER_FEED_URL = f"{RAW_DOCS}/chadf-musicl-publisher.xml"
 PUBLISHER_REL = "curator"
+# The npub of the playlist's maker, ChadF. Boost Me Bitch lists a curated playlist that names the
+# signed-in npub in that person's "Your music playlists" (Chad, 2026-12-14: Nate's playlist belongs
+# in his own section at the top, not in a public one). It is the same tag that BMB's own playlist
+# feeds write, <podcast:txt purpose="npub">, so an app reads one form for both.
+OWNER_NPUB = "npub177fz5zkm87jdmf0we2nz7mm7uc2e7l64uzqrv6rvdrsg8qkrg7yqx0aaq7"
 
 # The namespace the Podcast Namespace spec names for deriving a podcast:guid.
 PODCAST_GUID_NAMESPACE = uuid.UUID("ead4c236-bf58-58c6-a2c6-a6b28d128cb6")
@@ -243,6 +248,7 @@ def build_xml(sections, count, stamp, art_name):
         "    </podcast:publisher>",
         "    <podcast:medium>musicL</podcast:medium>",
         f"    <podcast:guid>{guid}</podcast:guid>",
+        f'    <podcast:txt purpose="npub">{OWNER_NPUB}</podcast:txt>',
     ]
     number = 0
     for artist, albums in sections:
