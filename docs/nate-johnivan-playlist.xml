@@ -15,6 +15,7 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>cf2a142f-8252-5e23-822f-4a97d7085b9f</podcast:guid>
+    <podcast:txt purpose="npub">npub177fz5zkm87jdmf0we2nz7mm7uc2e7l64uzqrv6rvdrsg8qkrg7yqx0aaq7</podcast:txt>
     <podcast:txt purpose="episode">Death by Lions - The Sheer Magnitude Of it All</podcast:txt>
       <!-- 1. OMG -->
       <podcast:remoteItem feedGuid="beeeef0b-51e9-52ac-b8d7-9ed54d5be3b0" feedUrl="https://wavlake.com/feed/music/e9ae5762-130d-4a16-b8b2-98804cc1802e" itemGuid="3317db34-c350-45f9-b521-6519fe70022b"/>

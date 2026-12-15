@@ -69,6 +69,7 @@ Each playlist feed must include:
 - `<podcast:medium>musicL</podcast:medium>` - Identifies this as a music playlist
 - `<podcast:guid>` - Unique identifier for the playlist
 - `<podcast:txt purpose="source-feed">` - Link to the original/source RSS feed (when applicable)
+- `<podcast:txt purpose="npub">` - The maker's npub, on a playlist ChadF made by hand that is not a show playlist (today only Nate Johnivan & Bands; `OWNER_NPUB` in `generate_nate_johnivan.py`). Boost Me Bitch lists a curated playlist that names the signed-in npub in that person's "Your music playlists" (Chad, 2026-12-14). It is the same tag that BMB's own playlist feeds write. The show playlists do not carry it: they stay in BMB's public "Curated music playlists" list.
 - Standard RSS metadata: title, description, image, author, etc.
 
 ### GitHub Pages Deployment
