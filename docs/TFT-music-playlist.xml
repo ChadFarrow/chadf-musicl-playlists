@@ -6,8 +6,8 @@
     <link>https://serve.podhome.fm/two-for-tunestr</link>
     <podcast:txt purpose="source-feed">https://serve.podhome.fm/rss/fafd2bfc-98ac-5010-9fcb-7403abfd420a</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 14 Dec 2026 20:30:53 GMT</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 20:30:53 GMT</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 02:48:49 GMT</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:48:49 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/TFT-playlist-art.png</url>
     </image>
@@ -16,6 +16,25 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>5c979397-5336-48a4-8e9e-782bed5139a3</podcast:guid>
+    <podcast:txt purpose="episode">Year 1: Tuned In &amp; Turned Up</podcast:txt>
+      <podcast:remoteItem feedGuid="5756c1de-eaa9-5248-901a-d1a6e4b031f6" feedUrl="https://wavlake.com/feed/music/c418bcaa-bf17-42b0-b324-e3afc56eb6d8" itemGuid="01ea0ed4-efd3-4993-b9d1-abd1f945073a"/>
+      <podcast:remoteItem feedGuid="5756c1de-eaa9-5248-901a-d1a6e4b031f6" feedUrl="https://wavlake.com/feed/music/c418bcaa-bf17-42b0-b324-e3afc56eb6d8" itemGuid="c63939e4-7661-46aa-995b-7ce77d5186a2"/>
+      <podcast:remoteItem feedGuid="d6c422e2-2129-5288-a5b6-2411929a48e8" feedUrl="https://feeds.wavlake.com/v1/album/naddr1qqjxgdrxxuunzcen956xgvrr956xvcny94sn2dpn943nzvekv4jnwwrp89jx2q3q5mup5rlpy7tcy5z4nfskr7ply0f7ms3xxcfcrggt03szwnn3zjuqxpqqqzz4kzvdw35" itemGuid="2495d025-5f72-4819-a1b5-96d20de01097"/>
+      <podcast:remoteItem feedGuid="04a56b2c-aa51-5cf5-adec-ca4e4c122308" feedUrl="https://www.wavlake.com/feed/33eeda7e-8591-4ff5-83f8-f36a879b0a09" itemGuid="1c43b75f-b003-4482-9f37-a606792b4f3c"/>
+      <podcast:remoteItem feedGuid="f511794d-437f-5cbd-8fcd-c541652a7931" feedUrl="https://www.doerfelverse.com/artists/opus/opus/opus.xml" itemGuid="088c8c1b-4753-4bc6-9ae3-08bcbddb3aa1"/>
+      <podcast:remoteItem feedGuid="f511794d-437f-5cbd-8fcd-c541652a7931" feedUrl="https://www.doerfelverse.com/artists/opus/opus/opus.xml" itemGuid="540541a9-1b3e-41bf-b5c8-6c01d023f0dc"/>
+      <podcast:remoteItem feedGuid="0934956d-b598-52fd-834b-039826493937" feedUrl="https://www.wavlake.com/feed/7305e2eb-fe96-46c4-b945-b07dfb8439fd" itemGuid="c80f69df-4517-4b65-b2b7-a5ecab5a67dd"/>
+      <podcast:remoteItem feedGuid="d2cfef1f-ee87-50d7-9e03-c53ac0260e2f" feedUrl="https://www.wavlake.com/feed/ba843b13-bd09-4964-944b-cd64678edac7" itemGuid="448317db-14f3-4377-8d04-5b5130401f88"/>
+      <podcast:remoteItem feedGuid="9d8ce850-8275-4a74-9622-1fd0cbe4b41d" feedUrl="https://headstarts.uk/msp/jaded-jester/Icarus.xml" itemGuid="02d87336-16e3-4c6c-83bc-659cecf9d5f9"/>
+      <podcast:remoteItem feedGuid="9d8ce850-8275-4a74-9622-1fd0cbe4b41d" feedUrl="https://headstarts.uk/msp/jaded-jester/Icarus.xml" itemGuid="483ed9f7-1d71-4ef2-982f-9f87874bf60f"/>
+      <podcast:remoteItem feedGuid="a53d97a2-21a9-5850-957f-20e6e1f1817b" feedUrl="https://wavlake.com/feed/music/10b19a49-4990-4bde-8012-ff62af4a771c" itemGuid="6deecdbd-e7bb-4d0f-94b5-a189c2f18ae8"/>
+      <podcast:remoteItem feedGuid="a53d97a2-21a9-5850-957f-20e6e1f1817b" feedUrl="https://wavlake.com/feed/music/10b19a49-4990-4bde-8012-ff62af4a771c" itemGuid="857b4194-9e44-41a6-8668-fd45ec5cef29"/>
+      <podcast:remoteItem feedGuid="7b54c75e-989c-554f-8acc-a08b1a47d1c0" feedUrl="https://angelsjunkmusic.com/music/media/latency/feed.xml" itemGuid="81cb6e32-252f-5f44-bdaf-7ba286dfdf34"/>
+      <podcast:remoteItem feedGuid="b81d6fab-85e8-55a6-a3e0-b97870e3f77a" feedUrl="https://angelsjunkmusic.com/music/media/digital-dust/feed.xml" itemGuid="12a47f97-be45-51c1-8f2a-5777b92d9f04"/>
+      <podcast:remoteItem feedGuid="6782774c-17e1-5f60-821f-93a9d5296da7" feedUrl="https://www.wavlake.com/feed/adace4b8-07e2-4235-8a19-109460ee9e0a" itemGuid="ff5a733d-3d01-4d33-b481-04fe3406c204"/>
+      <podcast:remoteItem feedGuid="bbccda7f-e6b1-5831-97cc-de4c02d8ca72" feedUrl="https://wavlake.com/feed/music/19f07589-789e-46bf-851e-4f8b05b4363c" itemGuid="689cad4e-1e86-42c3-84b9-0dfec8b38f95"/>
+      <podcast:remoteItem feedGuid="79b38f23-e459-45d9-a10b-4ce52432de58" feedUrl="https://www.doerfelverse.com/artists/middleseason/ep-reflexiones.xml" itemGuid="32ce999d-00cb-4f77-a2fb-0f509f578786"/>
+      <podcast:remoteItem feedGuid="79b38f23-e459-45d9-a10b-4ce52432de58" feedUrl="https://www.doerfelverse.com/artists/middleseason/ep-reflexiones.xml" itemGuid="244fa292-9a46-4170-a9f2-f0f468708b87"/>
     <podcast:txt purpose="episode">Zero Guardrails</podcast:txt>
       <podcast:remoteItem feedGuid="d577b6cd-8c41-548b-abba-60e1502a94df" feedUrl="https://feed.justcast.com/shows/true-blue/audioposts.rss" itemGuid="https://justcast.com/shows/44721/audioposts/1246518"/>
       <podcast:remoteItem feedGuid="08612ae5-aa23-47f7-81c4-8cfafea8237f" feedUrl="https://willshare.com/podcasts/things/things.xml" itemGuid="58cf5faa-27c1-45fb-aff0-b9af68fcab49"/>
