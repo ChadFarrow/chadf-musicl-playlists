@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:59:25.828Z",
+  "updatedAt": "2026-12-18T13:40:22.465Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,30 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "chad-and-reeds-podcast",
+      "feedGuid": "7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
+      "feedUrl": "https://serve.podhome.fm/rss/7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
+      "itemGuid": "37236941-0684-4b07-b6a0-22bc4cbb219f",
+      "pubDate": "2026-12-18T11:00:00.000Z",
+      "medium": "podcast"
+    },
+    {
+      "slug": "homegrown-hits",
+      "feedGuid": "ac746d09-7c3b-5bcd-b28a-f12d6456ca8f",
+      "feedUrl": "https://feed.homegrownhits.xyz/feed.xml",
+      "itemGuid": "2173d9be-4a42-4800-aa78-be38600f5bca",
+      "pubDate": "2026-12-17T21:20:00.000Z",
+      "medium": "podcast"
+    },
+    {
+      "slug": "behind-the-sch3m3s",
+      "feedGuid": "e0ac9365-689c-5043-8804-15b9dfcc545a",
+      "feedUrl": "https://feed.behindthesch3m3s.com/feed.xml",
+      "itemGuid": "c4665088-8adb-4cd8-ac6b-313287b47d50",
+      "pubDate": "2026-12-17T20:23:17.000Z",
+      "medium": "podcast"
+    },
     {
       "slug": "nick-the-rat-radio",
       "feedGuid": "23cd2e78-6042-5834-9ca8-34feca4d02b9",
@@ -773,14 +797,6 @@
       "medium": "podcast"
     },
     {
-      "slug": "homegrown-hits",
-      "feedGuid": "ac746d09-7c3b-5bcd-b28a-f12d6456ca8f",
-      "feedUrl": "https://feed.homegrownhits.xyz/feed.xml",
-      "itemGuid": "4aa51b8c-939b-4058-93c5-242c1a1c7839",
-      "pubDate": "2026-10-01T21:20:00.000Z",
-      "medium": "podcast"
-    },
-    {
       "slug": "lightning-thrashes",
       "feedGuid": "d5e73072-64a2-56a3-9dcd-4a00bfe561d5",
       "feedUrl": "https://sirlibre.com/lightning-thrashes-rss.xml",
@@ -810,14 +826,6 @@
       "feedUrl": "https://serve.podhome.fm/rss/8f2eb0c0-3627-59cf-85fc-4e252ddb6954",
       "itemGuid": "4c271c37-a65c-46b2-bd14-87e1ff401448",
       "pubDate": "2026-09-29T16:15:00.000Z",
-      "medium": "podcast"
-    },
-    {
-      "slug": "chad-and-reeds-podcast",
-      "feedGuid": "7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
-      "feedUrl": "https://serve.podhome.fm/rss/7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
-      "itemGuid": "14d1ad17-52ff-43a8-ab3c-97a2a770ca59",
-      "pubDate": "2026-09-25T10:00:00.000Z",
       "medium": "podcast"
     },
     {
@@ -1141,14 +1149,6 @@
       "feedUrl": "https://serve.podhome.fm/rss/c5e5322c-0144-498b-b8d9-a4eb958cf98a",
       "itemGuid": "81b21be9-9360-43a1-a907-cd27927b7484",
       "pubDate": "2026-03-28T09:23:57.000Z",
-      "medium": "podcast"
-    },
-    {
-      "slug": "behind-the-sch3m3s",
-      "feedGuid": "e0ac9365-689c-5043-8804-15b9dfcc545a",
-      "feedUrl": "https://feed.behindthesch3m3s.com/feed.xml",
-      "itemGuid": "e733052a-b553-4a2a-8a7f-1f0e7c754b87",
-      "pubDate": "2026-03-17T19:12:36.000Z",
       "medium": "podcast"
     },
     {
