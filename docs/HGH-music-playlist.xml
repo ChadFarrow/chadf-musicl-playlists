@@ -6,8 +6,8 @@
     <link>https://homegrownhits.xyz</link>
     <podcast:txt purpose="source-feed">https://feed.homegrownhits.xyz/feed.xml</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 14 Dec 2026 20:29:06 GMT</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 20:29:06 GMT</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 13:40:02 GMT</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:40:02 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/HGH-playlist-art.webp</url>
     </image>
@@ -16,6 +16,23 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>8aad8bd9-0eac-4bfe-b290-6c73f7148155</podcast:guid>
+    <podcast:txt purpose="episode">Homegrown Hits - Episode 163</podcast:txt>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="be15639d-3c00-4d6a-a78d-18be7d99980b"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="584953af-7321-4bfe-882d-7cadd697e807"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="2b8cef29-6aa5-4e2f-a726-92f916f2424a"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="b94b1090-8c7f-4c59-87ad-b8034ec058b3"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="d9967416-d0d3-4559-b111-98d47fb657e7"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="37e84f08-905c-4f19-9dea-18b3ffef11b4"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="5b960e74-5bc8-40cb-a64a-37222ccc95dc"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="50faf7bf-ac8f-4c33-aa62-0ac0ae87c134"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="9ea0f8d4-9b6d-4cff-a883-0d7f5eb3f6ff"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="1d195c31-e18c-4f78-be5c-7ff28a60dbbd"/>
+      <podcast:remoteItem feedGuid="bac17f09-ef21-5218-811b-8e61775c9d67" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Rockstar.xml" itemGuid="33a56f6c-f8f5-460a-a09b-6449343c22a8"/>
+      <podcast:remoteItem feedGuid="a2d2e313-9cbd-5169-b89c-ab07b33ecc33" feedUrl="https://files.heycitizen.xyz/Songs/Albums/The-Heycitizen-Experience/the_heycitizen_experience.xml" itemGuid="ea838a3e-9d71-422a-96ae-2ffb80f895c6"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="7ee6253a-b6f1-452c-bdf2-c7eb9b292311"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="7ffba461-4860-4603-aaa6-69923f0d7e56"/>
+      <podcast:remoteItem feedGuid="f275657c-4b58-563a-ad3b-91b65035b3d8" feedUrl="https://www.doerfelverse.com/feeds/merry-christmix.xml" itemGuid="2067c246-f714-411a-98f0-5f1e9ac85003"/>
+      <podcast:remoteItem feedGuid="f275657c-4b58-563a-ad3b-91b65035b3d8" feedUrl="https://www.doerfelverse.com/feeds/merry-christmix.xml" itemGuid="a9e5a32d-1d01-4d30-8134-713eb0ea977d"/>
     <podcast:txt purpose="episode">Homegrown Hits - Episode 162</podcast:txt>
       <podcast:remoteItem feedGuid="ef5db97e-a5f3-5375-96a5-ea4749b3e8c3" feedUrl="https://zine.bitpunk.fm/feeds/spectral-hiding.xml" itemGuid="57b4e7b2-4455-44a0-b69b-d8752343f916"/>
       <podcast:remoteItem feedGuid="79b38f23-e459-45d9-a10b-4ce52432de58" feedUrl="https://www.doerfelverse.com/artists/middleseason/ep-reflexiones.xml" itemGuid="6f546f83-9469-4521-9b03-daebbe1238c8"/>
