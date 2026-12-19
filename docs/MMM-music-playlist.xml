@@ -6,8 +6,8 @@
     <link>https://mmmusic.show</link>
     <podcast:txt purpose="source-feed">https://mmmusic.show/podcast/feed.xml</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 14 Dec 2026 20:30:32 GMT</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 20:30:32 GMT</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 12:58:11 GMT</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:58:11 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/MMM-playlist-art.webp</url>
     </image>
@@ -16,6 +16,15 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>92ac9b10-20fd-4c95-a5d2-1be9681b7644</podcast:guid>
+    <podcast:txt purpose="episode">167th Edition - Christmas Special IV</podcast:txt>
+      <podcast:remoteItem feedGuid="187f22db-79cb-5ac4-aa60-54e424e3915e" feedUrl="https://files.heycitizen.xyz/Songs/Albums/Lofi-Experience/lofi.xml" itemGuid="83b608cb-fbb8-4cc4-895e-bd1cf2b08ae3"/>
+      <podcast:remoteItem feedGuid="d6d051f1-16e4-5131-a2f5-c89570a37f8e" feedUrl="https://lunaticfriend.s3.us-west-1.amazonaws.com/christmas/bryans-christmas.xml" itemGuid="26415954-0f0d-4301-8e64-5a53cecafa10"/>
+      <podcast:remoteItem feedGuid="01f2ee3a-5393-5523-ab1a-85cf5da4c838" feedUrl="https://wavlake.com/feed/music/29ece5e7-31fd-4123-8a06-22c2f62bab4a" itemGuid="4f066ca7-8a8e-4ee6-a670-8f4faaff7bcb"/>
+      <podcast:remoteItem feedGuid="e8616c0d-f175-5c6b-a01b-32952cf6f96d" feedUrl="https://wavlake.com/feed/music/503d9774-a1e5-4c44-a323-f0a5cac2d181" itemGuid="a1196c9b-03b8-43f1-9223-5c0ed3c58006"/>
+      <podcast:remoteItem feedGuid="a2d2e313-9cbd-5169-b89c-ab07b33ecc33" feedUrl="https://files.heycitizen.xyz/Songs/Albums/The-Heycitizen-Experience/the_heycitizen_experience.xml" itemGuid="ea838a3e-9d71-422a-96ae-2ffb80f895c6"/>
+      <podcast:remoteItem feedGuid="77c1b8a1-6f13-459c-a351-9e8ce8d82336" feedUrl="https://mmmusic.show/gauge44/Sorte_Menn_Untitled_Christmas_EP/Untitled_Christmas_EP.xml" itemGuid="fc63efe6-828f-4c80-93fa-d717e2a34f98"/>
+      <podcast:remoteItem feedGuid="77c1b8a1-6f13-459c-a351-9e8ce8d82336" feedUrl="https://mmmusic.show/gauge44/Sorte_Menn_Untitled_Christmas_EP/Untitled_Christmas_EP.xml" itemGuid="5932a869-50f5-4de5-a252-d64f068d7ea5"/>
+      <podcast:remoteItem feedGuid="c4090a61-1124-58e3-9e34-a4e52bfcdea9" feedUrl="https://wavlake.com/feed/music/5ad6b739-49cd-4ff7-9fdf-825642ac386c" itemGuid="e29cd8de-5d42-47c6-88ec-44bf2d875cf7"/>
     <podcast:txt purpose="episode">166th Edition</podcast:txt>
       <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" feedUrl="https://mmmusic.show/msp/Childish_Songs_LP/feed/Childish_Songs_LP_feed.xml" itemGuid="0b132b78-8b79-464d-bebd-4a15f4ce523a"/>
       <podcast:remoteItem feedGuid="f0d63abd-f382-4be7-ae99-479e131cad1f" feedUrl="https://mmmusic.show/msp/Childish_Songs_LP/feed/Childish_Songs_LP_feed.xml" itemGuid="259477c7-fabd-4402-a24d-7ef2d0a045dd"/>
