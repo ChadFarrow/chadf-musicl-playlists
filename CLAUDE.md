@@ -24,9 +24,9 @@ The repository contains two types of feeds:
    - Aggregates all individual playlists using `<podcast:medium>publisher</podcast:medium>`
    - Uses `<podcast:remoteItem medium="musicL">` tags to reference each playlist feed by its `feedGuid`, `feedUrl` and `feedImg`
    - Serves as a single discovery point for all ChadF musicL playlists
-   - Lists every musicL feed in `docs/` except the two OnlyBoosts Top Songs chart playlists (they stay out of Podcast Index by decision). The Nate Johnivan playlist is listed too. The podcastL playlists are not listed. `OBSH-music-playlist` (The OnlyBoosts Social Hour, a show that `musicL-playlist-updater` builds like TFT) is not a chart playlist, so it is listed. The Homegrown Hits Hitsgiving playlists are listed too, right after HGH.
+   - Lists every musicL feed in `docs/` except the two OnlyBoosts Top Songs chart playlists (they stay out of Podcast Index by decision). The Nate Johnivan and 3:33 playlists are listed too. The podcastL playlists are not listed. `OBSH-music-playlist` (The OnlyBoosts Social Hour, a show that `musicL-playlist-updater` builds like TFT) is not a chart playlist, so it is listed. The Homegrown Hits Hitsgiving playlists are listed too, right after HGH.
    - Can also list ChadF's playlists made on Boost Me Buddy (`https://www.boostmebuddy.com/feeds/playlists/<id>.xml`). None is listed since 2026-12-04: Chad deleted the two that were (`ed79e282-…` and `a4aa16f4-…`), and their feeds answered `410 Gone`. Remove a BMB entry when its feed answers 410. Those are listed **one way**: a feed names only one publisher, and each BMB playlist names its BMB publisher feed (`/feeds/publishers/<npub>.xml`, boostmebitch #586). Add a new BMB playlist here by hand: its `feedGuid` is the `<podcast:guid>` in its feed.
-   - **The link goes both ways.** Each listed playlist carries a `<podcast:publisher>` block with one `<podcast:remoteItem medium="publisher" rel="curator">` that points back here (the [publisher spec](https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/examples/publishers/publishers.md): an app discards a one-way link). The block sits right before `<podcast:medium>`. `generate_greatest_hits.py`, `generate_hgh_hitsgiving.py` and `generate_nate_johnivan.py` write it, and `musicL-playlist-updater` writes it for the playlists it rebuilds. The back-link has no `itemGuid`, so the track readers skip it.
+   - **The link goes both ways.** Each listed playlist carries a `<podcast:publisher>` block with one `<podcast:remoteItem medium="publisher" rel="curator">` that points back here (the [publisher spec](https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/examples/publishers/publishers.md): an app discards a one-way link). The block sits right before `<podcast:medium>`. `generate_greatest_hits.py`, `generate_hgh_hitsgiving.py`, `generate_nate_johnivan.py` and `generate_three_thirty_three.py` write it, and `musicL-playlist-updater` writes it for the playlists it rebuilds. The back-link has no `itemGuid`, so the track readers skip it.
    - **`rel="curator"` on both sides** (each entry here and each back-link; podcast-namespace PR #793). musicindex.org counts a role only when both sides give the same set, and with no agreed role it calls a publisher an artist when the playlists' author matches its name. `curator` is not one of the PR's starting tokens yet; it is proposed there.
    - Must use the `https://podcastindex.org/namespace/1.0` namespace. The old GitHub namespace URL made a namespace-aware parser see no medium, no guid and no children.
 
@@ -60,6 +60,7 @@ MusicL playlists reference tracks from external podcast feeds using the `<podcas
 
 - `generate_onlyboosts_top_songs.py`: the chart row's `show.feed` (it had this before `feed_urls.py`).
 - `generate_nate_johnivan.py`: the album feed URL it read the tracks from. No lookup.
+- `generate_three_thirty_three.py`: the feed URL that Podcast Index gave in the scan (`state/3-33-songs.json`). No lookup.
 - `generate_hgh_hitsgiving.py`: a fresh lookup; for a feed the lookup does not answer, the URL its published file holds.
 - `generate_greatest_hits.py`: the show playlists first, then the URL its published file holds, then a lookup of the rest only. So CI makes almost no lookups, and an outage never removes a URL. 47 of 1,192 feeds had no PI record on 2026-12-14.
 
@@ -69,7 +70,7 @@ Each playlist feed must include:
 - `<podcast:medium>musicL</podcast:medium>` - Identifies this as a music playlist
 - `<podcast:guid>` - Unique identifier for the playlist
 - `<podcast:txt purpose="source-feed">` - Link to the original/source RSS feed (when applicable)
-- `<podcast:txt purpose="npub">` - The maker's npub, on a playlist ChadF made by hand that is not a show playlist (today only Nate Johnivan & Bands; `OWNER_NPUB` in `generate_nate_johnivan.py`). Boost Me Bitch lists a curated playlist that names the signed-in npub in that person's "Your music playlists" (Chad, 2026-12-14). It is the same tag that BMB's own playlist feeds write. The show playlists do not carry it: they stay in BMB's public "Curated music playlists" list.
+- `<podcast:txt purpose="npub">` - The maker's npub, on a playlist ChadF made by hand that is not a show playlist (today Nate Johnivan & Bands and 3:33; `OWNER_NPUB` in `generate_nate_johnivan.py`). Boost Me Bitch lists a curated playlist that names the signed-in npub in that person's "Your music playlists" (Chad, 2026-12-14). It is the same tag that BMB's own playlist feeds write. The show playlists do not carry it: they stay in BMB's public "Curated music playlists" list.
 - Standard RSS metadata: title, description, image, author, etc.
 
 ### GitHub Pages Deployment
@@ -155,6 +156,21 @@ Two playlists come from the charts at https://onlyboosts.social/music/songs:
 - The Wavlake value blocks all pay one Wavlake node, so they do not identify an artist. The artist page and the publisher feed do.
 - Keep the file name free of `-music-playlist`, `-muic-playlist` and `-musicl-`, and do not add a `source-feed` tag, for the same reasons as the Hitsgiving playlists.
 
+### 3:33 Playlist
+
+`docs/3-33-playlist.xml` ("3:33", guid `7ae0b795-dd92-5809-a065-70710a4e0c58`) holds songs that are exactly 3 minutes and 33 seconds long (213 seconds, the length that the feed states). Chad asked for it on 2026-12-18. 184 songs on that day, from 207 candidates.
+
+- `generate_three_thirty_three.py` builds it by hand only, with no workflow (about 5 minutes). The candidates are in `state/3-33-songs.json`. `--scan` finds them again: it reads every music feed in Podcast Index (358 calls, about 8 minutes) with the key from the Keychain, so it runs on the Mac mini only. Without `--scan` no key is needed.
+- A song stays only when Podcast Index and its live feed still say 213 seconds and its audio answers. A song that fails is left out and named in the output, and returns by itself when it passes. A song with no value block stays in.
+- One entry per song. Artist and title do not find every copy: a label feed writes other titles (Crem Road), and JÄST ("In The Thrill Of The Night") and D.D.Jones ("Rust" and "Holy Water") each put one file up twice under two titles. So the script also compares the audio address, and, for one artist, the file size with the first 64 KB.
+- The newest feed wins, except where `PREFERRED_FEEDS` names the artist's own.
+- Order: artists A to Z, never more than 2 songs of one artist in a row; the next ones of that artist are spread over the list.
+- Channel `<itunes:explicit>` is `true` when a song in it is explicit.
+- The audio check leaves out the OP3 prefix of the address, so it does not count as a download.
+- The art is a PNG with the hash in its name, as for the Nate Johnivan playlist. `--art` makes it again and writes the new name everywhere.
+- It is not in Podcast Index, and no podping was sent (2026-12-18): Chad decides that.
+- Keep the file name free of `-music-playlist`, `-muic-playlist` and `-musicl-`, and do not add a `source-feed` tag, for the same reasons as the Hitsgiving playlists.
+
 ## Common Tasks
 
 Since this is a static repository, there are no build or test commands. Common operations:
@@ -167,6 +183,6 @@ Since this is a static repository, there are no build or test commands. Common o
 
 ## Notes
 
-- **One User-Agent for every script request**: `USER_AGENT` in `user_agent.py`, `chadf-musicl-playlists/<APP_VERSION> (+https://chadfarrow.github.io/chadf-musicl-playlists/)`. `generate_onlyboosts_top_songs.py`, `generate_hgh_hitsgiving.py` and `feed_urls.py` (which the other three generators import) import it, so run them from this folder as `python3 <script>` (not `python3 -I`, which drops the folder from the import path). The repo has no package file, so `APP_VERSION` there is its version. No email, no browser name: until 2026-11-27 both scripts sent `Mozilla/5.0 (compatible; chadf-musicl-playlists; +<GitHub URL>)`, and every probed host gave the same answer for the new name. A change to `user_agent.py` runs the OnlyBoosts build in CI, as a change to its script does.
+- **One User-Agent for every script request**: `USER_AGENT` in `user_agent.py`, `chadf-musicl-playlists/<APP_VERSION> (+https://chadfarrow.github.io/chadf-musicl-playlists/)`. `generate_onlyboosts_top_songs.py`, `generate_hgh_hitsgiving.py`, `generate_three_thirty_three.py` and `feed_urls.py` (which the other generators import) import it, so run them from this folder as `python3 <script>` (not `python3 -I`, which drops the folder from the import path). The repo has no package file, so `APP_VERSION` there is its version. No email, no browser name: until 2026-11-27 both scripts sent `Mozilla/5.0 (compatible; chadf-musicl-playlists; +<GitHub URL>)`, and every probed host gave the same answer for the new name. A change to `user_agent.py` runs the OnlyBoosts build in CI, as a change to its script does.
 - The `.cursorrules` file references an unrelated tech stack (React, Vite, Firebase, etc.) - these are **NOT** used in this repository and can be ignored
 - `PORT_HANDLING.md` contains documentation for an unrelated volo-app project - this is legacy and not relevant to the musicL playlists
