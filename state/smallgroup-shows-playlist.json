@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:40:22.465Z",
+  "updatedAt": "2026-12-19T12:58:30.383Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,14 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "mutton-mead-music",
+      "feedGuid": "8d3aa9e5-1e42-5108-a7e0-463883d35e14",
+      "feedUrl": "https://mmmusic.show/podcast/feed.xml",
+      "itemGuid": "fad4eb31-6915-4f1f-b65e-4b3f13b1332a",
+      "pubDate": "2026-12-18T21:58:39.000Z",
+      "medium": "podcast"
+    },
     {
       "slug": "chad-and-reeds-podcast",
       "feedGuid": "7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
@@ -778,14 +786,6 @@
       "feedUrl": "https://www.doerfelverse.com/feeds/intothedoerfelverse.xml",
       "itemGuid": "d2623c9a-da5e-4ffb-929d-91e25843349c",
       "pubDate": "2026-10-07T18:11:44.000Z",
-      "medium": "podcast"
-    },
-    {
-      "slug": "mutton-mead-music",
-      "feedGuid": "8d3aa9e5-1e42-5108-a7e0-463883d35e14",
-      "feedUrl": "https://mmmusic.show/podcast/feed.xml",
-      "itemGuid": "008bee69-a876-4db1-8546-755bf9f48cf2",
-      "pubDate": "2026-10-02T20:23:22.000Z",
       "medium": "podcast"
     },
     {
