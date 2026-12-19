@@ -36,6 +36,14 @@ musicL playlists of one artist's whole catalog, built by hand with a script. The
    - Feed URL: https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/nate-johnivan-playlist.xml
    - To rebuild after a new release: `python3 generate_nate_johnivan.py`.
 
+## Theme Playlist Feeds
+
+musicL playlists of songs that have one thing in common, built by hand with a script. The updater's RSS loop does not take them.
+
+1. **3-33-playlist.xml** - `docs/3-33-playlist.xml` (3:33: songs that are exactly 3 minutes and 33 seconds long)
+   - Feed URL: https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/3-33-playlist.xml
+   - To check the songs again: `python3 generate_three_thirty_three.py`. To look for new ones too: add `--scan`.
+
 ## Chart Playlist Feeds
 
 musicL playlists built from a public chart, not from a source RSS feed. The updater's RSS loop does not take them.
@@ -59,7 +67,7 @@ Playlists of full podcast episodes (`<podcast:medium>podcastL</podcast:medium>`)
 
 ## Publisher Feed
 
-- **chadf-musicl-publisher.xml** - `docs/chadf-musicl-publisher.xml` (Publisher feed. It lists every musicL playlist in this repo, the Homegrown Hits specials and the Nate Johnivan playlist included, except the two OnlyBoosts Top Songs chart playlists, and each listed playlist links back to it with `<podcast:publisher>`. It can also list ChadF's Boost Me Buddy playlists, one way: they link back to their Boost Me Buddy publisher feed. None is listed since 2026-12-04, when Chad deleted the two that were.)
+- **chadf-musicl-publisher.xml** - `docs/chadf-musicl-publisher.xml` (Publisher feed. It lists every musicL playlist in this repo, the Homegrown Hits specials, the Nate Johnivan playlist and the 3:33 playlist included, except the two OnlyBoosts Top Songs chart playlists, and each listed playlist links back to it with `<podcast:publisher>`. It can also list ChadF's Boost Me Buddy playlists, one way: they link back to their Boost Me Buddy publisher feed. None is listed since 2026-12-04, when Chad deleted the two that were.)
   - Feed URL: https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/chadf-musicl-publisher.xml
 
 ## OPML
