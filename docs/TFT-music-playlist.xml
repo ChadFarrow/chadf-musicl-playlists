@@ -6,8 +6,8 @@
     <link>https://serve.podhome.fm/two-for-tunestr</link>
     <podcast:txt purpose="source-feed">https://serve.podhome.fm/rss/fafd2bfc-98ac-5010-9fcb-7403abfd420a</podcast:txt>
     <language>en</language>
-    <pubDate>Wed, 16 Dec 2026 02:48:49 GMT</pubDate>
-    <lastBuildDate>Wed, 16 Dec 2026 02:48:49 GMT</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 01:08:17 GMT</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:08:17 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/TFT-playlist-art.png</url>
     </image>
@@ -544,7 +544,7 @@
       <podcast:remoteItem feedGuid="f2d242f6-4e01-5cb2-90ff-5c51ed83377f" feedUrl="https://www.leuenbergmusic.com/podcast/cant-hold-me-down/feed.xml" itemGuid="01cantholdmedown"/>
       <podcast:remoteItem feedGuid="aa937d9e-5b75-5d65-9115-09cac8e24b45" feedUrl="https://wavlake.com/feed/music/d886637d-13d6-490a-bd4d-010b2b8ddff6" itemGuid="87965742-bc89-4597-a2e9-d232214ccec4"/>
       <podcast:remoteItem feedGuid="aa937d9e-5b75-5d65-9115-09cac8e24b45" feedUrl="https://wavlake.com/feed/music/d886637d-13d6-490a-bd4d-010b2b8ddff6" itemGuid="4fac416f-16df-48b6-9429-eb2c2a8b74d5"/>
-      <podcast:remoteItem feedGuid="87750227-32d0-5154-8944-a6c65cf57157" feedUrl="https://headstarts.uk/msp/frankie-peroni/Seaforth%20Road.xml" itemGuid="98b2eec4-9f9a-40ec-8885-f872bc6bc419"/>
+      <podcast:remoteItem feedGuid="7b2228f8-9963-483d-8741-1b6f37f830c4" feedUrl="https://headstarts.uk/msp/frankie-peroni/singles/Singles.xml" itemGuid="98b2eec4-9f9a-40ec-8885-f872bc6bc419"/>
       <podcast:remoteItem feedGuid="7b2228f8-9963-483d-8741-1b6f37f830c4" feedUrl="https://headstarts.uk/msp/frankie-peroni/singles/Singles.xml" itemGuid="796d5041-eb9b-46fd-8cad-6a11932f3508"/>
       <podcast:remoteItem feedGuid="fb9782db-90a3-5375-87b5-7605e728dd4b" feedUrl="https://feeds.fountain.fm/5H9Kr7JWC2Yrurp7U8Bi" itemGuid="443a0d15-9f3c-410e-9c72-573bec65ddcb"/>
       <podcast:remoteItem feedGuid="0b108871-ab2d-530b-bcb3-2e03e09a7b32" feedUrl="https://feeds.fountain.fm/E5Z8vwywPotayiHOEAr7" itemGuid="c20df286-2d2d-4e68-9ecc-f53909920da8"/>
@@ -835,7 +835,7 @@
       <podcast:remoteItem feedGuid="c1fd79f4-7bdd-5dd1-8074-264c97f0f857" feedUrl="https://headstarts.uk/msp/Edwin-Williamson/edwin-williamson-the-westend-sessions.xml" itemGuid="5cfc9604-7344-4314-97bb-95774c372afe"/>
       <podcast:remoteItem feedGuid="54d743de-5a01-5405-8c32-b792e99db350" feedUrl="https://www.wavlake.com/feed/a3aaf7d2-c36d-4911-896f-d9f4b3ee5a37" itemGuid="0ef8617e-2e91-4cd6-975e-285b8edee328"/>
       <podcast:remoteItem feedGuid="b237002b-e957-570f-80ad-4e3c3c2ec186" feedUrl="https://www.wavlake.com/feed/6b7793b8-fd9d-432b-af1a-184cd41aaf9d" itemGuid="bd4f7999-9369-4338-a4f9-d43ec3e2a49a"/>
-      <podcast:remoteItem feedGuid="87750227-32d0-5154-8944-a6c65cf57157" feedUrl="https://headstarts.uk/msp/frankie-peroni/Seaforth%20Road.xml" itemGuid="98b2eec4-9f9a-40ec-8885-f872bc6bc419"/>
+      <podcast:remoteItem feedGuid="7b2228f8-9963-483d-8741-1b6f37f830c4" feedUrl="https://headstarts.uk/msp/frankie-peroni/singles/Singles.xml" itemGuid="98b2eec4-9f9a-40ec-8885-f872bc6bc419"/>
       <podcast:remoteItem feedGuid="6725424d-08a9-5fc2-a352-b8b2dd09a323" feedUrl="https://www.wavlake.com/feed/4b6201e9-3f8f-4305-92f7-dc95fbddcf93" itemGuid="4da250a3-fc55-47ca-955b-9ff3126b17c4"/>
       <podcast:remoteItem feedGuid="2cbfc960-18a5-5216-af54-312ba45a3f7b" feedUrl="https://wavlake.com/feed/music/0792a774-6996-4be8-a2e7-7bf8ff0f3c37" itemGuid="1e75b446-05c6-4262-a194-de184cb264ed"/>
       <podcast:remoteItem feedGuid="69b675bd-93ee-581a-b502-e930491620f6" feedUrl="https://feeds.rssblue.com/i-dont-wanna-be-here" itemGuid="4c356703-8b86-52aa-987b-c0c718d203c9"/>
