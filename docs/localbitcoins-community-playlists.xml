@@ -5,8 +5,8 @@
     <description>A podcastL playlist aggregating podcast episodes the Local Bitcoiners community has boosted, sourced from localbitcoiners.com/feeds.</description>
     <link>https://localbitcoiners.com/feeds</link>
     <language>en</language>
-    <pubDate>Sun, 20 Dec 2026 13:03:04 GMT</pubDate>
-    <lastBuildDate>Sun, 20 Dec 2026 13:03:04 GMT</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 01:11:49 GMT</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:11:49 GMT</lastBuildDate>
     <podcast:medium>podcastL</podcast:medium>
     <podcast:guid>d3f1a5e0-9c4b-4e7a-8f2d-6b1c0a9e5d3f</podcast:guid>
     <podcast:remoteItem feedGuid="d8d2b7e9-3fa3-5414-a6ef-09b082a0acc4" itemGuid="Buzzsprout-18484353"/>
@@ -205,7 +205,7 @@
     <podcast:remoteItem feedGuid="afbaa6da-4219-55dd-934a-96e0bc79c442" itemGuid="54c8123b-ed25-4d54-bc3a-c5c56c926e45"/>
     <podcast:remoteItem feedGuid="f56feebf-5f02-5ee3-a111-bab6349fc847" itemGuid="4b4507d8-8cbf-4935-8594-0a778bc2b535"/>
     <podcast:remoteItem feedGuid="2d0d7fdd-624e-5d13-961c-daa61addbe2e" itemGuid="bf1e1037-829b-4a74-af60-0b417f15e0b7"/>
-    <podcast:remoteItem feedGuid="385c4956-1e53-57b2-bf8f-977f737cc401" itemGuid="fe3f3da0-81e4-4b9a-b58d-b5ab5ad64d04"/>
+    <podcast:remoteItem feedGuid="cfcabfcf-fdf1-556b-8955-94d48dbb6dcb" itemGuid="fe3f3da0-81e4-4b9a-b58d-b5ab5ad64d04"/>
     <podcast:remoteItem feedGuid="43a4f801-04a3-5897-bc32-9f905e163a36" itemGuid="a44d21d6-54c3-4189-afb4-f450c1c4da63"/>
     <podcast:remoteItem feedGuid="29ab10b6-f9e4-5dc8-9bb1-0347a651ab1b" itemGuid="Buzzsprout-18859471"/>
     <podcast:remoteItem feedGuid="fafd2bfc-98ac-5010-9fcb-7403abfd420a" itemGuid="27c06b21-393d-5b84-bd30-cd3b571a98ca"/>
@@ -398,7 +398,7 @@
     <podcast:remoteItem feedGuid="7b344f41-6e02-5ce9-9573-429f5fe7feb8" itemGuid="a8437a38-f00b-4a55-b7f3-dcbdbb322ec4"/>
     <podcast:remoteItem feedGuid="c90e609a-df1e-596a-bd5e-57bcc8aad6cc" itemGuid="128dd401-e1b0-4afc-b2a9-e00f4c34c8fc"/>
     <podcast:remoteItem feedGuid="fafd2bfc-98ac-5010-9fcb-7403abfd420a" itemGuid="188843be-b5de-4679-8647-0a170bc5c370"/>
-    <podcast:remoteItem feedGuid="75b2ec36-bf48-5950-a104-b77cafc8356b" itemGuid="0f2554df-e076-40d0-bd92-bc48c6e9a9c8"/>
+    <podcast:remoteItem feedGuid="b62cd990-782c-59b2-b894-be436e0d1774" itemGuid="0f2554df-e076-40d0-bd92-bc48c6e9a9c8"/>
     <podcast:remoteItem feedGuid="1ab67a97-ca15-5181-931f-e3f8cc793c4e" itemGuid="4a6fc8f6-0f78-483b-9373-746e786ff7b8"/>
     <podcast:remoteItem feedGuid="7a5ad88d-786f-52e4-ba6e-4b2e6e7ef823" itemGuid="5735166d-ec4f-4079-ad0f-23674d90fa07"/>
     <podcast:remoteItem feedGuid="2d418249-453a-5714-8abc-5b657570b641" itemGuid="bowlafterbowl.podbean.com/3a3f3342-00a4-30a6-8bfe-de104405d22d"/>
@@ -442,7 +442,7 @@
     <podcast:remoteItem feedGuid="afbaa6da-4219-55dd-934a-96e0bc79c442" itemGuid="9cdbed34-891b-407d-b93f-aefcf43dce5d"/>
     <podcast:remoteItem feedGuid="d5e73072-64a2-56a3-9dcd-4a00bfe561d5" itemGuid="4d34e45d-4df1-4f3b-afa1-a311ee87bb8a"/>
     <podcast:remoteItem feedGuid="fafd2bfc-98ac-5010-9fcb-7403abfd420a" itemGuid="4193a465-1b1e-4dc1-a6fe-be9749a477ef"/>
-    <podcast:remoteItem feedGuid="e03f8daf-edcf-508f-bb68-332b02e82caf" itemGuid="98b2eec4-9f9a-40ec-8885-f872bc6bc419"/>
+    <podcast:remoteItem feedGuid="7b2228f8-9963-483d-8741-1b6f37f830c4" itemGuid="98b2eec4-9f9a-40ec-8885-f872bc6bc419"/>
     <podcast:remoteItem feedGuid="31740861-81e8-5dda-8801-a2abb2634271" itemGuid="1526272d-8e62-59b2-badb-57eae07e55ef"/>
     <podcast:remoteItem feedGuid="43a4f801-04a3-5897-bc32-9f905e163a36" itemGuid="aeb3175e-9f37-4466-8a87-004b7fe8edee"/>
     <podcast:remoteItem feedGuid="5b4bd148-ef30-5ec1-bff9-b842b2afccd5" itemGuid="01554fe2-43ff-11f1-bd9a-4f3bc20dcf71"/>
@@ -1271,7 +1271,7 @@
     <podcast:remoteItem feedGuid="43a4f801-04a3-5897-bc32-9f905e163a36" itemGuid="98fb0587-3470-44b5-aa1d-58429742c354"/>
     <podcast:remoteItem feedGuid="41aace28-8679-5ef1-9958-75cf76c2b5f0" itemGuid="e6550aac-45fd-4890-b23c-c9f1c0729602"/>
     <podcast:remoteItem feedGuid="55b53584-4219-4fb0-b916-075ce23f714e" itemGuid="e1551234-a98f-400d-9111-620753545502"/>
-    <podcast:remoteItem feedGuid="6fde038d-3585-5d28-93e5-aabe48fd7fa6" itemGuid="1f78d51e-62a9-45ce-87dc-3c1b5b3ae642"/>
+    <podcast:remoteItem feedGuid="25f3e971-453c-507a-97e8-800f38f56415" itemGuid="1f78d51e-62a9-45ce-87dc-3c1b5b3ae642"/>
     <podcast:remoteItem feedGuid="f56feebf-5f02-5ee3-a111-bab6349fc847" itemGuid="803ce0c0-a66d-4595-8dad-c9d77b1e21d0"/>
     <podcast:remoteItem feedGuid="5e350d14-d0c1-5915-8ac3-8827c6560032" itemGuid="482109e3-55a9-4b42-8a5c-675d831e1abc"/>
     <podcast:remoteItem feedGuid="8f4b31cb-3b98-57ba-ac36-b464d5584539" itemGuid="ddc08ed5-ca6f-4d6b-ba1e-8308efa4bf60"/>
@@ -2047,5 +2047,11 @@
     <podcast:remoteItem feedGuid="23cc891c-c425-50e8-ac99-c17e6f2582c8" itemGuid="8eda130c-e344-4c64-b450-553810226e27"/>
     <podcast:remoteItem feedGuid="8ab72df1-134f-5c04-a181-8927ace98cb8" itemGuid="d494572a-8ab2-482d-b4e7-c1a7a7f002ca"/>
     <podcast:remoteItem feedGuid="6b1d2f0e-8c2a-4f5e-9a4b-3e7d1c9a5f21" itemGuid="de8a955e-8fe9-4aa5-9530-17672bc2e67b"/>
+    <podcast:remoteItem feedGuid="290e12c3-91a7-5c30-be14-1837a1a976e2" itemGuid="08e95496-57c6-4ad3-bda5-db9579ab7793"/>
+    <podcast:remoteItem feedGuid="6a6314aa-c18d-5922-9ea1-82b3a305ae3a" itemGuid="e0afcf5f-12cd-4b96-937b-667c986c19ac"/>
+    <podcast:remoteItem feedGuid="15d51822-b75a-580c-9983-611e5fdab207" itemGuid="ea838a3e-9d71-422a-96ae-2ffb80f895c6"/>
+    <podcast:remoteItem feedGuid="15d51822-b75a-580c-9983-611e5fdab207" itemGuid="279bfce1-b80b-4523-bff8-c2089dc64bf7"/>
+    <podcast:remoteItem feedGuid="15d51822-b75a-580c-9983-611e5fdab207" itemGuid="83b608cb-fbb8-4cc4-895e-bd1cf2b08ae3"/>
+    <podcast:remoteItem feedGuid="15d51822-b75a-580c-9983-611e5fdab207" itemGuid="40d92e5e-7846-4077-88f1-feac94c3b4d8"/>
   </channel>
 </rss>
