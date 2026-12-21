@@ -6,8 +6,8 @@
     <link>https://mmmusic.show</link>
     <podcast:txt purpose="source-feed">https://mmmusic.show/podcast/feed.xml</podcast:txt>
     <language>en</language>
-    <pubDate>Sat, 19 Dec 2026 12:58:11 GMT</pubDate>
-    <lastBuildDate>Sat, 19 Dec 2026 12:58:11 GMT</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 01:04:50 GMT</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:04:50 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/MMM-playlist-art.webp</url>
     </image>
@@ -566,7 +566,7 @@
       <podcast:remoteItem feedGuid="3f71e575-3759-5701-9619-4e52306245ad" feedUrl="https://wavlake.com/feed/music/4f90b570-0bb9-4280-9cac-edb9c5ff097f" itemGuid="276b1b8b-5e25-456d-bbba-10960a0a29c0"/>
       <podcast:remoteItem feedGuid="468d4d2f-eae0-5186-bf2c-5b34eaa2c974" feedUrl="https://wavlake.com/feed/music/fa743e9f-f236-441c-8ef0-a8ce2415a01c" itemGuid="d6454401-4ea8-486e-a528-cc0cb1781c1b"/>
       <podcast:remoteItem feedGuid="fbd96f01-fc53-577d-a71c-a97994fa646a" feedUrl="https://headstarts.uk/msp/hear-my-roar/circles/circles.xml" itemGuid="5d3ad3a9-961c-40d5-a462-f7e0b16618e9"/>
-      <podcast:remoteItem feedGuid="87750227-32d0-5154-8944-a6c65cf57157" itemGuid="98b2eec4-9f9a-40ec-8885-f872bc6bc419"/>
+      <podcast:remoteItem feedGuid="7b2228f8-9963-483d-8741-1b6f37f830c4" feedUrl="https://headstarts.uk/msp/frankie-peroni/singles/Singles.xml" itemGuid="98b2eec4-9f9a-40ec-8885-f872bc6bc419"/>
       <podcast:remoteItem feedGuid="05eaeb68-1d19-5f15-afb6-06aeba50381b" feedUrl="https://headstarts.uk/msp/the_fifty_four_plates/grey_state/grey_state.xml" itemGuid="86f09b0e-09c1-4001-b45a-8d1e3a67dfad"/>
       <podcast:remoteItem feedGuid="1251226d-7e8c-5741-9e1b-7c445f2abd15" feedUrl="https://wavlake.com/feed/music/202a5216-351c-4ef5-b0e6-f75c59e06cfb" itemGuid="54eecd42-2f0d-49c5-ace3-4fc2270056b3"/>
       <podcast:remoteItem feedGuid="808dc647-f945-5096-95d1-e0558a6d68aa" feedUrl="https://feeds.fountain.fm/cmzGa1uhxLpUBPdFQLp2" itemGuid="1f579a0d-a849-4e31-9cbe-e215f320bc45"/>
@@ -617,7 +617,7 @@
       <podcast:remoteItem feedGuid="52ffa30a-755f-5548-94cc-ae4aa1515130" feedUrl="https://feeds.rssblue.com/cobwebs" itemGuid="3888ff09-4ee4-5997-b163-bfdd687c880a"/>
       <podcast:remoteItem feedGuid="0cdcbc24-6901-5422-aca9-5aa2c91c49e3" feedUrl="https://feeds.fountain.fm/2sR3iCbV0pctRHTug4dp" itemGuid="49091f66-02ee-41f6-a37b-30321f403d68"/>
       <podcast:remoteItem feedGuid="17a3580d-4374-5cb8-b5f2-74d0551e8052" feedUrl="https://wavlake.com/feed/music/f10e6c45-f959-4f05-9fd3-134b05073434" itemGuid="4f69cdf0-97c4-43b3-b18c-4e94b80794a8"/>
-      <podcast:remoteItem feedGuid="01128ba4-19c4-53d4-b209-d4a7ece8b889" itemGuid="e83408c9-9940-42e9-9fcf-fcb99d47cb5c"/>
+      <podcast:remoteItem feedGuid="2b05d37c-fac5-5ae3-a5ad-3a9662038487" feedUrl="https://www.doerfelverse.com/artists/elijahlied/killthemfbeat/kill-the-mf-beat.xml" itemGuid="e83408c9-9940-42e9-9fcf-fcb99d47cb5c"/>
     <podcast:txt purpose="episode">113th Edition</podcast:txt>
       <podcast:remoteItem feedGuid="92fc540c-79ce-55b5-9dd8-b5bad9f94d7a" itemGuid="b86bb0e1-bc52-5b01-a1ea-d18fe3579ec9"/>
       <podcast:remoteItem feedGuid="7e3b9fc5-6b08-5feb-96a9-41a1d88b262c" feedUrl="https://wavlake.com/feed/music/77bcbf52-c85b-4422-949b-5cb8d3a34d57" itemGuid="32fcf76b-f8c2-4e3d-b26d-59c90101bc40"/>
@@ -899,7 +899,7 @@
       <podcast:remoteItem feedGuid="f842b7c8-9f12-54f2-a0b8-4f95c63dad4c" feedUrl="https://feeds.rssblue.com/mr-videoman" itemGuid="ec6d696b-a580-5fdd-9049-a977501cb012"/>
       <podcast:remoteItem feedGuid="092e8cd8-6f44-5189-b574-9c0a5881b334" feedUrl="https://wavlake.com/feed/music/2b5b26a9-3b7a-4f78-9db2-424d94b182d8" itemGuid="35e81e15-6820-4f83-9a3d-4ef2cf0da14b"/>
       <podcast:remoteItem feedGuid="f3f9bee7-851c-5236-8051-8248aa5e1126" feedUrl="https://wavlake.com/feed/music/9782198b-3a1f-490d-8a11-bb6903b1b6db" itemGuid="bdab7f8e-d40a-4b03-aff7-993b45cdc103"/>
-      <podcast:remoteItem feedGuid="d6fe0d1c-bd8d-552b-ac66-cce620391810" itemGuid="cf8a54a4-5cc2-4263-9ee2-a8d99697578a"/>
+      <podcast:remoteItem feedGuid="ff59d578-2f7f-56e4-b38d-b0c0f3ab799c" feedUrl="https://www.doerfelverse.com/artists/elijahlied/throughthemic/through-the-mic.xml" itemGuid="cf8a54a4-5cc2-4263-9ee2-a8d99697578a"/>
       <podcast:remoteItem feedGuid="a618fda9-3bd8-53d9-b688-e6b4eeace40a" feedUrl="https://wavlake.com/feed/music/70302744-01c5-4dd8-bd6c-7cffadaa8b06" itemGuid="3929bb80-9a52-4792-a313-e54a28ac9248"/>
     <podcast:txt purpose="episode">93rd Edition</podcast:txt>
       <podcast:remoteItem feedGuid="bbccda7f-e6b1-5831-97cc-de4c02d8ca72" feedUrl="https://wavlake.com/feed/music/19f07589-789e-46bf-851e-4f8b05b4363c" itemGuid="a9330d61-c851-44de-b9e1-d81582e38fab"/>
@@ -924,7 +924,7 @@
       <podcast:remoteItem feedGuid="5648fed9-cdd4-5cd6-90b2-0df63592e492" feedUrl="https://wavlake.com/feed/music/c1ac3bf3-c415-45db-bbab-93ca38a542ff" itemGuid="0f2639c7-c2e7-45c9-8a9f-fc40d88f3ebc"/>
       <podcast:remoteItem feedGuid="2e121d1f-f9d2-53b9-b5f3-c9ee75f322b8" feedUrl="https://wavlake.com/feed/music/5e09d62b-26e2-4308-89fc-e148d306184e" itemGuid="72265b4f-7c56-4f58-99c3-7e680ae3724c"/>
       <podcast:remoteItem feedGuid="6fda2d81-0226-5a78-81ff-6752f8b8033f" feedUrl="https://wavlake.com/feed/music/86061a0e-52df-4cad-8c6d-cd1e19ca1e63" itemGuid="fa64530a-706d-4f39-bbe3-981063b9b5ff"/>
-      <podcast:remoteItem feedGuid="902ae9db-c74b-5fd4-bcf1-d206c19479b4" itemGuid="14beeb57-d5db-4e7d-a686-426b67c6f0a8"/>
+      <podcast:remoteItem feedGuid="64645682-dbe0-5bc0-b52b-9f662d0b38d9" feedUrl="https://www.doerfelverse.com/artists/elijahlied/m0mma/m0mma.xml" itemGuid="14beeb57-d5db-4e7d-a686-426b67c6f0a8"/>
       <podcast:remoteItem feedGuid="966563f5-2455-5945-b4de-cdb5e68fd044" feedUrl="https://wavlake.com/feed/music/862aab4b-cf24-453e-8778-baa5e5ad9a25" itemGuid="707a88f2-ed0d-4f85-89f6-c785a120dbcc"/>
       <podcast:remoteItem feedGuid="6697c2bd-77f4-5429-8c40-9107e109287c" feedUrl="https://wavlake.com/feed/music/4823ea6c-9f6a-4d23-b530-46096cf783a7" itemGuid="f2bc2a3d-de88-45cb-95d9-80b4365cf73d"/>
     <podcast:txt purpose="episode">91st Edition</podcast:txt>
@@ -1110,7 +1110,7 @@
       <podcast:remoteItem feedGuid="27bc3c57-6b47-5029-873d-9876c7ba2f1e" feedUrl="https://feeds.fountain.fm/LwiwH7S08gTYTtdvxhYY" itemGuid="ad6c83a9-34d1-5f27-ab2b-eb615f936561"/>
       <podcast:remoteItem feedGuid="b6b2aa32-c3f4-59b4-a8b3-26ffb3f1eb9b" feedUrl="https://feeds.rssblue.com/daydreams" itemGuid="64bf9981-1e9b-5cb8-9d9c-11b3c9a0f4b0"/>
       <podcast:remoteItem feedGuid="09beb23e-99d7-59a6-bb86-dd0133022e1b" feedUrl="https://epochradio.com/feed/tanya-winch-riding-with-the-top-down" itemGuid="be68ceee-fedf-5c15-8cb3-7ade7d9bd475"/>
-      <podcast:remoteItem feedGuid="6fde038d-3585-5d28-93e5-aabe48fd7fa6" itemGuid="d268104c-0497-4796-88b2-46e5e212b558"/>
+      <podcast:remoteItem feedGuid="25f3e971-453c-507a-97e8-800f38f56415" feedUrl="https://www.doerfelverse.com/artists/elijahlied/all-in-a-day/all-in-a-day.xml" itemGuid="d268104c-0497-4796-88b2-46e5e212b558"/>
       <podcast:remoteItem feedGuid="0ad897b4-2c1e-574f-b07c-f5c121467be1" feedUrl="https://wavlake.com/feed/music/68ae3dce-8deb-4598-84a2-0db31eb34d8a" itemGuid="b60af5de-3278-4eac-84e7-0034bb6dea0e"/>
     <podcast:txt purpose="episode">78th Edition</podcast:txt>
       <podcast:remoteItem feedGuid="e81be334-5558-5eb6-a518-ee9fb90032aa" feedUrl="https://wavlake.com/feed/music/a25532ea-28d0-4d86-9719-d1786c39ab0f" itemGuid="48bd5e90-4cb7-411e-9249-2ff11d16584c"/>
