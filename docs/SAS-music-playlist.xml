@@ -6,8 +6,8 @@
     <link>https://www.satsandsounds.com</link>
     <podcast:txt purpose="source-feed">https://satsandsounds.com/saspodcast.xml</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 14 Dec 2026 20:30:49 GMT</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 20:30:49 GMT</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 02:46:39 GMT</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:46:39 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/SAS-playlist-art%20.webp</url>
     </image>
@@ -215,7 +215,7 @@
       <podcast:remoteItem feedGuid="6e959431-791c-51a1-a133-8b9b5822c5d2" feedUrl="https://wavlake.com/feed/music/f1ed2e4e-04ed-4946-b1bb-99641af6669b" itemGuid="2eefe8fe-2fdc-43c5-983e-ce46856029cd"/>
       <podcast:remoteItem feedGuid="ef9b3e7e-a148-511e-9471-88bb581a414a" feedUrl="https://wavlake.com/feed/music/ccc16aa0-721e-4d0c-b642-ed375ba3ba7b" itemGuid="232e9fcf-38ae-44c7-aaa2-7d0155607d80"/>
       <podcast:remoteItem feedGuid="426f2867-af3d-5fb5-a37b-08f8c9fddfe4" feedUrl="https://wavlake.com/feed/music/f265aa60-5670-411b-a5d0-32f6ad707f71" itemGuid="839f1fdf-58f8-4f94-8029-4f422361d318"/>
-      <podcast:remoteItem feedGuid="6fde038d-3585-5d28-93e5-aabe48fd7fa6" itemGuid="d268104c-0497-4796-88b2-46e5e212b558"/>
+      <podcast:remoteItem feedGuid="25f3e971-453c-507a-97e8-800f38f56415" feedUrl="https://www.doerfelverse.com/artists/elijahlied/all-in-a-day/all-in-a-day.xml" itemGuid="d268104c-0497-4796-88b2-46e5e212b558"/>
     <podcast:txt purpose="episode">Episode 80 - 2025-02-10</podcast:txt>
       <podcast:remoteItem feedGuid="c989830b-49a1-572f-9f0e-0fec994a6d5a" feedUrl="https://cdn.staticsave.com/mspfiles/waytogo.xml" itemGuid="637a08f6-049f-4610-9308-73f50ae423cf"/>
       <podcast:remoteItem feedGuid="c30a1ca6-50f0-5ea4-80ef-4dc24a5169c7" feedUrl="https://wavlake.com/feed/music/3c191679-4887-4a72-ba0c-daab80b702a5" itemGuid="6817af3d-c457-4f95-803a-cc9273397fe0"/>
