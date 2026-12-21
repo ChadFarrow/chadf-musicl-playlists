@@ -6,8 +6,8 @@
     <link>http://lightningthrashes.com</link>
     <podcast:txt purpose="source-feed">https://sirlibre.com/lightning-thrashes-rss.xml</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 14 Dec 2026 20:29:32 GMT</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 20:29:32 GMT</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 01:04:17 GMT</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:04:17 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/docs/LT-music-playlist.png</url>
     </image>
@@ -1084,7 +1084,7 @@
       <podcast:remoteItem feedGuid="5b803975-a124-5573-a1a8-b8f84af0b90e" feedUrl="https://cdn.kolomona.com/podcasts/lightning-thrashes/the-hate-chamber/9-evils/the-hate-chamber-9-evils-rss.xml" itemGuid="c7466708-b017-4679-bfc4-abce056ba029"/>
       <podcast:remoteItem feedGuid="5b803975-a124-5573-a1a8-b8f84af0b90e" feedUrl="https://cdn.kolomona.com/podcasts/lightning-thrashes/the-hate-chamber/9-evils/the-hate-chamber-9-evils-rss.xml" itemGuid="56a167e9-21d4-4f6d-8f40-7fa8514c2403"/>
       <podcast:remoteItem feedGuid="5b803975-a124-5573-a1a8-b8f84af0b90e" feedUrl="https://cdn.kolomona.com/podcasts/lightning-thrashes/the-hate-chamber/9-evils/the-hate-chamber-9-evils-rss.xml" itemGuid="c2e1a93a-4d05-4e75-abd1-56ed8611abcf"/>
-      <podcast:remoteItem feedGuid="d46367eb-be3c-548a-9c27-fbf1dcf27f30" itemGuid="baa182e9-d088-4cc1-a3f7-e4af48ff112a"/>
+      <podcast:remoteItem feedGuid="acddbb03-064b-5098-87ca-9b146beb12e8" feedUrl="https://ableandthewolf.com/static/media/feed.xml" itemGuid="baa182e9-d088-4cc1-a3f7-e4af48ff112a"/>
       <podcast:remoteItem feedGuid="ac1636cc-22d3-55b6-9a56-81bf2c46e2e7" feedUrl="https://www.wavlake.com/feed/555ddded-216a-46e0-9b82-4faec576a852" itemGuid="0cc45cd6-35b3-4c6d-b408-5a61c1dd475a"/>
       <podcast:remoteItem feedGuid="587f1d79-3d9b-5627-9434-2340743cf660" feedUrl="https://feeds.rssblue.com/salvation" itemGuid="71b387f0-4121-530c-bd06-68dc8a4404d6"/>
       <podcast:remoteItem feedGuid="ec20d4ed-76c2-50dc-b4d9-0ba407f8cd81" feedUrl="https://music.jimmyv4v.com/bands/tyson_froese/tyson_froese_collection/tyson_froese_collection-rss.xml" itemGuid="06409a05-3fab-4293-9c0d-2b845deab520"/>
@@ -1389,7 +1389,7 @@
       <podcast:remoteItem feedGuid="cb4a4182-44bb-579d-b208-4aba073f64cf" feedUrl="https://music.behindthesch3m3s.com/wp-content/uploads/Dire_Descent/call%20to%20arms.xml" itemGuid="e62df2f8-ebfb-4ffc-894f-268e606afd58"/>
       <podcast:remoteItem feedGuid="5b803975-a124-5573-a1a8-b8f84af0b90e" feedUrl="https://cdn.kolomona.com/podcasts/lightning-thrashes/the-hate-chamber/9-evils/the-hate-chamber-9-evils-rss.xml" itemGuid="56a167e9-21d4-4f6d-8f40-7fa8514c2403"/>
       <podcast:remoteItem feedGuid="cb123fdd-2c91-5af4-a1aa-fd4e0f992696" feedUrl="https://cdn.kolomona.com/podcasts/lightning-thrashes/faces-pale/face-pale.xml" itemGuid="36ff1c0b-093b-472f-ba23-eb8bfe8a7685"/>
-      <podcast:remoteItem feedGuid="d46367eb-be3c-548a-9c27-fbf1dcf27f30" itemGuid="baa182e9-d088-4cc1-a3f7-e4af48ff112a"/>
+      <podcast:remoteItem feedGuid="acddbb03-064b-5098-87ca-9b146beb12e8" feedUrl="https://ableandthewolf.com/static/media/feed.xml" itemGuid="baa182e9-d088-4cc1-a3f7-e4af48ff112a"/>
     <podcast:txt purpose="episode">9 - Lightning Thrashes</podcast:txt>
       <podcast:remoteItem feedGuid="72f2cafd-0535-5089-a2ff-6a54e396d30e" feedUrl="https://music.behindthesch3m3s.com/wp-content/uploads/Phil_Owens/Skatenigs/What_Could_Go_Wrong/what_could_go_wrong.xml" itemGuid="ab49390b-b2aa-4862-8fb7-7147f34e8dcb"/>
       <podcast:remoteItem feedGuid="0a8495bd-9b8f-5e6b-b522-f5b986d5faac" feedUrl="https://cdn.kolomona.com/podcasts/lightning-thrashes/motive-to-kill/motive-to-kill/motive-to-kill.xml" itemGuid="cffa5701-91eb-4afd-a73c-dfbcb06cfedf"/>
