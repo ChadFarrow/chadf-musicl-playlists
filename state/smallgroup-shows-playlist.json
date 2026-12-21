@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:58:30.383Z",
+  "updatedAt": "2026-12-21T01:24:49.008Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,13 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "accidentally-interesting",
+      "feedGuid": "89bf141a-f4cf-575c-b09a-75dbce16332c",
+      "feedUrl": "https://accidentallyinteresting.com/feed.xml",
+      "itemGuid": "accidentally-interesting-023",
+      "pubDate": "2026-12-19T12:00:00.000Z"
+    },
     {
       "slug": "mutton-mead-music",
       "feedGuid": "8d3aa9e5-1e42-5108-a7e0-463883d35e14",
@@ -748,13 +755,6 @@
       "feedUrl": "https://www.absna6pack.com/?format=rss",
       "itemGuid": "5e8e4af89f932a4f8dc55486:5e8f306098ae344efaa56591:6acc678b2eca04663d17dec3",
       "pubDate": "2026-10-12T06:22:16.000Z"
-    },
-    {
-      "slug": "accidentally-interesting",
-      "feedGuid": "89bf141a-f4cf-575c-b09a-75dbce16332c",
-      "feedUrl": "https://accidentallyinteresting.com/feed.xml",
-      "itemGuid": "accidentally-interesting-013",
-      "pubDate": "2026-10-10T12:00:00.000Z"
     },
     {
       "slug": "mutton-mead-music",
