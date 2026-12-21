@@ -6,8 +6,8 @@
     <link>https://www.doerfelverse.com/</link>
     <podcast:txt purpose="source-feed">https://www.doerfelverse.com/feeds/intothedoerfelverse.xml</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 14 Dec 2026 20:29:17 GMT</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 20:29:17 GMT</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 02:45:52 GMT</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:45:52 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/ITDV-music-playlist.webp</url>
     </image>
@@ -129,7 +129,7 @@
       <podcast:remoteItem feedGuid="0ab5bc9d-c9fb-52f4-8b8c-64be5edf322f" feedUrl="https://wavlake.com/feed/music/d7a1d7bc-ae06-4b3b-a3fa-4e203d68dbaf" itemGuid="7bc23b30-5d37-4e03-8256-543b7bf17ba8"/>
       <podcast:remoteItem feedGuid="187f22db-79cb-5ac4-aa60-54e424e3915e" feedUrl="https://files.heycitizen.xyz/Songs/Albums/Lofi-Experience/lofi.xml" itemGuid="83b608cb-fbb8-4cc4-895e-bd1cf2b08ae3"/>
       <podcast:remoteItem feedGuid="265706d5-d6a1-5e96-b4c8-5db454844254" feedUrl="https://www.wavlake.com/feed/6f9ec822-9e9c-497d-b90a-f49035a40f0f" itemGuid="fe6b1845-6b98-425d-aa07-9531474939de"/>
-      <podcast:remoteItem feedGuid="5a95f9d8-35e3-51f5-a269-ba1df36b4bd8" itemGuid="7c823adf-1e53-4df1-98c0-979da81ec916"/>
+      <podcast:remoteItem feedGuid="a1077af6-602b-5daf-957b-68a65a03cad1" feedUrl="https://www.doerfelverse.com/feeds/bloodshot-lies-album.xml" itemGuid="7c823adf-1e53-4df1-98c0-979da81ec916"/>
     <podcast:txt purpose="episode">Episode 53 - Work Tape Demos</podcast:txt>
     <!-- no tracks -->
     <podcast:txt purpose="episode">Episode 52 - Mini-sode</podcast:txt>
@@ -139,15 +139,15 @@
     <podcast:txt purpose="episode">Episode 51 - The Greensands</podcast:txt>
       <podcast:remoteItem feedGuid="de032037-63e0-5c6b-820d-13d4319a2b19" feedUrl="https://wavlake.com/feed/music/169e65e4-c3fa-471f-a473-b75f3890848b" itemGuid="e046f9dd-aca3-4c7a-b396-2148a90ac0f2"/>
       <podcast:remoteItem feedGuid="377602c1-b049-5c14-bddf-eb4e349bee5c" feedUrl="https://wavlake.com/feed/music/87c4f77c-f400-4548-bb7d-78f1ec8a7fa9" itemGuid="3634469f-61ad-4e42-97f2-f1335c6ad267"/>
-      <podcast:remoteItem feedGuid="5a95f9d8-35e3-51f5-a269-ba1df36b4bd8" itemGuid="822d7113-eab2-4857-82d2-cc0c1a52ce2b"/>
+      <podcast:remoteItem feedGuid="a1077af6-602b-5daf-957b-68a65a03cad1" feedUrl="https://www.doerfelverse.com/feeds/bloodshot-lies-album.xml" itemGuid="822d7113-eab2-4857-82d2-cc0c1a52ce2b"/>
       <podcast:remoteItem feedGuid="de032037-63e0-5c6b-820d-13d4319a2b19" feedUrl="https://wavlake.com/feed/music/169e65e4-c3fa-471f-a473-b75f3890848b" itemGuid="24f655ae-8918-4089-8f2c-4c5ef612088b"/>
-      <podcast:remoteItem feedGuid="5a95f9d8-35e3-51f5-a269-ba1df36b4bd8" itemGuid="24d8aa8b-317c-4f03-86d2-65c454370fb8"/>
+      <podcast:remoteItem feedGuid="a1077af6-602b-5daf-957b-68a65a03cad1" feedUrl="https://www.doerfelverse.com/feeds/bloodshot-lies-album.xml" itemGuid="24d8aa8b-317c-4f03-86d2-65c454370fb8"/>
       <podcast:remoteItem feedGuid="377602c1-b049-5c14-bddf-eb4e349bee5c" feedUrl="https://wavlake.com/feed/music/87c4f77c-f400-4548-bb7d-78f1ec8a7fa9" itemGuid="3634469f-61ad-4e42-97f2-f1335c6ad267"/>
     <podcast:txt purpose="episode">Episode 50 - Valueverse Jams</podcast:txt>
       <podcast:remoteItem feedGuid="092e8cd8-6f44-5189-b574-9c0a5881b334" feedUrl="https://wavlake.com/feed/music/2b5b26a9-3b7a-4f78-9db2-424d94b182d8" itemGuid="35e81e15-6820-4f83-9a3d-4ef2cf0da14b"/>
       <podcast:remoteItem feedGuid="e1e1fed5-4ca3-55b0-9370-182287ec24e5" feedUrl="https://wavlake.com/feed/music/ec5905f8-0f48-4ce8-ab8e-9a4a959a2104" itemGuid="86a439b0-6b51-46a4-86f3-2490b7ca34ad"/>
       <podcast:remoteItem feedGuid="a2d2e313-9cbd-5169-b89c-ab07b33ecc33" feedUrl="https://files.heycitizen.xyz/Songs/Albums/The-Heycitizen-Experience/the_heycitizen_experience.xml" itemGuid="9ff8f18b-cc79-474c-a3e9-2948113b8bf5"/>
-      <podcast:remoteItem feedGuid="d6fe0d1c-bd8d-552b-ac66-cce620391810" itemGuid="cf8a54a4-5cc2-4263-9ee2-a8d99697578a"/>
+      <podcast:remoteItem feedGuid="ff59d578-2f7f-56e4-b38d-b0c0f3ab799c" feedUrl="https://www.doerfelverse.com/artists/elijahlied/throughthemic/through-the-mic.xml" itemGuid="cf8a54a4-5cc2-4263-9ee2-a8d99697578a"/>
       <podcast:remoteItem feedGuid="18843839-f79f-5b22-a842-241d0f6b12ea" feedUrl="https://wavlake.com/feed/music/0ed13237-aca9-446f-9a03-de1a2d9331a3" itemGuid="7bf430ff-6f92-4b44-bd3e-c4d0366e7508"/>
       <podcast:remoteItem feedGuid="57203632-2003-55d2-b710-c699db963f18" feedUrl="https://www.wavlake.com/feed/6bece1b8-5385-4a33-9224-09e7f3ee6965" itemGuid="1f7e025c-e8f7-4e10-b12b-9715c9c460c7"/>
       <podcast:remoteItem feedGuid="5d5be024-321d-5342-838e-988d1653296b" feedUrl="https://wavlake.com/feed/music/2663f4e8-aa52-4398-89e7-d26381b65545" itemGuid="191c7fee-5fde-4bdd-96c3-d7af3b4b8585"/>
