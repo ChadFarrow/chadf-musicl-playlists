@@ -7,8 +7,8 @@
     <link>https://github.com/ChadFarrow/chadf-musicl-playlists</link>
     <podcast:txt purpose="source-feed">https://github.com/ChadFarrow/chadf-musicl-playlists</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 21 Dec 2026 01:01:00 +0000</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 01:01:00 +0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 01:04:51 +0000</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:04:51 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/Greatest-Hits-music-playlist.png</url>
     </image>
@@ -80,6 +80,7 @@
     <podcast:remoteItem feedGuid="a2d2e313-9cbd-5169-b89c-ab07b33ecc33" feedUrl="https://files.heycitizen.xyz/Songs/Albums/The-Heycitizen-Experience/the_heycitizen_experience.xml" itemGuid="c2264e2b-a564-43d2-bf7e-5be6298e2ea2" />
     <podcast:remoteItem feedGuid="a9618a99-8ec0-5210-a8ad-2d2240049ea9" feedUrl="https://wavlake.com/feed/music/fc55e630-6bd2-4356-9c36-bcea6b6f7038" itemGuid="2a62be0c-920f-4e0d-b6ad-c28b826ee326" />
     <podcast:remoteItem feedGuid="acddbb03-064b-5098-87ca-9b146beb12e8" feedUrl="https://ableandthewolf.com/static/media/feed.xml" itemGuid="8958b128-e10b-4132-975c-65df41bb45ec" />
+    <podcast:remoteItem feedGuid="acddbb03-064b-5098-87ca-9b146beb12e8" feedUrl="https://ableandthewolf.com/static/media/feed.xml" itemGuid="baa182e9-d088-4cc1-a3f7-e4af48ff112a" />
     <podcast:remoteItem feedGuid="af3bf3ad-7160-5f28-8787-0d66eea4acc6" feedUrl="https://wavlake.com/feed/music/401c97c6-18b1-4e99-955c-88aadd18acda" itemGuid="b4fdf590-8ca9-426d-bb18-c911b1a8a454" />
     <podcast:remoteItem feedGuid="e0b445a5-b6e5-5eae-9110-02535157ccad" feedUrl="https://music.behindthesch3m3s.com/wp-content/uploads/Dire_Descent/devoured.xml" itemGuid="5d087790-6b8b-4d06-bbd1-fbcc5599f619" />
     <podcast:remoteItem feedGuid="fc815bcf-3639-5395-ba7d-fa217ec93d32" feedUrl="https://music.behindthesch3m3s.com/wp-content/uploads/Delta_OG/Aged_Friends_and_Old_Whiskey/aged_friends_old_whiskey.xml" itemGuid="3fd5491f-3e4d-4c1b-a951-bbb59f5d88b1" />
@@ -111,7 +112,6 @@
     <podcast:remoteItem feedGuid="a2d2e313-9cbd-5169-b89c-ab07b33ecc33" feedUrl="https://files.heycitizen.xyz/Songs/Albums/The-Heycitizen-Experience/the_heycitizen_experience.xml" itemGuid="ae81976d-a05e-4ff9-9adf-cdb11a33fff9" />
     <podcast:remoteItem feedGuid="acddbb03-064b-5098-87ca-9b146beb12e8" feedUrl="https://ableandthewolf.com/static/media/feed.xml" itemGuid="08ddd646-7adb-49b6-b6df-fbc684622926" />
     <podcast:remoteItem feedGuid="acddbb03-064b-5098-87ca-9b146beb12e8" feedUrl="https://ableandthewolf.com/static/media/feed.xml" itemGuid="510f7879-071f-468b-91e1-d9766831bd9d" />
-    <podcast:remoteItem feedGuid="acddbb03-064b-5098-87ca-9b146beb12e8" feedUrl="https://ableandthewolf.com/static/media/feed.xml" itemGuid="baa182e9-d088-4cc1-a3f7-e4af48ff112a" />
     <podcast:remoteItem feedGuid="ad6bfff9-4d5e-54ef-b5d3-dcc6eaf26e3b" feedUrl="https://wavlake.com/feed/music/997060e3-9dc1-4cd8-b3c1-3ae06d54bb03" itemGuid="67c0bad0-eead-4502-8bd9-b78093ffe856" />
     <podcast:remoteItem feedGuid="c989830b-49a1-572f-9f0e-0fec994a6d5a" feedUrl="https://cdn.staticsave.com/mspfiles/waytogo.xml" itemGuid="a8f3468a-d12c-429e-b96b-fcc6a6494e86" />
     <podcast:remoteItem feedGuid="ca8c1e63-1e3a-5e7c-9cc8-ef9291f67255" feedUrl="https://feeds.rssblue.com/stuck-in-the-middle" itemGuid="de3f36bc-3270-5dba-94e0-fc9160d6b609" />
@@ -1054,7 +1054,6 @@
     <podcast:remoteItem feedGuid="d3915c44-f8c7-5fa7-9d82-d0c5a85ff2a0" feedUrl="https://feeds.rssblue.com/big-machine" itemGuid="81953271-1e99-5ec3-b347-2fbddb5f56ca" />
     <podcast:remoteItem feedGuid="d40f7804-4185-5f00-b4b4-500bc45b79fd" feedUrl="https://www.wavlake.com/feed/f7323616-cace-4208-81f1-56bbf3c7189d" itemGuid="c6d7e609-5832-4779-9455-b372b8437b0f" />
     <podcast:remoteItem feedGuid="d46367eb-be3c-548a-9c27-fbf1dcf27f30" itemGuid="510f7879-071f-468b-91e1-d9766831bd9d" />
-    <podcast:remoteItem feedGuid="d46367eb-be3c-548a-9c27-fbf1dcf27f30" itemGuid="baa182e9-d088-4cc1-a3f7-e4af48ff112a" />
     <podcast:remoteItem feedGuid="d4bd6713-ce91-5420-97d9-f6cbb68687c6" feedUrl="https://music.behindthesch3m3s.com/wp-content/uploads/Mike_Epting/TheVirusTakes/the%20virus%20takes.xml" itemGuid="7a704680-90a0-4526-962f-3eb8d0d9a2a8" />
     <podcast:remoteItem feedGuid="d50e670d-282f-5892-a360-ff407f5da2a2" itemGuid="a196d8b9-fee3-4e9b-9511-5b5ac48654d8" />
     <podcast:remoteItem feedGuid="d553e5db-b480-5118-be84-e28d64eb9f4b" feedUrl="https://www.wavlake.com/feed/a6285e32-b9cc-4412-9a60-5e0d0ad22de6" itemGuid="ecab561d-1467-44bd-b337-3d9aac0f2ab9" />
