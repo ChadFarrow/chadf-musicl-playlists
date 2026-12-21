@@ -6,8 +6,8 @@
     <link>https://onlyboosts.social</link>
     <podcast:txt purpose="source-feed">https://serve.podhome.fm/rss/de0bcde8-964b-4d71-9280-85d0ca2682c8</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 21 Dec 2026 02:46:33 GMT</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 02:46:33 GMT</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 16:40:00 GMT</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:40:00 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/OBSH-playlist-art.jpg</url>
     </image>
@@ -16,6 +16,17 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>d29f5cf4-1275-4c7f-bbc3-1ab86985b5cc</podcast:guid>
+    <podcast:txt purpose="episode">How Recommendations Work &amp; The OnlyBoosts Top 10 Songs of the Week | Ep. 005</podcast:txt>
+      <podcast:remoteItem feedGuid="61f3d833-a00e-5733-a67a-e217f58c4c50" feedUrl="https://feeds.fountain.fm/QUKjkuuWMZmJzl2mWqZh" itemGuid="49b6206a-c1ea-49dc-b20d-675bdd6a1404"/>
+      <podcast:remoteItem feedGuid="14161bc7-6290-4ecf-b516-c52cd28f6025" feedUrl="https://folkhour.com/audio/Roadmaster_Album/feed.xml" itemGuid="373b1214-d405-40ed-b0d3-b2a129d5ad67"/>
+      <podcast:remoteItem feedGuid="fe17f4f6-074f-4b2c-a450-611faccfaea2" feedUrl="https://phafe.com/wp-content/uploads/rssfeed/music/matt_finlay/various_assorted/Various___Assorted.xml" itemGuid="a53ee417-c5d7-4346-bf62-27fe4c815206"/>
+      <podcast:remoteItem feedGuid="ee7351fd-9646-4843-ae49-0e2aacf524be" feedUrl="https://rss.rollzmcguyver.com/artists/rollz-and-dice.xml" itemGuid="385a9264-05ca-4247-9667-2e147cd88611"/>
+      <podcast:remoteItem feedGuid="2c0485ed-a649-5d1d-9d5e-dad5894bcaa2" feedUrl="https://www.wavlake.com/feed/872dd0a3-e878-488a-b0b1-1ab2a422143b" itemGuid="023502ac-804b-4a08-a09a-7ae4a4888ef6"/>
+      <podcast:remoteItem feedGuid="33d1729a-d124-5880-8f99-5ac4df73de73" feedUrl="https://feeds.fountain.fm/Y0plQRY2ETwZkIEjVV6J" itemGuid="aa047faf-4872-42a7-93cc-4e9b9712a25c"/>
+      <podcast:remoteItem feedGuid="565d0930-74bc-44ba-ab5d-da2f6c4b7b79" feedUrl="https://headstarts.uk/msp/longy/songs%20from%20the%20seaside/Songs_From_The_Seaside.xml" itemGuid="50886e86-e11c-4d06-901b-7a81a95066f8"/>
+      <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="b94b1090-8c7f-4c59-87ad-b8034ec058b3"/>
+      <podcast:remoteItem feedGuid="a71b097b-4cf0-5e74-b6a9-1271373bb396" feedUrl="https://feed.bowlafterbowl.com/demu/wait-is-over/feed.xml" itemGuid="a45376c3-c8b3-4173-80c4-4cdfa266e0db"/>
+      <podcast:remoteItem feedGuid="a2d2e313-9cbd-5169-b89c-ab07b33ecc33" feedUrl="https://files.heycitizen.xyz/Songs/Albums/The-Heycitizen-Experience/the_heycitizen_experience.xml" itemGuid="ea838a3e-9d71-422a-96ae-2ffb80f895c6"/>
     <podcast:txt purpose="episode">Future Features &amp; The OnlyBoosts Top 10 Songs of the Week | Ep. 004</podcast:txt>
       <podcast:remoteItem feedGuid="dfc51831-1d1b-4f06-80e3-2f7051dc4052" feedUrl="https://musicsideproject.com/api/hosted/dfc51831-1d1b-4f06-80e3-2f7051dc4052.xml" itemGuid="4e3f8b0a-c992-428f-8f5d-0f2dba94fdb1"/>
       <podcast:remoteItem feedGuid="65cd72e4-fc7b-595d-baee-6c35feba420a" feedUrl="https://wavlake.com/feed/e6a50ff6-8e1b-445f-a9ef-21096af86e49" itemGuid="d186993b-5230-43a2-aefb-418d79e03c6a"/>
