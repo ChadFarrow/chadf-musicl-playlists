@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:24:49.008Z",
+  "updatedAt": "2026-12-23T14:40:21.530Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -118,6 +118,21 @@
   ],
   "episodes": [
     {
+      "slug": "v4v-music-spotlight",
+      "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
+      "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
+      "itemGuid": "0e3ca517-2bbe-4bd6-a1e3-d07f78bdcc16",
+      "pubDate": "2026-12-23T12:48:00.000Z",
+      "medium": "podcast"
+    },
+    {
+      "slug": "bowl-after-bowl",
+      "feedGuid": "2d418249-453a-5714-8abc-5b657570b641",
+      "feedUrl": "https://feed.bowlafterbowl.com/feed.xml",
+      "itemGuid": "https://bowlafterbowl.com/episodes/episode-473/",
+      "pubDate": "2026-12-23T05:33:00.000Z"
+    },
+    {
       "slug": "accidentally-interesting",
       "feedGuid": "89bf141a-f4cf-575c-b09a-75dbce16332c",
       "feedUrl": "https://accidentallyinteresting.com/feed.xml",
@@ -229,7 +244,7 @@
       "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
       "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
       "itemGuid": "f9f3cd59-cc90-49d5-b847-c75d81199726",
-      "pubDate": "2026-12-09T09:41:10.000Z",
+      "pubDate": "2026-12-09T09:41:00.000Z",
       "medium": "podcast"
     },
     {
@@ -497,7 +512,7 @@
       "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
       "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
       "itemGuid": "c498fddf-ce54-4e1c-a967-4e84958108ad",
-      "pubDate": "2026-11-07T11:20:52.000Z",
+      "pubDate": "2026-11-07T11:20:00.000Z",
       "medium": "podcast"
     },
     {
@@ -617,7 +632,7 @@
       "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
       "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
       "itemGuid": "06fa0fb3-880f-46b5-928e-096c21a2b5c0",
-      "pubDate": "2026-10-24T06:53:22.000Z",
+      "pubDate": "2026-10-24T06:53:00.000Z",
       "medium": "podcast"
     },
     {
@@ -743,13 +758,6 @@
       "pubDate": "2026-10-14T02:35:00.000Z"
     },
     {
-      "slug": "bowl-after-bowl",
-      "feedGuid": "2d418249-453a-5714-8abc-5b657570b641",
-      "feedUrl": "https://feed.bowlafterbowl.com/feed.xml",
-      "itemGuid": "https://bowlafterbowl.com/episodes/episode-463/",
-      "pubDate": "2026-10-13T04:33:33.000Z"
-    },
-    {
       "slug": "abs-n-a-6-pack",
       "feedGuid": "054525df-0123-5647-8421-dd9083e56636",
       "feedUrl": "https://www.absna6pack.com/?format=rss",
@@ -809,7 +817,7 @@
       "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
       "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
       "itemGuid": "e5dfa41e-17f8-4740-949c-aa1f09b42454",
-      "pubDate": "2026-10-01T07:18:48.000Z",
+      "pubDate": "2026-10-01T07:18:00.000Z",
       "medium": "podcast"
     },
     {
@@ -881,7 +889,7 @@
       "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
       "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
       "itemGuid": "8e9e01d7-bc5a-4bc0-8a02-c6bcb7e0647a",
-      "pubDate": "2026-08-25T10:32:35.000Z",
+      "pubDate": "2026-08-25T10:32:00.000Z",
       "medium": "podcast"
     },
     {
@@ -912,7 +920,7 @@
       "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
       "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
       "itemGuid": "cca6cbc9-add3-4ee4-bd86-f01045a42a25",
-      "pubDate": "2026-08-03T12:23:31.000Z",
+      "pubDate": "2026-08-03T12:23:00.000Z",
       "medium": "podcast"
     },
     {
@@ -976,7 +984,7 @@
       "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
       "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
       "itemGuid": "82c34a36-6087-4726-adb1-7be734f92094",
-      "pubDate": "2026-07-05T09:49:34.000Z",
+      "pubDate": "2026-07-05T09:49:00.000Z",
       "medium": "podcast"
     },
     {
@@ -1038,7 +1046,7 @@
       "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
       "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
       "itemGuid": "f293facd-db22-4f70-a9e4-07437f61a7bd",
-      "pubDate": "2026-06-03T08:23:40.000Z",
+      "pubDate": "2026-06-03T08:23:00.000Z",
       "medium": "podcast"
     },
     {
@@ -1078,7 +1086,7 @@
       "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
       "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
       "itemGuid": "b8964b7b-0102-4646-8b7b-4d4043bd0721",
-      "pubDate": "2026-05-02T09:09:38.000Z",
+      "pubDate": "2026-05-02T09:09:00.000Z",
       "medium": "podcast"
     },
     {
