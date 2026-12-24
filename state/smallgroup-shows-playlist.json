@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:40:21.530Z",
+  "updatedAt": "2026-12-24T14:40:08.416Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -118,12 +118,27 @@
   ],
   "episodes": [
     {
+      "slug": "homegrown-hits",
+      "feedGuid": "ac746d09-7c3b-5bcd-b28a-f12d6456ca8f",
+      "feedUrl": "https://feed.homegrownhits.xyz/feed.xml",
+      "itemGuid": "b9f7f045-8d74-40d9-9a01-6816fa78067c",
+      "pubDate": "2026-12-23T21:20:00.000Z",
+      "medium": "podcast"
+    },
+    {
       "slug": "v4v-music-spotlight",
       "feedGuid": "31e6e997-df26-59d5-9301-1f5928809566",
       "feedUrl": "https://phafe.com/wp-content/uploads/rssfeed/v4v_music_spotlight/V4V_Music_Spotlight.xml",
       "itemGuid": "0e3ca517-2bbe-4bd6-a1e3-d07f78bdcc16",
       "pubDate": "2026-12-23T12:48:00.000Z",
       "medium": "podcast"
+    },
+    {
+      "slug": "nick-the-rat-radio",
+      "feedGuid": "23cd2e78-6042-5834-9ca8-34feca4d02b9",
+      "feedUrl": "https://nicktherat.com/radio/feed.xml",
+      "itemGuid": "https://nicktherat.com/radio/Nick%20the%20Rat%20S1E571.mp3",
+      "pubDate": "2026-12-23T09:20:00.000Z"
     },
     {
       "slug": "bowl-after-bowl",
@@ -744,13 +759,6 @@
       "medium": "podcast"
     },
     {
-      "slug": "nick-the-rat-radio",
-      "feedGuid": "23cd2e78-6042-5834-9ca8-34feca4d02b9",
-      "feedUrl": "https://nicktherat.com/radio/feed.xml",
-      "itemGuid": "https://nicktherat.com/radio/Nick%20the%20Rat%20S1E561.mp3",
-      "pubDate": "2026-10-14T09:20:00.000Z"
-    },
-    {
       "slug": "millennial-media-offensive",
       "feedGuid": "31740861-81e8-5dda-8801-a2abb2634271",
       "feedUrl": "https://mmo.show/wp-content/feed.xml",
@@ -778,14 +786,6 @@
       "feedUrl": "https://serve.podhome.fm/rss/7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
       "itemGuid": "cf7f42c0-79fd-4874-a69a-fe7f68daed92",
       "pubDate": "2026-10-09T10:00:00.000Z",
-      "medium": "podcast"
-    },
-    {
-      "slug": "homegrown-hits",
-      "feedGuid": "ac746d09-7c3b-5bcd-b28a-f12d6456ca8f",
-      "feedUrl": "https://feed.homegrownhits.xyz/feed.xml",
-      "itemGuid": "8b8d4f2e-ecc7-4e03-b8eb-07d9ab733e81",
-      "pubDate": "2026-10-08T21:20:00.000Z",
       "medium": "podcast"
     },
     {
