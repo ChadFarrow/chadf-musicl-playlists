@@ -6,8 +6,8 @@
     <link>https://homegrownhits.xyz</link>
     <podcast:txt purpose="source-feed">https://feed.homegrownhits.xyz/feed.xml</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 21 Dec 2026 02:45:41 GMT</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 02:45:41 GMT</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 14:39:51 GMT</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:39:51 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/HGH-playlist-art.webp</url>
     </image>
@@ -16,6 +16,26 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>8aad8bd9-0eac-4bfe-b290-6c73f7148155</podcast:guid>
+    <podcast:txt purpose="episode">Homegrown Hits - Episode 164</podcast:txt>
+      <podcast:remoteItem feedGuid="a2d2e313-9cbd-5169-b89c-ab07b33ecc33" feedUrl="https://files.heycitizen.xyz/Songs/Albums/The-Heycitizen-Experience/the_heycitizen_experience.xml" itemGuid="fd5c98e2-e12c-4a87-9552-7d4b955a1197"/>
+      <podcast:remoteItem feedGuid="3535de12-1253-4208-b2d2-b111d3b4894d" feedUrl="https://www.doerfelverse.com/feeds/xmas08.xml" itemGuid="5b0e159c-00b5-46fd-985e-4b557b93ec3a"/>
+      <podcast:remoteItem feedGuid="3535de12-1253-4208-b2d2-b111d3b4894d" feedUrl="https://www.doerfelverse.com/feeds/xmas08.xml" itemGuid="9e0aa1e1-86f4-44ab-a297-d798e5f80391"/>
+      <podcast:remoteItem feedGuid="4d7cc123-9a54-5991-b95d-4cf74b35016e" feedUrl="https://rss.rollzmcguyver.com/artists/rollz-mcguyver/a-rollz-mcguyver-christmas/a-rollz-mcguyver-christmas.xml" itemGuid="1c422176-7a7d-59b3-8e8c-53a96284d847"/>
+      <podcast:remoteItem feedGuid="4d7cc123-9a54-5991-b95d-4cf74b35016e" feedUrl="https://rss.rollzmcguyver.com/artists/rollz-mcguyver/a-rollz-mcguyver-christmas/a-rollz-mcguyver-christmas.xml" itemGuid="fb351ccd-fb25-52c9-9b91-dcfed1f9daae"/>
+      <podcast:remoteItem feedGuid="3d92b2f6-4aac-5f24-bffe-2536eb579286" feedUrl="https://music.behindthesch3m3s.com/wp-content/uploads/Dane%20Ray%20Coleman/Lionhead/lionhead.xml" itemGuid="4b0bc998-db1d-4366-97ab-e3d338c658a7"/>
+      <podcast:remoteItem feedGuid="ece6541b-984d-5f8f-aa02-bb6d0bb1d0ca" feedUrl="https://cdn.staticsave.com/mspfiles/mmhc.xml" itemGuid="548bd314-5e9a-4374-8eae-529ac5628064"/>
+      <podcast:remoteItem feedGuid="acddbb03-064b-5098-87ca-9b146beb12e8" feedUrl="https://ableandthewolf.com/static/media/feed.xml" itemGuid="08ddd646-7adb-49b6-b6df-fbc684622926"/>
+      <podcast:remoteItem feedGuid="b63434c8-7d67-5bb1-92f5-eb389af0d5bf" feedUrl="https://feed.bowlafterbowl.com/demu/videos/heycitizen/its-christmastime-again/feed.xml" itemGuid="4248f2fa-9c93-43b4-9d39-41bc8328dc29"/>
+      <podcast:remoteItem feedGuid="3068e367-15be-5a92-9a63-bada8d90887e" feedUrl="https://feed.bowlafterbowl.com/demu/videos/heycitizen/peak-agentic-christmas/feed.xml" itemGuid="6d3ba5a3-7f06-4441-b94a-45217c95fa32"/>
+      <podcast:remoteItem feedGuid="2269829e-8a1d-5f5e-bf61-cd7090d3f174" feedUrl="https://jimmiebratcher.s3.us-west-1.amazonaws.com/Man+It&apos;s+Christmas/man-it&apos;s-christmas.xml" itemGuid="752a7534-0001-400f-9e20-a866b0f8c4b5"/>
+      <podcast:remoteItem feedGuid="d6d051f1-16e4-5131-a2f5-c89570a37f8e" feedUrl="https://lunaticfriend.s3.us-west-1.amazonaws.com/christmas/bryans-christmas.xml" itemGuid="2063b2cb-5c47-4b79-af7d-2928e6a63dc2"/>
+      <podcast:remoteItem feedGuid="24e9311b-73a9-5f48-b593-81148712cb14" feedUrl="https://www.doerfelverse.com/artists/elijahlied/thisisit/thisisit.xml" itemGuid="012e757a-5387-4bef-883f-d884d2401379"/>
+      <podcast:remoteItem feedGuid="79b38f23-e459-45d9-a10b-4ce52432de58" feedUrl="https://www.doerfelverse.com/artists/middleseason/ep-reflexiones.xml" itemGuid="244fa292-9a46-4170-a9f2-f0f468708b87"/>
+      <podcast:remoteItem feedGuid="2b62ef49-fcff-523c-b81a-0a7dde2b0609" feedUrl="https://www.doerfelverse.com/feeds/music-from-the-doerfelverse.xml" itemGuid="d8928087-3ca9-4b7d-90cd-f63350832b83"/>
+      <podcast:remoteItem feedGuid="a3d6d7d5-4b5d-5161-b119-cf5e99d35fda" feedUrl="https://www.doerfelverse.com/feeds/first-married-christmas.xml" itemGuid="d6df67e4-75cb-4621-9310-71ed32772591"/>
+      <podcast:remoteItem feedGuid="77c1b8a1-6f13-459c-a351-9e8ce8d82336" feedUrl="https://mmmusic.show/gauge44/Sorte_Menn_Untitled_Christmas_EP/Untitled_Christmas_EP.xml" itemGuid="5932a869-50f5-4de5-a252-d64f068d7ea5"/>
+      <podcast:remoteItem feedGuid="0bbc3ce8-5ded-57b9-b02a-0c15a515dd49" feedUrl="https://pc2.basspistol.com/sakrecoer/the-singles.xml" itemGuid="2a9cb30e-5e4a-4d96-bdd8-ed9177a8abd1"/>
+      <podcast:remoteItem feedGuid="fc14d225-ef84-5801-bb73-6e5231f954a5" feedUrl="https://feed.homegrownhits.xyz/lavishXmas.xml" itemGuid="279bfce1-b80b-4523-bff8-c2089dc64bf7"/>
     <podcast:txt purpose="episode">Homegrown Hits - Episode 163</podcast:txt>
       <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="be15639d-3c00-4d6a-a78d-18be7d99980b"/>
       <podcast:remoteItem feedGuid="69c634ad-afea-5826-ad9a-8e1f06d6470b" feedUrl="https://www.sirtjthewrathful.com/wp-content/uploads/2023/08/Kurtisdrums-V1.xml" itemGuid="584953af-7321-4bfe-882d-7cadd697e807"/>
@@ -632,7 +652,7 @@
       <podcast:remoteItem feedGuid="5c87b91a-2141-590b-ab19-93e8a6f2d885" feedUrl="https://music.behindthesch3m3s.com/wp-content/uploads/The%20Northerns/the_northerns.xml" itemGuid="54068d9d-0798-42a6-bf40-597d88dbd5f2"/>
     <podcast:txt purpose="episode">Homegrown Hits - Episode 120</podcast:txt>
       <podcast:remoteItem feedGuid="36d16a92-cd56-5009-a487-5db79da5a9f6" feedUrl="https://feeds.fountain.fm/HHdTOcb30P9pWci5Dkqo" itemGuid="b9f1cd2c-b190-4b9c-9ca0-8798864b3778"/>
-      <podcast:remoteItem feedGuid="89faae20-abcd-5f1f-8300-7cfd03d0f00d" feedUrl="https://pc2.basspistol.com/setto/littlebug-ep.xml" itemGuid="56011c9e-7ce6-4e0b-9aed-cc05b454f005"/>
+      <podcast:remoteItem feedGuid="89faae20-abcd-5f1f-8300-7cfd03d0f00d" feedUrl="https://setto.basspistol.com/podcast/littlebug-ep.xml" itemGuid="56011c9e-7ce6-4e0b-9aed-cc05b454f005"/>
       <podcast:remoteItem feedGuid="de54dc36-3eda-4c19-8749-367cf5aeec76" feedUrl="https://phafe.com/wp-content/uploads/rssfeed/music/matt_finlay/victim/Victim__432Hz_.xml" itemGuid="c92a2add-6af3-4ead-a8fa-fd82d33a23a3"/>
       <podcast:remoteItem feedGuid="7192ec54-3aa2-5c61-987b-51bf75f68568" feedUrl="https://new.musicsideproject.com/api/hosted/7192ec54-3aa2-5c61-987b-51bf75f68568.xml" itemGuid="03990582-c211-4b7a-9bca-a673300727c9"/>
       <podcast:remoteItem feedGuid="a2d2e313-9cbd-5169-b89c-ab07b33ecc33" feedUrl="https://files.heycitizen.xyz/Songs/Albums/The-Heycitizen-Experience/the_heycitizen_experience.xml" itemGuid="9602d3a1-3e5b-4487-b504-5f21ce8dbbf5"/>
@@ -646,7 +666,7 @@
       <podcast:remoteItem feedGuid="204099cf-bcb0-4b78-99f9-2e64d366a3f1" feedUrl="https://phafe.com/wp-content/uploads/rssfeed/music/matt_finlay/government_approved_ep/Government_Approved_EP_432Hz.xml" itemGuid="6412dca0-82d6-414f-8987-da72a399ac62"/>
       <podcast:remoteItem feedGuid="2eaa9796-b444-43e4-aedf-fe79da54bb8f" feedUrl="https://mmmusic.show/msp/Pickle_Popsicle_EP/Pickle_Popsicle_EP.xml" itemGuid="7b311252-618a-4271-bd97-c28e9f25ea4f"/>
       <podcast:remoteItem feedGuid="4a31e7f5-ec28-5688-b1ef-490761518007" feedUrl="https://feeds.fountain.fm/NPyW9oY7MlCy23JRP4UN" itemGuid="02a536d6-2e6e-49af-98dd-cbf1d0886476"/>
-      <podcast:remoteItem feedGuid="89faae20-abcd-5f1f-8300-7cfd03d0f00d" feedUrl="https://pc2.basspistol.com/setto/littlebug-ep.xml" itemGuid="a476b25a-1b02-4448-9408-3becd61ceb6e"/>
+      <podcast:remoteItem feedGuid="89faae20-abcd-5f1f-8300-7cfd03d0f00d" feedUrl="https://setto.basspistol.com/podcast/littlebug-ep.xml" itemGuid="a476b25a-1b02-4448-9408-3becd61ceb6e"/>
       <podcast:remoteItem feedGuid="cf935e88-664f-5315-8d88-8526a8695272" feedUrl="https://feeds.fountain.fm/QRqAoEcrIBlqwnAZbIWK" itemGuid="77fd9f32-992a-46e9-8b4e-a2f5be053780"/>
       <podcast:remoteItem feedGuid="808dc647-f945-5096-95d1-e0558a6d68aa" feedUrl="https://feeds.fountain.fm/cmzGa1uhxLpUBPdFQLp2" itemGuid="cabb2147-c4f7-457e-80d6-8598902c22ad"/>
       <podcast:remoteItem feedGuid="dbfd9254-6f92-5b76-9b1a-25d86299f988" feedUrl="https://www.doerfelverse.com/feeds/jam-with-nate.xml" itemGuid="11d63f3f-8c8c-45c8-96e3-d31d938f4d02"/>
@@ -660,12 +680,12 @@
       <podcast:remoteItem feedGuid="ff281af2-51e1-574b-a826-e452e5361ce6" feedUrl="https://pc2.basspistol.com/liessets/brasill.xml" itemGuid="a5dd52f6-3b81-4ed6-b387-c7807c34fa9c"/>
       <podcast:remoteItem feedGuid="d9bdd845-750f-5cc3-a3cd-36edcde2671a" feedUrl="https://headstarts.uk/msp/frankie-peroni/seaforth_road/Seaforth-road-album.xml" itemGuid="8428c78d-dedc-495f-a74e-b241d56d49fb"/>
       <podcast:remoteItem feedGuid="ef5db97e-a5f3-5375-96a5-ea4749b3e8c3" feedUrl="https://zine.bitpunk.fm/feeds/spectral-hiding.xml" itemGuid="46a675d6-ea6c-11f0-958c-00155d47856a"/>
-      <podcast:remoteItem feedGuid="c9de4288-73ae-577e-a890-d5b306155ead" feedUrl="https://pc2.basspistol.com/setto/cannelloni.xml" itemGuid="96c09123-8588-422a-ac64-ea9eb610a4d6"/>
+      <podcast:remoteItem feedGuid="c9de4288-73ae-577e-a890-d5b306155ead" feedUrl="https://setto.basspistol.com/podcast/cannelloni.xml" itemGuid="96c09123-8588-422a-ac64-ea9eb610a4d6"/>
       <podcast:remoteItem feedGuid="0653114c-dd08-5f36-863d-009d56bccb8d" feedUrl="https://music.behindthesch3m3s.com/wp-content/uploads/tso%20big/beach%20trash/beach_trash.xml" itemGuid="1ae5633e-44c4-458b-b338-5f3578d035fe"/>
     <podcast:txt purpose="episode">Homegrown Hits - Episode 117</podcast:txt>
       <podcast:remoteItem feedGuid="c989830b-49a1-572f-9f0e-0fec994a6d5a" feedUrl="https://cdn.staticsave.com/mspfiles/waytogo.xml" itemGuid="a8f3468a-d12c-429e-b96b-fcc6a6494e86"/>
       <podcast:remoteItem feedGuid="d67ffeaa-d4cc-5c76-9616-f839aa1b48f3" feedUrl="https://music.behindthesch3m3s.com/wp-content/uploads/12%20Rods/If%20We%20Stayed%20Alive/if%20we%20stayed%20alive.xml" itemGuid="bd8cd4e7-0637-4313-b43b-dbfda82e8c53"/>
-      <podcast:remoteItem feedGuid="c9de4288-73ae-577e-a890-d5b306155ead" feedUrl="https://pc2.basspistol.com/setto/cannelloni.xml" itemGuid="74c3becf-4baa-4514-8ebf-01e8815730e1"/>
+      <podcast:remoteItem feedGuid="c9de4288-73ae-577e-a890-d5b306155ead" feedUrl="https://setto.basspistol.com/podcast/cannelloni.xml" itemGuid="74c3becf-4baa-4514-8ebf-01e8815730e1"/>
       <podcast:remoteItem feedGuid="c39decf9-973e-564f-b741-0ad2985b3b1c" feedUrl="https://feed.falsefinish.club/Vance%20Latta/Vance%20Latta%20-%20Love%20In%20Its%20Purest%20Form/love%20in%20its%20purest%20form.xml" itemGuid="c6f2fcad-ade3-4c2d-b3e2-6f629f5a840e"/>
       <podcast:remoteItem feedGuid="c1fd79f4-7bdd-5dd1-8074-264c97f0f857" feedUrl="https://headstarts.uk/msp/Edwin-Williamson/edwin-williamson-the-westend-sessions.xml" itemGuid="b8b2d4d2-e09e-4648-afee-2028ccf79595"/>
       <podcast:remoteItem feedGuid="f3c60a3d-2ca1-5208-811c-f6f478ba1c15" feedUrl="https://feeds.fountain.fm/YWJ8iLb3VcmUBQeFZCne" itemGuid="5d593371-1a68-4668-999f-df5a3c7ad00c"/>
@@ -694,7 +714,7 @@
       <podcast:remoteItem feedGuid="08612ae5-aa23-47f7-81c4-8cfafea8237f" feedUrl="https://willshare.com/podcasts/things/things.xml" itemGuid="74fbfddd-c5de-42a8-b182-367ea5e82f7f"/>
       <podcast:remoteItem feedGuid="ac746d09-7c3b-5bcd-b28a-f12d6456ca8f" feedUrl="https://feed.homegrownhits.xyz/feed.xml" itemGuid="d5689b89-a1fe-4f6d-88e0-6b6ef4b2f51c"/>
       <podcast:remoteItem feedGuid="f32aff4c-3398-5c86-8955-2be20c4e5b9e" feedUrl="https://nogolopolis.com/v4v/thenogs-donkey.xml" itemGuid="thenogs-donkey-07-before-i-die"/>
-      <podcast:remoteItem feedGuid="67d28ca5-280e-5071-9b86-665a25cd36f6" feedUrl="https://pc2.basspistol.com/setto/cybergranny.xml" itemGuid="e160a9fc-2157-4009-b5ad-827e6248d5a6"/>
+      <podcast:remoteItem feedGuid="67d28ca5-280e-5071-9b86-665a25cd36f6" feedUrl="https://setto.basspistol.com/podcast/cybergranny.xml" itemGuid="e160a9fc-2157-4009-b5ad-827e6248d5a6"/>
       <podcast:remoteItem feedGuid="e0420800-135b-51b7-96f9-ff7904d7e9f1" feedUrl="https://feeds.fountain.fm/m6JzXmxgle7ewHNB24qE" itemGuid="9da2d988-a2d7-42dc-8292-67fa48967ec9"/>
       <podcast:remoteItem feedGuid="c49ec2b5-94da-5780-870a-5101f15cde95" feedUrl="https://www.doerfelverse.com/feeds/think-ep-live.xml" itemGuid="58a25bc5-7048-4557-974a-caa8be1155c2"/>
       <podcast:remoteItem feedGuid="2269829e-8a1d-5f5e-bf61-cd7090d3f174" feedUrl="https://jimmiebratcher.s3.us-west-1.amazonaws.com/Man+It&apos;s+Christmas/man-it&apos;s-christmas.xml" itemGuid="b1a86d43-ff8a-486f-91b3-529940311553"/>
