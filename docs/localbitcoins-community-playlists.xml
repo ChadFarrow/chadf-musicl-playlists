@@ -5,8 +5,8 @@
     <description>A podcastL playlist aggregating podcast episodes the Local Bitcoiners community has boosted, sourced from localbitcoiners.com/feeds.</description>
     <link>https://localbitcoiners.com/feeds</link>
     <language>en</language>
-    <pubDate>Thu, 24 Dec 2026 14:39:58 GMT</pubDate>
-    <lastBuildDate>Thu, 24 Dec 2026 14:39:58 GMT</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 14:32:05 GMT</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:32:05 GMT</lastBuildDate>
     <podcast:medium>podcastL</podcast:medium>
     <podcast:guid>d3f1a5e0-9c4b-4e7a-8f2d-6b1c0a9e5d3f</podcast:guid>
     <podcast:remoteItem feedGuid="d8d2b7e9-3fa3-5414-a6ef-09b082a0acc4" itemGuid="Buzzsprout-18484353"/>
@@ -1486,6 +1486,7 @@
     <podcast:remoteItem feedGuid="b892b9f0-eb3c-5970-92ff-d71fb2155029" itemGuid="https://www.thesurvivalpodcast.com/?p=52800"/>
     <podcast:remoteItem feedGuid="7bdb72c5-3dd2-5d4a-9df5-7f65a6b9a176" itemGuid="17dba8fd-176d-438b-a4da-e962b833bb65"/>
     <podcast:remoteItem feedGuid="8dcc2110-57a4-51a5-b686-107f2d09d049" itemGuid="3d0182b4-25f2-49be-a076-96e73de8d908"/>
+    <podcast:remoteItem feedGuid="ac746d09-7c3b-5bcd-b28a-f12d6456ca8f" itemGuid="4aa51b8c-939b-4058-93c5-242c1a1c7839"/>
     <podcast:remoteItem feedGuid="8d3aa9e5-1e42-5108-a7e0-463883d35e14" itemGuid="cbcda68d-79a4-4432-95cb-fb7ab21bf875"/>
     <podcast:remoteItem feedGuid="31740861-81e8-5dda-8801-a2abb2634271" itemGuid="https://mmo.show/?post_type=podcast&amp;p=5196"/>
     <podcast:remoteItem feedGuid="290e12c3-91a7-5c30-be14-1837a1a976e2" itemGuid="72fb07ed-cfd9-4035-ae1d-67772c0e7721"/>
@@ -1501,7 +1502,6 @@
     <podcast:remoteItem feedGuid="290e12c3-91a7-5c30-be14-1837a1a976e2" itemGuid="6ea1d4bd-d9ea-4603-93f5-8ae6f1f92648"/>
     <podcast:remoteItem feedGuid="fafd2bfc-98ac-5010-9fcb-7403abfd420a" itemGuid="e117e452-107c-485a-9802-76ab79ca25f1"/>
     <podcast:remoteItem feedGuid="856cd618-7f34-57ea-9b84-3600f1f65e7f" itemGuid="http://1909.noagendanotes.com"/>
-    <podcast:remoteItem feedGuid="ac746d09-7c3b-5bcd-b28a-f12d6456ca8f" itemGuid="4aa51b8c-939b-4058-93c5-242c1a1c7839"/>
     <podcast:remoteItem feedGuid="13b9fa33-bbb9-5753-86fe-336d569277ac" itemGuid="https://permalink.castos.com/podcast/59707/episode/1849149"/>
     <podcast:remoteItem feedGuid="eb037229-9d3a-556a-bd8f-3b815c2fc409" itemGuid="ef10b239-5db3-4c8b-aaf1-42c435cc1156"/>
     <podcast:remoteItem feedGuid="c1795fb3-33f9-5492-8987-19e3e377dd52" itemGuid="8e054c61-a263-4113-9d76-47c921850315"/>
@@ -1520,6 +1520,7 @@
     <podcast:remoteItem feedGuid="43a4f801-04a3-5897-bc32-9f905e163a36" itemGuid="e4f5857a-e9fb-43f9-ac2c-80d7936221f4"/>
     <podcast:remoteItem feedGuid="3496e7a1-dd9a-5f29-bc52-d310db25e483" itemGuid="substack:post:219419836"/>
     <podcast:remoteItem feedGuid="7a5ad88d-786f-52e4-ba6e-4b2e6e7ef823" itemGuid="5248df33-b783-4a37-b9f2-777ca899a577"/>
+    <podcast:remoteItem feedGuid="ac746d09-7c3b-5bcd-b28a-f12d6456ca8f" itemGuid="8b8d4f2e-ecc7-4e03-b8eb-07d9ab733e81"/>
     <podcast:remoteItem feedGuid="41aace28-8679-5ef1-9958-75cf76c2b5f0" itemGuid="d2623c9a-da5e-4ffb-929d-91e25843349c"/>
     <podcast:remoteItem feedGuid="7c6f7875-2b73-491e-b32c-e2c8d6e91d53" itemGuid="cf7f42c0-79fd-4874-a69a-fe7f68daed92"/>
     <podcast:remoteItem feedGuid="de962cc3-105e-50fb-89cc-7ac68b34c9d7" itemGuid="dd18d199-722f-4781-b6a4-3ba016001549"/>
@@ -1542,7 +1543,6 @@
     <podcast:remoteItem feedGuid="71fb4843-6787-5809-9f8b-8bafd6b2a326" itemGuid="audioboom-01a10e7f-cf33-772d-a3b9-f61e70a2e0eb"/>
     <podcast:remoteItem feedGuid="8d3aa9e5-1e42-5108-a7e0-463883d35e14" itemGuid="a149f123-e50f-404c-aaf2-8135d28cd750"/>
     <podcast:remoteItem feedGuid="b892b9f0-eb3c-5970-92ff-d71fb2155029" itemGuid="https://www.thesurvivalpodcast.com/?p=52858"/>
-    <podcast:remoteItem feedGuid="ac746d09-7c3b-5bcd-b28a-f12d6456ca8f" itemGuid="8b8d4f2e-ecc7-4e03-b8eb-07d9ab733e81"/>
     <podcast:remoteItem feedGuid="29d75661-fc75-4897-bf1a-1f85008266fb" itemGuid="e8c4a633-4e3d-475a-9399-5f0009d8c27f"/>
     <podcast:remoteItem feedGuid="4f113bce-3f2a-59d4-ab3e-8d9886aa39ec" itemGuid="https://vonupodcast.com/?p=5728"/>
     <podcast:remoteItem feedGuid="23cc891c-c425-50e8-ac99-c17e6f2582c8" itemGuid="699d6b1d-ebd9-46af-909a-24a42a2dece1"/>
@@ -1640,6 +1640,7 @@
     <podcast:remoteItem feedGuid="96748822-dcb1-5519-a46d-b9c9bfc0241d" itemGuid="6acde8c2-0698-4fc0-99bf-f0b47c3a60df"/>
     <podcast:remoteItem feedGuid="16b63006-5685-5a69-9f18-c72820064a01" itemGuid="6af8171c-cf68-4f4a-8c1d-7db196cb74a5"/>
     <podcast:remoteItem feedGuid="7c6f7875-2b73-491e-b32c-e2c8d6e91d53" itemGuid="c361f4e5-d956-4a32-a9c5-8dfcf758cfd0"/>
+    <podcast:remoteItem feedGuid="ac746d09-7c3b-5bcd-b28a-f12d6456ca8f" itemGuid="61a16e10-359c-461a-986e-b5d91244beb7"/>
     <podcast:remoteItem feedGuid="8d3aa9e5-1e42-5108-a7e0-463883d35e14" itemGuid="e9cdd753-5a2e-4eb2-8054-6670e635db38"/>
     <podcast:remoteItem feedGuid="290e12c3-91a7-5c30-be14-1837a1a976e2" itemGuid="e2421471-15a3-4564-a666-1bffad9e3b3b"/>
     <podcast:remoteItem feedGuid="8d3aa9e5-1e42-5108-a7e0-463883d35e14" itemGuid="65d7d2c4-9226-4d0c-bd2a-5df150bcd429"/>
@@ -1676,7 +1677,6 @@
     <podcast:remoteItem feedGuid="43a4f801-04a3-5897-bc32-9f905e163a36" itemGuid="9bb34846-7300-4d3e-8cc8-ad96a4cae10a"/>
     <podcast:remoteItem feedGuid="5c639bda-8fff-50e5-97aa-b879a2e682b8" itemGuid="4913bfd6-7960-42c0-8a83-2f1b1ad0c714"/>
     <podcast:remoteItem feedGuid="cb8c973f-ed99-4658-b0d8-51524529a31d" itemGuid="4c1e12dd-1e14-4be2-83f3-10363d0e70eb"/>
-    <podcast:remoteItem feedGuid="ac746d09-7c3b-5bcd-b28a-f12d6456ca8f" itemGuid="61a16e10-359c-461a-986e-b5d91244beb7"/>
     <podcast:remoteItem feedGuid="f38e27af-fb9e-46ef-9ed9-5d8046d094a9" itemGuid="c036d268-918a-4f8f-b510-e5f99024621f"/>
     <podcast:remoteItem feedGuid="b892b9f0-eb3c-5970-92ff-d71fb2155029" itemGuid="https://www.thesurvivalpodcast.com/?p=52779"/>
     <podcast:remoteItem feedGuid="e22a2294-d951-51dd-9498-cd04b4467ce1" itemGuid="3c605318-e234-40d4-afa7-03a4f0365988"/>
@@ -1776,8 +1776,8 @@
     <podcast:remoteItem feedGuid="41aace28-8679-5ef1-9958-75cf76c2b5f0" itemGuid="4f3e021a-bee1-424b-8b72-9e5aeeb33b6e"/>
     <podcast:remoteItem feedGuid="55b53584-4219-4fb0-b916-075ce23f714e" itemGuid="ce38877f-97cc-4edf-9c47-80d4843e6546"/>
     <podcast:remoteItem feedGuid="41aace28-8679-5ef1-9958-75cf76c2b5f0" itemGuid="7be4bdf2-1308-4d8d-86a6-b4e5aa6ba0ca"/>
-    <podcast:remoteItem feedGuid="7c6f7875-2b73-491e-b32c-e2c8d6e91d53" itemGuid="84c10ff3-cbc3-4871-97f4-ef1283878261"/>
     <podcast:remoteItem feedGuid="2d418249-453a-5714-8abc-5b657570b641" itemGuid="https://bowlafterbowl.com/episodes/episode-467/"/>
+    <podcast:remoteItem feedGuid="7c6f7875-2b73-491e-b32c-e2c8d6e91d53" itemGuid="84c10ff3-cbc3-4871-97f4-ef1283878261"/>
     <podcast:remoteItem feedGuid="29d75661-fc75-4897-bf1a-1f85008266fb" itemGuid="6dc7073f-16b3-4341-b10e-c90381413ab1"/>
     <podcast:remoteItem feedGuid="e22a2294-d951-51dd-9498-cd04b4467ce1" itemGuid="3b3cd37b-23a1-49af-b641-f9acdafb1a98"/>
     <podcast:remoteItem feedGuid="e22a2294-d951-51dd-9498-cd04b4467ce1" itemGuid="d963a622-6286-47ac-8513-d0fa3ca3b35a"/>
@@ -2001,12 +2001,12 @@
     <podcast:remoteItem feedGuid="ac746d09-7c3b-5bcd-b28a-f12d6456ca8f" itemGuid="ae53c42e-1cbe-4bbd-9e8f-78783c574169"/>
     <podcast:remoteItem feedGuid="cb8c973f-ed99-4658-b0d8-51524529a31d" itemGuid="21c4ea61-1473-465d-abec-94d4b58f270f"/>
     <podcast:remoteItem feedGuid="8ab72df1-134f-5c04-a181-8927ace98cb8" itemGuid="864a46dc-60a5-4380-84cc-22b9da95ca70"/>
+    <podcast:remoteItem feedGuid="c1959795-28f1-502d-ad3e-70abf5a034a9" itemGuid="da49acad-582e-460f-a18b-7bb6e69db6fc"/>
     <podcast:remoteItem feedGuid="bde061bb-4401-5bd7-b334-e798e41f157a" itemGuid="20ef63a2-0b02-4905-966f-b7d4ad41d247"/>
     <podcast:remoteItem feedGuid="7005772a-c12d-4a3f-b3cc-4c05833946e0" itemGuid="6d4d139a-c327-4ced-9442-62d8997ada2d"/>
     <podcast:remoteItem feedGuid="8d3aa9e5-1e42-5108-a7e0-463883d35e14" itemGuid="9a359f02-265d-4867-a3f4-2f41e79236c9"/>
     <podcast:remoteItem feedGuid="36ba25e1-ce1e-5c8a-8fdb-015e7babcd90" itemGuid="4a67d427-1494-4d55-aa0f-80d9fcaaad5e"/>
     <podcast:remoteItem feedGuid="9ad349f3-4366-5099-b224-5d74094e5c5b" itemGuid="45f6d480-30ee-4f91-9dab-db64dd472998"/>
-    <podcast:remoteItem feedGuid="c1959795-28f1-502d-ad3e-70abf5a034a9" itemGuid="da49acad-582e-460f-a18b-7bb6e69db6fc"/>
     <podcast:remoteItem feedGuid="e0ac9365-689c-5043-8804-15b9dfcc545a" itemGuid="5c519a58-d3e9-4a84-ad25-4641bb86102e"/>
     <podcast:remoteItem feedGuid="970f21be-0789-52b1-a477-b2d8a65d17ab" itemGuid="bab-segment-1e0c7e5a-4b6f-4bb4-85fa-3c72ca72b4eb"/>
     <podcast:remoteItem feedGuid="31740861-81e8-5dda-8801-a2abb2634271" itemGuid="aafa8455-bd45-51eb-bdbe-7161643d6dce"/>
@@ -2075,5 +2075,6 @@
     <podcast:remoteItem feedGuid="c0be02f5-0e88-59a3-84cb-b76041a83264" itemGuid="da88a51c-9a05-49fa-8d20-151b7b6329ae"/>
     <podcast:remoteItem feedGuid="8d3aa9e5-1e42-5108-a7e0-463883d35e14" itemGuid="fad4eb31-6915-4f1f-b65e-4b3f13b1332a"/>
     <podcast:remoteItem feedGuid="cb8c973f-ed99-4658-b0d8-51524529a31d" itemGuid="bc8004ee-11c7-4f7c-9bdc-0a058689f118"/>
+    <podcast:remoteItem feedGuid="13b9fa33-bbb9-5753-86fe-336d569277ac" itemGuid="9292c340-f64f-4761-b7d6-638e24a9c27d"/>
   </channel>
 </rss>
