@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:40:08.416Z",
+  "updatedAt": "2026-12-25T14:32:15.817Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,14 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "chad-and-reeds-podcast",
+      "feedGuid": "7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
+      "feedUrl": "https://serve.podhome.fm/rss/7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
+      "itemGuid": "7602d465-59a2-4107-b521-4ced54281ff7",
+      "pubDate": "2026-12-25T11:00:00.000Z",
+      "medium": "podcast"
+    },
     {
       "slug": "homegrown-hits",
       "feedGuid": "ac746d09-7c3b-5bcd-b28a-f12d6456ca8f",
@@ -794,14 +802,6 @@
       "feedUrl": "https://www.doerfelverse.com/feeds/intothedoerfelverse.xml",
       "itemGuid": "d2623c9a-da5e-4ffb-929d-91e25843349c",
       "pubDate": "2026-10-07T18:11:44.000Z",
-      "medium": "podcast"
-    },
-    {
-      "slug": "chad-and-reeds-podcast",
-      "feedGuid": "7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
-      "feedUrl": "https://serve.podhome.fm/rss/7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
-      "itemGuid": "a91e090d-df36-4195-a8df-8dc6a84536f4",
-      "pubDate": "2026-10-02T10:00:00.000Z",
       "medium": "podcast"
     },
     {
