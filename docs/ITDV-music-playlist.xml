@@ -6,8 +6,8 @@
     <link>https://www.doerfelverse.com/</link>
     <podcast:txt purpose="source-feed">https://www.doerfelverse.com/feeds/intothedoerfelverse.xml</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 21 Dec 2026 02:45:52 GMT</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 02:45:52 GMT</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 13:58:18 GMT</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:58:18 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/ITDV-music-playlist.webp</url>
     </image>
@@ -16,6 +16,15 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>88b0640a-489f-4920-be4f-00f85af5b2d4</podcast:guid>
+    <podcast:txt purpose="episode">Ep 84 - Christmas Hang 2026</podcast:txt>
+      <podcast:remoteItem feedGuid="3535de12-1253-4208-b2d2-b111d3b4894d" feedUrl="https://www.doerfelverse.com/feeds/xmas08.xml" itemGuid="34fef982-290f-4114-b88b-f073c0ef1ba1"/>
+      <podcast:remoteItem feedGuid="3535de12-1253-4208-b2d2-b111d3b4894d" feedUrl="https://www.doerfelverse.com/feeds/xmas08.xml" itemGuid="2ff9a879-9437-4dd2-95e3-9df6e21d427f"/>
+      <podcast:remoteItem feedGuid="3535de12-1253-4208-b2d2-b111d3b4894d" feedUrl="https://www.doerfelverse.com/feeds/xmas08.xml" itemGuid="d83f975a-3e7c-4662-bbf6-4c69a0cb1e6d"/>
+      <podcast:remoteItem feedGuid="3955dc50-8907-597c-bc96-cf0191c4d450" feedUrl="https://www.doerfelverse.com/feeds/jdog-genesis.xml" itemGuid="c625c1c8-3b86-4a27-b8b4-2ae616e3ccd7"/>
+      <podcast:remoteItem feedGuid="3535de12-1253-4208-b2d2-b111d3b4894d" feedUrl="https://www.doerfelverse.com/feeds/xmas08.xml" itemGuid="29e8df1a-1db3-4ab4-bdce-bd168e5f0572"/>
+      <podcast:remoteItem feedGuid="3535de12-1253-4208-b2d2-b111d3b4894d" feedUrl="https://www.doerfelverse.com/feeds/xmas08.xml" itemGuid="e7892c87-b5fb-4c4c-8fed-a18a93080692"/>
+      <podcast:remoteItem feedGuid="af99d1b4-e10e-503f-8321-8d748bdc76f8" feedUrl="https://www.doerfelverse.com/feeds/think-ep.xml" itemGuid="514b299d-935b-4424-9ab4-62eecf7ef0a7"/>
+      <podcast:remoteItem feedGuid="a599fabe-6b73-58f3-88b8-a7b78a2976b5" feedUrl="https://www.thisisjdog.com/media/ring-that-bell.xml" itemGuid="caad3f52-ea66-4576-a2f5-671429f7cf65"/>
     <podcast:txt purpose="episode">Ep 83 - Jon Ross</podcast:txt>
       <podcast:remoteItem feedGuid="7316a674-bb22-504c-91ce-10fbb72ca46e" feedUrl="https://wavlake.com/feed/music/24fc7226-507c-427a-9587-2f65b2ef1837" itemGuid="c9682acb-907d-47fd-be4a-08826b316364"/>
       <podcast:remoteItem feedGuid="00f7669f-050e-551f-9e43-6195893835bc" feedUrl="https://www.wavlake.com/feed/f70e90cb-0649-4909-b7fc-dda904af826f" itemGuid="dfb831a6-5ed2-4cc2-87c1-b0659c9e5d2d"/>
