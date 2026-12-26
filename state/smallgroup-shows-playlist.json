@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:32:15.817Z",
+  "updatedAt": "2026-12-26T13:58:31.196Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,14 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "into-the-doerfelverse",
+      "feedGuid": "41aace28-8679-5ef1-9958-75cf76c2b5f0",
+      "feedUrl": "https://www.doerfelverse.com/feeds/intothedoerfelverse.xml",
+      "itemGuid": "bc6a86ea-55a5-4f33-9c41-7d0a6350961f",
+      "pubDate": "2026-12-25T23:23:16.000Z",
+      "medium": "podcast"
+    },
     {
       "slug": "chad-and-reeds-podcast",
       "feedGuid": "7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
@@ -858,14 +866,6 @@
       "feedUrl": "https://feed.behindthesch3m3s.com/feed.xml",
       "itemGuid": "0b7d5355-b7e2-42b0-adda-88d44fb15fd2",
       "pubDate": "2026-09-17T05:23:44.000Z",
-      "medium": "podcast"
-    },
-    {
-      "slug": "into-the-doerfelverse",
-      "feedGuid": "41aace28-8679-5ef1-9958-75cf76c2b5f0",
-      "feedUrl": "https://www.doerfelverse.com/feeds/intothedoerfelverse.xml",
-      "itemGuid": "b82293b8-1720-4828-9c21-fbbb3c86e91d",
-      "pubDate": "2026-09-16T20:14:06.000Z",
       "medium": "podcast"
     },
     {
