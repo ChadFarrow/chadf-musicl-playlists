@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:58:31.196Z",
+  "updatedAt": "2026-12-27T14:15:45.694Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,14 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "before-the-sch3m3s",
+      "feedGuid": "f38e27af-fb9e-46ef-9ed9-5d8046d094a9",
+      "feedUrl": "https://music.behindthesch3m3s.com/b4ts%20feed/feed.xml",
+      "itemGuid": "1be92de7-2fb0-40d5-8b9d-36fd6ced6016",
+      "pubDate": "2026-12-26T18:20:35.000Z",
+      "medium": "podcast"
+    },
     {
       "slug": "into-the-doerfelverse",
       "feedGuid": "41aace28-8679-5ef1-9958-75cf76c2b5f0",
@@ -1305,14 +1313,6 @@
       "feedUrl": "https://music.behindthesch3m3s.com/b4ts%20feed/feed.xml",
       "itemGuid": "b9962d96-7f35-46c3-ab54-32d168429efe",
       "pubDate": "2025-01-27T03:37:12.000Z",
-      "medium": "podcast"
-    },
-    {
-      "slug": "before-the-sch3m3s",
-      "feedGuid": "f38e27af-fb9e-46ef-9ed9-5d8046d094a9",
-      "feedUrl": "https://music.behindthesch3m3s.com/b4ts%20feed/feed.xml",
-      "itemGuid": "2eb64f46-a134-4f33-ac79-0dd81d11d88b",
-      "pubDate": "2024-12-17T09:15:02.000Z",
       "medium": "podcast"
     },
     {
