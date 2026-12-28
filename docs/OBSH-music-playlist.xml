@@ -6,8 +6,8 @@
     <link>https://onlyboosts.social</link>
     <podcast:txt purpose="source-feed">https://serve.podhome.fm/rss/de0bcde8-964b-4d71-9280-85d0ca2682c8</podcast:txt>
     <language>en</language>
-    <pubDate>Mon, 21 Dec 2026 16:40:00 GMT</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 16:40:00 GMT</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 17:30:35 GMT</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:30:35 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/OBSH-playlist-art.jpg</url>
     </image>
@@ -16,6 +16,39 @@
     </podcast:publisher>
     <podcast:medium>musicL</podcast:medium>
     <podcast:guid>d29f5cf4-1275-4c7f-bbc3-1ab86985b5cc</podcast:guid>
+    <podcast:txt purpose="episode">The 2026 Year-End Show &amp; The OnlyBoosts Top 33 Songs of 2026 | Ep. 006</podcast:txt>
+      <podcast:remoteItem feedGuid="e88a4a67-877c-5e03-b8fd-a70cebc821af" feedUrl="https://phafe.com/wp-content/uploads/rssfeed/music/matt_finlay/kulture_collection/Kulture_Collection.xml" itemGuid="9287595a-72b1-40ec-bded-30fe4f0fec1a"/>
+      <podcast:remoteItem feedGuid="e88a4a67-877c-5e03-b8fd-a70cebc821af" feedUrl="https://phafe.com/wp-content/uploads/rssfeed/music/matt_finlay/kulture_collection/Kulture_Collection.xml" itemGuid="9f515f93-eda1-4146-8637-7def160879b5"/>
+      <podcast:remoteItem feedGuid="aa937d9e-5b75-5d65-9115-09cac8e24b45" feedUrl="https://wavlake.com/feed/music/d886637d-13d6-490a-bd4d-010b2b8ddff6" itemGuid="87965742-bc89-4597-a2e9-d232214ccec4"/>
+      <podcast:remoteItem feedGuid="70456036-6a9c-5165-8fa7-84352259d602" feedUrl="https://wavlake.com/feed/music/f6bbce4b-4d7a-42ba-9464-6a870b4a387e" itemGuid="ba10024a-d040-4b31-b61d-ea1fca19387d"/>
+      <podcast:remoteItem feedGuid="fe17f4f6-074f-4b2c-a450-611faccfaea2" feedUrl="https://phafe.com/wp-content/uploads/rssfeed/music/matt_finlay/various_assorted/Various___Assorted.xml" itemGuid="a53ee417-c5d7-4346-bf62-27fe4c815206"/>
+      <podcast:remoteItem feedGuid="6f233c72-1e96-52aa-a290-7e6bb12befec" feedUrl="https://wavlake.com/feed/music/ca391104-2be1-4bd3-bc71-e9ae241dd80f" itemGuid="d5d82e59-fd4b-4c23-8f15-540e28f251d4"/>
+      <podcast:remoteItem feedGuid="a863fc3e-3bbf-5980-abd1-33bcce26cd1a" feedUrl="https://feeds.fountain.fm/fFN6zIBq9v4cUOT8c5rB" itemGuid="fd8c400c-7dc4-4f42-94a8-54e2ad12ef3e"/>
+      <podcast:remoteItem feedGuid="6b190af9-0c95-4427-a621-ee908ceca45b" feedUrl="https://henrikflyman.com/wp-content/uploads/rssfeed/album_feeds/henrik_flyman/feels_like_falling.xml" itemGuid="7733efec-b080-4657-a4c4-a0fd95d79b61"/>
+      <podcast:remoteItem feedGuid="47081700-bd65-511f-b535-f545f3cd660c" feedUrl="https://wavlake.com/feed/music/d1ed0ec9-21a8-4eda-b2c9-b17c8019a7e8" itemGuid="4a0a38f0-8492-4839-a2d6-d2692a87cb7e"/>
+      <podcast:remoteItem feedGuid="2c49f6b7-65bc-5f03-b69d-bbef10f46d2f" feedUrl="https://s3.us-east-1.amazonaws.com/rss.letemriot.com/vertical/vertical.xml" itemGuid="9bf67f9a-dfa3-452b-9101-324d0df14197"/>
+      <podcast:remoteItem feedGuid="27735a10-3775-503d-b038-70b4b7d536ab" feedUrl="https://new.musicsideproject.com/api/hosted/27735a10-3775-503d-b038-70b4b7d536ab.xml" itemGuid="03990582-c211-4b7a-9bca-a673300727c9"/>
+      <podcast:remoteItem feedGuid="c690112f-e347-463b-a9a8-9d61b3a5ddc7" feedUrl="https://www.doerfelverse.com/artists/middleseason/no-longer-afraid.xml" itemGuid="02d7867a-7420-40bc-814c-eeb90c6b899d"/>
+      <podcast:remoteItem feedGuid="b18d2139-63ae-42e9-88bb-578b40a1bc98" feedUrl="https://headstarts.uk/msp/Right_Said_Fred/Im_a_celebrity/I_m_A_Celebrity.xml" itemGuid="47fe2e91-e1b1-4e80-a16e-6b822cf8bcc8"/>
+      <podcast:remoteItem feedGuid="a71b097b-4cf0-5e74-b6a9-1271373bb396" feedUrl="https://feed.bowlafterbowl.com/demu/wait-is-over/feed.xml" itemGuid="a45376c3-c8b3-4173-80c4-4cdfa266e0db"/>
+      <podcast:remoteItem feedGuid="7b6bc244-743a-5639-81c4-7ebafea342d8" feedUrl="https://feeds.fountain.fm/Pw6d3L9h2Itp3KxLpF3a" itemGuid="f10868ca-5733-4a1d-b526-8b0cc637b21d"/>
+      <podcast:remoteItem feedGuid="164d8428-8ade-5317-b001-3aab2fbefd75" feedUrl="https://wavlake.com/feed/music/56e3cc4c-101a-4fc9-ad37-db1be1627c97" itemGuid="ca1594a6-765a-42c9-9645-c588aafca7b5"/>
+      <podcast:remoteItem feedGuid="c39beac5-bd10-5e1b-9c72-16865b8fa42a" feedUrl="https://taylor-sound.com/msp/Silverseed/Hidden%20Hand/hidden%20hand.xml" itemGuid="dc5dac9b-7b73-48c5-a11f-735bbe19b035"/>
+      <podcast:remoteItem feedGuid="b2a87a4c-86f0-5194-9eb3-dcba42ce0695" feedUrl="https://www.doerfelverse.com/feeds/disco-swag-album.xml" itemGuid="12711f57-2d41-4794-8cb9-154ecebb7cf7"/>
+      <podcast:remoteItem feedGuid="634b45ba-7241-4c99-a567-8e9fb597fdf8" feedUrl="https://headstarts.uk/msp/theshorseheads/singles/Singles.xml" itemGuid="88d92fd1-82d3-4629-aa66-f326c739f806"/>
+      <podcast:remoteItem feedGuid="0bc8103c-7e22-5a59-b152-04af80746b49" feedUrl="https://www.doerfelverse.com/artists/middleseason/no-way-back-single.xml" itemGuid="b93c4a1f-5c84-482c-9ac3-b841405c20b0"/>
+      <podcast:remoteItem feedGuid="a2d2e313-9cbd-5169-b89c-ab07b33ecc33" feedUrl="https://files.heycitizen.xyz/Songs/Albums/The-Heycitizen-Experience/the_heycitizen_experience.xml" itemGuid="ea838a3e-9d71-422a-96ae-2ffb80f895c6"/>
+      <podcast:remoteItem feedGuid="265d6480-c5e2-502d-8e91-24290688a73c" feedUrl="https://wavlake.com/feed/music/980f77e8-78d5-46eb-8b72-eb61bd42d9b6" itemGuid="f7d436f2-d163-4fa8-b5d8-7706929be4aa"/>
+      <podcast:remoteItem feedGuid="33d1729a-d124-5880-8f99-5ac4df73de73" feedUrl="https://feeds.fountain.fm/Y0plQRY2ETwZkIEjVV6J" itemGuid="aa047faf-4872-42a7-93cc-4e9b9712a25c"/>
+      <podcast:remoteItem feedGuid="b328828c-9ba0-5b1d-be33-4cce51968ae1" feedUrl="https://music.behindthesch3m3s.com/wp-content/uploads/2023/07/Boost%20Them%20All.xml" itemGuid="d047262b-072e-4527-aa87-fab9e4e44848"/>
+      <podcast:remoteItem feedGuid="910fabab-aa66-5659-88ec-1dcc6eb52d6b" feedUrl="https://www.wavlake.com/feed/95ea253a-4058-402c-8503-204f6d3f1494" itemGuid="c8ec175f-dd5d-4a01-8e3a-e85c1591698f"/>
+      <podcast:remoteItem feedGuid="565d0930-74bc-44ba-ab5d-da2f6c4b7b79" feedUrl="https://headstarts.uk/msp/longy/songs%20from%20the%20seaside/Songs_From_The_Seaside.xml" itemGuid="50886e86-e11c-4d06-901b-7a81a95066f8"/>
+      <podcast:remoteItem feedGuid="b62cd990-782c-59b2-b894-be436e0d1774" feedUrl="https://www.doerfelverse.com/feeds/them.xml" itemGuid="1d8cdc03-bd21-4ccf-a4df-77e1c873989f"/>
+      <podcast:remoteItem feedGuid="337c3158-cd40-5011-aa2c-05f99b095b89" feedUrl="https://headstarts.uk/msp/longy/Auto%20Inter%20Woven%20Minds/auto%20inter%20woven%20minds.xml" itemGuid="7428694c-2a34-4863-945b-d5a3fdad5a5e"/>
+      <podcast:remoteItem feedGuid="a2d2e313-9cbd-5169-b89c-ab07b33ecc33" feedUrl="https://files.heycitizen.xyz/Songs/Albums/The-Heycitizen-Experience/the_heycitizen_experience.xml" itemGuid="1c8b3ce3-45b6-4f7e-b5d6-10568e3328e4"/>
+      <podcast:remoteItem feedGuid="638e94f7-d20c-4034-af21-0f6947417f44" feedUrl="https://headstarts.uk/msp/psq/The_Drake_Equation.xml" itemGuid="704daf75-38d1-42e3-b373-30668c8ee717"/>
+      <podcast:remoteItem feedGuid="12bef951-7018-5d12-a602-7479862541f6" feedUrl="https://wavlake.com/feed/music/ed6c75e5-e469-4f52-b073-a18b237dadae" itemGuid="3504d80b-b4bf-4196-923b-7ed8b60caec9"/>
+      <podcast:remoteItem feedGuid="b18d2139-63ae-42e9-88bb-578b40a1bc98" feedUrl="https://headstarts.uk/msp/Right_Said_Fred/Im_a_celebrity/I_m_A_Celebrity.xml" itemGuid="b64a45e7-0c31-47cd-81f0-e8d7321d89aa"/>
     <podcast:txt purpose="episode">How Recommendations Work &amp; The OnlyBoosts Top 10 Songs of the Week | Ep. 005</podcast:txt>
       <podcast:remoteItem feedGuid="61f3d833-a00e-5733-a67a-e217f58c4c50" feedUrl="https://feeds.fountain.fm/QUKjkuuWMZmJzl2mWqZh" itemGuid="49b6206a-c1ea-49dc-b20d-675bdd6a1404"/>
       <podcast:remoteItem feedGuid="14161bc7-6290-4ecf-b516-c52cd28f6025" feedUrl="https://folkhour.com/audio/Roadmaster_Album/feed.xml" itemGuid="373b1214-d405-40ed-b0d3-b2a129d5ad67"/>
