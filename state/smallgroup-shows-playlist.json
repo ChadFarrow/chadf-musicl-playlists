@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:15:45.694Z",
+  "updatedAt": "2026-12-28T17:30:55.309Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -124,6 +124,13 @@
       "itemGuid": "1be92de7-2fb0-40d5-8b9d-36fd6ced6016",
       "pubDate": "2026-12-26T18:20:35.000Z",
       "medium": "podcast"
+    },
+    {
+      "slug": "accidentally-interesting",
+      "feedGuid": "89bf141a-f4cf-575c-b09a-75dbce16332c",
+      "feedUrl": "https://accidentallyinteresting.com/feed.xml",
+      "itemGuid": "accidentally-interesting-024",
+      "pubDate": "2026-12-26T12:00:00.000Z"
     },
     {
       "slug": "into-the-doerfelverse",
@@ -742,13 +749,6 @@
       "itemGuid": "dec6a433-d307-4df0-b248-1f34fa85748d",
       "pubDate": "2026-10-19T19:34:56.000Z",
       "medium": "podcast"
-    },
-    {
-      "slug": "accidentally-interesting",
-      "feedGuid": "89bf141a-f4cf-575c-b09a-75dbce16332c",
-      "feedUrl": "https://accidentallyinteresting.com/feed.xml",
-      "itemGuid": "accidentally-interesting-014",
-      "pubDate": "2026-10-17T12:00:00.000Z"
     },
     {
       "slug": "mutton-mead-music",
