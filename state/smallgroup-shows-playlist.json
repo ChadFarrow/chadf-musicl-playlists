@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:30:55.309Z",
+  "updatedAt": "2026-12-30T14:53:59.053Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,13 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "millennial-media-offensive",
+      "feedGuid": "31740861-81e8-5dda-8801-a2abb2634271",
+      "feedUrl": "https://mmo.show/wp-content/feed.xml",
+      "itemGuid": "523bcf88-7f19-5210-bd4b-87bc1e253490",
+      "pubDate": "2026-12-30T03:14:34.000Z"
+    },
     {
       "slug": "before-the-sch3m3s",
       "feedGuid": "f38e27af-fb9e-46ef-9ed9-5d8046d094a9",
@@ -781,13 +788,6 @@
       "itemGuid": "56f0b135-90cb-442d-bc1f-7daee13f1d60",
       "pubDate": "2026-10-15T00:59:18.000Z",
       "medium": "podcast"
-    },
-    {
-      "slug": "millennial-media-offensive",
-      "feedGuid": "31740861-81e8-5dda-8801-a2abb2634271",
-      "feedUrl": "https://mmo.show/wp-content/feed.xml",
-      "itemGuid": "https://mmo.show/?post_type=podcast&p=5224",
-      "pubDate": "2026-10-14T02:35:00.000Z"
     },
     {
       "slug": "abs-n-a-6-pack",
