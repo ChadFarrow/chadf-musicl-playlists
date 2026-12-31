@@ -5,13 +5,15 @@
     <description>The latest episodes from every show on smallgroupscoop.com/shows, newest first.</description>
     <link>https://smallgroupscoop.com/shows/</link>
     <language>en</language>
-    <pubDate>Wed, 30 Dec 2026 14:53:57 GMT</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 14:53:57 GMT</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 15:04:52 GMT</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:04:52 GMT</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/main/docs/smallgroup-shows-playlist-art.png</url>
     </image>
     <podcast:medium>podcastL</podcast:medium>
     <podcast:guid>5da03898-d837-435d-9474-4be9a6c95e13</podcast:guid>
+    <podcast:remoteItem feedGuid="c1959795-28f1-502d-ad3e-70abf5a034a9" feedUrl="https://cdn.kolomona.com/podcasts/v4vmusic/v4vmusic-rss.xml" itemGuid="a3aa2600-a655-46f1-810f-4bac5db498dd"/>
+    <podcast:remoteItem feedGuid="23cd2e78-6042-5834-9ca8-34feca4d02b9" feedUrl="https://nicktherat.com/radio/feed.xml" itemGuid="https://nicktherat.com/radio/Nick%20the%20Rat%20S1E572.mp3"/>
     <podcast:remoteItem feedGuid="31740861-81e8-5dda-8801-a2abb2634271" feedUrl="https://mmo.show/wp-content/feed.xml" itemGuid="523bcf88-7f19-5210-bd4b-87bc1e253490"/>
     <podcast:remoteItem feedGuid="f38e27af-fb9e-46ef-9ed9-5d8046d094a9" feedUrl="https://music.behindthesch3m3s.com/b4ts%20feed/feed.xml" itemGuid="1be92de7-2fb0-40d5-8b9d-36fd6ced6016"/>
     <podcast:remoteItem feedGuid="89bf141a-f4cf-575c-b09a-75dbce16332c" feedUrl="https://accidentallyinteresting.com/feed.xml" itemGuid="accidentally-interesting-024"/>
@@ -93,7 +95,6 @@
     <podcast:remoteItem feedGuid="ac746d09-7c3b-5bcd-b28a-f12d6456ca8f" feedUrl="https://feed.homegrownhits.xyz/feed.xml" itemGuid="61a16e10-359c-461a-986e-b5d91244beb7"/>
     <podcast:remoteItem feedGuid="41aace28-8679-5ef1-9958-75cf76c2b5f0" feedUrl="https://www.doerfelverse.com/feeds/intothedoerfelverse.xml" itemGuid="85a7d371-8c1a-4fe7-90f5-bc58b3c37f09"/>
     <podcast:remoteItem feedGuid="8f2eb0c0-3627-59cf-85fc-4e252ddb6954" feedUrl="https://serve.podhome.fm/rss/8f2eb0c0-3627-59cf-85fc-4e252ddb6954" itemGuid="45ca8c3c-5372-48aa-b703-933633aeb9d8"/>
-    <podcast:remoteItem feedGuid="23cd2e78-6042-5834-9ca8-34feca4d02b9" feedUrl="https://nicktherat.com/radio/feed.xml" itemGuid="https://nicktherat.com/radio/Nick%20the%20Rat%20S1E562.mp3"/>
     <podcast:remoteItem feedGuid="2d418249-453a-5714-8abc-5b657570b641" feedUrl="https://feed.bowlafterbowl.com/feed.xml" itemGuid="https://bowlafterbowl.com/episodes/episode-464/"/>
     <podcast:remoteItem feedGuid="31740861-81e8-5dda-8801-a2abb2634271" feedUrl="https://mmo.show/wp-content/feed.xml" itemGuid="caadec7a-3c86-5f00-83ed-51877386a7ce"/>
     <podcast:remoteItem feedGuid="c1959795-28f1-502d-ad3e-70abf5a034a9" feedUrl="https://cdn.kolomona.com/podcasts/v4vmusic/v4vmusic-rss.xml" itemGuid="dec6a433-d307-4df0-b248-1f34fa85748d"/>
