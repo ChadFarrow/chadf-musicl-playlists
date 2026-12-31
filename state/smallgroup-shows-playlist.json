@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:53:59.053Z",
+  "updatedAt": "2026-12-31T15:04:53.567Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -117,6 +117,21 @@
     }
   ],
   "episodes": [
+    {
+      "slug": "v4vmusic",
+      "feedGuid": "c1959795-28f1-502d-ad3e-70abf5a034a9",
+      "feedUrl": "https://cdn.kolomona.com/podcasts/v4vmusic/v4vmusic-rss.xml",
+      "itemGuid": "a3aa2600-a655-46f1-810f-4bac5db498dd",
+      "pubDate": "2026-12-31T03:18:33.000Z",
+      "medium": "podcast"
+    },
+    {
+      "slug": "nick-the-rat-radio",
+      "feedGuid": "23cd2e78-6042-5834-9ca8-34feca4d02b9",
+      "feedUrl": "https://nicktherat.com/radio/feed.xml",
+      "itemGuid": "https://nicktherat.com/radio/Nick%20the%20Rat%20S1E572.mp3",
+      "pubDate": "2026-12-30T09:20:00.000Z"
+    },
     {
       "slug": "millennial-media-offensive",
       "feedGuid": "31740861-81e8-5dda-8801-a2abb2634271",
@@ -727,13 +742,6 @@
       "itemGuid": "45ca8c3c-5372-48aa-b703-933633aeb9d8",
       "pubDate": "2026-10-21T14:25:05.000Z",
       "medium": "podcast"
-    },
-    {
-      "slug": "nick-the-rat-radio",
-      "feedGuid": "23cd2e78-6042-5834-9ca8-34feca4d02b9",
-      "feedUrl": "https://nicktherat.com/radio/feed.xml",
-      "itemGuid": "https://nicktherat.com/radio/Nick%20the%20Rat%20S1E562.mp3",
-      "pubDate": "2026-10-21T08:20:00.000Z"
     },
     {
       "slug": "bowl-after-bowl",
