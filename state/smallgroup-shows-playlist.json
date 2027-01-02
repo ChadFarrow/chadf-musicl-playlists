@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:37:28.288Z",
+  "updatedAt": "2027-01-02T14:16:46.540Z",
   "shows": [
     {
       "slug": "abs-n-a-6-pack",
@@ -131,6 +131,14 @@
       "feedUrl": "https://serve.podhome.fm/rss/7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
       "itemGuid": "d0b76f76-8561-40d5-a663-b5732fc9b5cd",
       "pubDate": "2027-01-01T11:00:00.000Z",
+      "medium": "podcast"
+    },
+    {
+      "slug": "homegrown-hits",
+      "feedGuid": "ac746d09-7c3b-5bcd-b28a-f12d6456ca8f",
+      "feedUrl": "https://feed.homegrownhits.xyz/feed.xml",
+      "itemGuid": "ab76e5b0-6f8a-49d4-803a-616e6e6a4a1d",
+      "pubDate": "2026-12-31T21:20:00.000Z",
       "medium": "podcast"
     },
     {
@@ -733,14 +741,6 @@
       "feedUrl": "https://serve.podhome.fm/rss/7c6f7875-2b73-491e-b32c-e2c8d6e91d53",
       "itemGuid": "b8b0d246-9d21-4aee-8d7b-718accf926de",
       "pubDate": "2026-10-23T10:00:00.000Z",
-      "medium": "podcast"
-    },
-    {
-      "slug": "homegrown-hits",
-      "feedGuid": "ac746d09-7c3b-5bcd-b28a-f12d6456ca8f",
-      "feedUrl": "https://feed.homegrownhits.xyz/feed.xml",
-      "itemGuid": "61a16e10-359c-461a-986e-b5d91244beb7",
-      "pubDate": "2026-10-22T21:20:00.000Z",
       "medium": "podcast"
     },
     {
